@@ -5,7 +5,7 @@
 <link rel="self" href="https://abhishekr3.github.io/rss-system-design/all.xml"/>
 <link rel="alternate" type="text/html" href="https://abhishekr3.github.io/rss-system-design/?show=all"/>
 <id>urn:rss-system-design:all-public</id>
-<updated>2026-11-27T12:00:00Z</updated>
+<updated>2026-11-28T12:00:00Z</updated>
 <author><name>rss-triage</name></author>
 <entry>
 <title>September 29 Outage Incident Report: What we learnt</title>
@@ -21,6 +21,20 @@
 <category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
 <category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
 <summary>Failure analysis of a deployment diff change that made Argo CD overwrite the autoscaler-managed `minReplicas` field on every sync, downscaling the login service, and of the token re-issuing herd at 200 times pre-incident traffic that slowed recovery.</summary>
+</entry>
+<entry>
+<title>20s to 4s: How Query Categorization Fixed Text2SQL at Scale</title>
+<link href="https://blog.hotstar.com/20s-to-4s-how-query-categorization-fixed-text2sql-at-scale-3c0e7d4ed452?source=rss----dbc3fcbc7f07---4"/>
+<id>urn:rss-system-design:all:e51750d452</id>
+<updated>2026-11-28T12:00:00Z</updated>
+<author><name>JioHotstar</name></author>
+<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:subject" term="storage-caching" label="Databases, Storage &amp; Caching"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<summary>Shows the design decision to split Text2SQL into category generation and scoped SQL generation over 250+ tables, and to route live-match queries to denormalized tables instead of semantic caching, cutting p90 latency from 20 seconds to about 4.4s.</summary>
 </entry>
 <entry>
 <title>⏳ LIMITED TIME OFFER: All in One Interview Prep Black Friday Sale</title>

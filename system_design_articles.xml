@@ -5,8 +5,21 @@
 <link rel="self" href="https://abhishekr3.github.io/rss-system-design/system_design_articles.xml"/>
 <link rel="alternate" type="text/html" href="https://abhishekr3.github.io/rss-system-design/"/>
 <id>urn:rss-system-design:system-design-articles</id>
-<updated>2026-11-27T12:00:00Z</updated>
+<updated>2026-11-28T12:00:00Z</updated>
 <author><name>rss-triage</name></author>
+<entry>
+<title>20s to 4s: How Query Categorization Fixed Text2SQL at Scale</title>
+<link href="https://blog.hotstar.com/20s-to-4s-how-query-categorization-fixed-text2sql-at-scale-3c0e7d4ed452?source=rss----dbc3fcbc7f07---4"/>
+<id>urn:rss-system-design:e51750d452</id>
+<updated>2026-11-28T12:00:00Z</updated>
+<author><name>JioHotstar</name></author>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:subject" term="storage-caching" label="Databases, Storage &amp; Caching"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<summary>Shows the design decision to split Text2SQL into category generation and scoped SQL generation over 250+ tables, and to route live-match queries to denormalized tables instead of semantic caching, cutting p90 latency from 20 seconds to about 4.4s.</summary>
+</entry>
 <entry>
 <title>September 29 Outage Incident Report: What we learnt</title>
 <link href="https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt"/>
