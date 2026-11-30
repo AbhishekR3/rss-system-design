@@ -5,8 +5,20 @@
 <link rel="self" href="https://abhishekr3.github.io/rss-system-design/system_design_articles.xml"/>
 <link rel="alternate" type="text/html" href="https://abhishekr3.github.io/rss-system-design/"/>
 <id>urn:rss-system-design:system-design-articles</id>
-<updated>2026-11-28T12:00:00Z</updated>
+<updated>2026-11-29T12:00:00Z</updated>
 <author><name>rss-triage</name></author>
+<entry>
+<title>Training and Serving Multimodal LLMs in Production</title>
+<link href="https://www.canva.dev/blog/engineering/local-jev-multimodal-llms-in-production/"/>
+<id>urn:rss-system-design:45c8799957</id>
+<updated>2026-11-29T12:00:00Z</updated>
+<author><name>Canva</name></author>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="business-fit" label="Business &amp; Product Drivers"/>
+<summary>Shows the decision to replace third-party LLMs with a fine-tuned Qwen3.5-4B model on own GPUs, cutting costs by 85%, and a template-based speculative decoding design that cut p50 latency from 3.5 s to 240 ms.</summary>
+</entry>
 <entry>
 <title>20s to 4s: How Query Categorization Fixed Text2SQL at Scale</title>
 <link href="https://blog.hotstar.com/20s-to-4s-how-query-categorization-fixed-text2sql-at-scale-3c0e7d4ed452?source=rss----dbc3fcbc7f07---4"/>
