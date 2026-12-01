@@ -5,8 +5,47 @@
 <link rel="self" href="https://abhishekr3.github.io/rss-system-design/top3_picks.xml"/>
 <link rel="alternate" type="text/html" href="https://abhishekr3.github.io/rss-system-design/"/>
 <id>urn:rss-system-design:top3-picks</id>
-<updated>2026-11-29T12:00:00Z</updated>
+<updated>2026-11-30T12:00:00Z</updated>
 <author><name>rss-triage</name></author>
+<entry>
+<title>Airbnb’s Same-Day Bug Fix Pipeline for Prod LLMs</title>
+<link href="https://blog.bytebytego.com/p/airbnbs-same-day-bug-fix-pipeline"/>
+<id>urn:rss-system-design:top3:2d89a39c99</id>
+<updated>2026-11-30T12:00:00Z</updated>
+<author><name>ByteByteGo</name></author>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<summary>Shows the design decisions behind a same-day LLM fix loop: caching reference answers and judge scores per sample to stabilize evaluation, micro LoRA adapters trained in under an hour, and lifecycle rules for patch fusion and unloading.</summary>
+</entry>
+<entry>
+<title>More agents, fewer blind spots: Inside GitHub Copilot code review</title>
+<link href="https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"/>
+<id>urn:rss-system-design:top3:ef961ba053</id>
+<updated>2026-11-30T11:59:59Z</updated>
+<author><name>GitHub</name></author>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<category scheme="urn:rss-system-design:concern" term="business-fit" label="Business &amp; Product Drivers"/>
+<summary>Shows the design decision to run several independent mixed-model reviewers and merge findings by voting or agentic aggregation, trading cost and latency for recall, which at $3 per pull request raised critical bugs caught from 61.3% to 66.2%.</summary>
+</entry>
+<entry>
+<title>Benchmarking MoE Training on Ironwood, Part 1: Scaling to 8K Chips</title>
+<link href="https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips/"/>
+<id>urn:rss-system-design:top3:9ae1b19553</id>
+<updated>2026-11-30T11:59:58Z</updated>
+<author><name>Google</name></author>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<summary>Shows the design decision to pair heavy FSDP with modest expert parallelism for DeepSeek-V3 671B training on Ironwood, ruling out TP and PP, and why scaling efficiency fell to 66% at 8,192 chips as per-device batch shrank.</summary>
+</entry>
 <entry>
 <title>Training and Serving Multimodal LLMs in Production</title>
 <link href="https://www.canva.dev/blog/engineering/local-jev-multimodal-llms-in-production/"/>
@@ -18,6 +57,32 @@
 <category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
 <category scheme="urn:rss-system-design:concern" term="business-fit" label="Business &amp; Product Drivers"/>
 <summary>Shows the decision to replace third-party LLMs with a fine-tuned Qwen3.5-4B model on own GPUs, cutting costs by 85%, and a template-based speculative decoding design that cut p50 latency from 3.5 s to 240 ms.</summary>
+</entry>
+<entry>
+<title>Scaling metrics queries for AI workloads with Distributed DataFusion</title>
+<link href="https://www.datadoghq.com/blog/engineering/distributed-datafusion-metrics-queries/"/>
+<id>urn:rss-system-design:top3:f76418e98c</id>
+<updated>2026-11-29T11:59:59Z</updated>
+<author><name>Datadog</name></author>
+<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
+<category scheme="urn:rss-system-design:subject" term="storage-caching" label="Databases, Storage &amp; Caching"/>
+<category scheme="urn:rss-system-design:subject" term="observability-ops" label="Observability &amp; Operations"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<summary>Shows the design decision to distribute DataFusion query plans across workers via network shuffles, then remove one shuffle and hash string tags early, cutting a benchmark from 188.01 ms to 42.2 ms.</summary>
+</entry>
+<entry>
+<title>Why We're Doubling Down on One Codebase: Zalando's Mobile Apps on React Native</title>
+<link href="https://engineering.zalando.com/posts/2026/11/doubling-down-on-one-codebase.html"/>
+<id>urn:rss-system-design:top3:edd4572851</id>
+<updated>2026-11-29T11:59:58Z</updated>
+<author><name>Zalando</name></author>
+<category scheme="urn:rss-system-design:subject" term="client-apps" label="Web &amp; Mobile Apps"/>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<category scheme="urn:rss-system-design:concern" term="business-fit" label="Business &amp; Product Drivers"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<summary>Shows the design decision to keep one React Native codebase for iOS and Android, with a platform-independent Rendering Engine core and adapters, in-house `bsdiff`-based over-the-air updates, and the cost of temporary native bridges during the brownfield migration.</summary>
 </entry>
 <entry>
 <title>20s to 4s: How Query Categorization Fixed Text2SQL at Scale</title>

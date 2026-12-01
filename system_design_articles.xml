@@ -5,8 +5,122 @@
 <link rel="self" href="https://abhishekr3.github.io/rss-system-design/system_design_articles.xml"/>
 <link rel="alternate" type="text/html" href="https://abhishekr3.github.io/rss-system-design/"/>
 <id>urn:rss-system-design:system-design-articles</id>
-<updated>2026-11-29T12:00:00Z</updated>
+<updated>2026-11-30T12:00:00Z</updated>
 <author><name>rss-triage</name></author>
+<entry>
+<title>Airbnb’s Same-Day Bug Fix Pipeline for Prod LLMs</title>
+<link href="https://blog.bytebytego.com/p/airbnbs-same-day-bug-fix-pipeline"/>
+<id>urn:rss-system-design:2d89a39c99</id>
+<updated>2026-11-30T12:00:00Z</updated>
+<author><name>ByteByteGo</name></author>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<summary>Shows the design decisions behind a same-day LLM fix loop: caching reference answers and judge scores per sample to stabilize evaluation, micro LoRA adapters trained in under an hour, and lifecycle rules for patch fusion and unloading.</summary>
+</entry>
+<entry>
+<title>More agents, fewer blind spots: Inside GitHub Copilot code review</title>
+<link href="https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"/>
+<id>urn:rss-system-design:ef961ba053</id>
+<updated>2026-11-30T11:59:59Z</updated>
+<author><name>GitHub</name></author>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<category scheme="urn:rss-system-design:concern" term="business-fit" label="Business &amp; Product Drivers"/>
+<summary>Shows the design decision to run several independent mixed-model reviewers and merge findings by voting or agentic aggregation, trading cost and latency for recall, which at $3 per pull request raised critical bugs caught from 61.3% to 66.2%.</summary>
+</entry>
+<entry>
+<title>Designing Custom Evaluation Metrics in ADK for NL2SQL Data Agents</title>
+<link href="https://cloud.google.com/blog/topics/developers-practitioners/designing-custom-evaluation-metrics-in-adk-for-nl2sql-data-agents/"/>
+<id>urn:rss-system-design:7988e97bda</id>
+<updated>2026-11-30T11:59:58Z</updated>
+<author><name>Google</name></author>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<summary>Shows the design decision to evaluate NL2SQL agents in three layers, with a deterministic result-set equivalence metric that handles aliases, column and row order, numeric precision and superset columns at zero LLM token cost, beside an LLM judge.</summary>
+</entry>
+<entry>
+<title>Govern AI agents on GKE: a deep dive into Gemini platform agent governance</title>
+<link href="https://cloud.google.com/blog/products/networking/govern-ai-agents-for-gke-with-agent-gateway/"/>
+<id>urn:rss-system-design:589899bf38</id>
+<updated>2026-11-30T11:59:57Z</updated>
+<author><name>Google</name></author>
+<category scheme="urn:rss-system-design:subject" term="networking-edge" label="Networking &amp; Edge"/>
+<category scheme="urn:rss-system-design:subject" term="security-systems" label="Security &amp; Identity"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<summary>Architecture walkthrough of agent governance on GKE: SPIFFE agent identities, an Agent Registry, and three gateways that enforce MCP tool-level policy outside the Pod via ambient node proxies, a Secure Web Proxy and per-namespace Layer 7 proxies.</summary>
+</entry>
+<entry>
+<title>Ray-Kubernetes observability: Comprehensive logs, events, and TPU traces for Ray on GKE</title>
+<link href="https://cloud.google.com/blog/products/containers-kubernetes/ray-on-gke-observability-logs-events-and-tpu-traces/"/>
+<id>urn:rss-system-design:e576d55fcd</id>
+<updated>2026-11-30T11:59:56Z</updated>
+<author><name>Google</name></author>
+<category scheme="urn:rss-system-design:subject" term="observability-ops" label="Observability &amp; Operations"/>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<summary>Architecture walkthrough of cross-layer observability for Ray on GKE: a platform-agnostic `PlatformEvent` schema, a KubeRay 1.8 forwarder that maps node GPU faults to affected RayCluster resources with deduplication, and structured logs with an opt-out for existing parsers.</summary>
+</entry>
+<entry>
+<title>Benchmarking MoE Training on Ironwood, Part 1: Scaling to 8K Chips</title>
+<link href="https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips/"/>
+<id>urn:rss-system-design:9ae1b19553</id>
+<updated>2026-11-30T11:59:55Z</updated>
+<author><name>Google</name></author>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<summary>Shows the design decision to pair heavy FSDP with modest expert parallelism for DeepSeek-V3 671B training on Ironwood, ruling out TP and PP, and why scaling efficiency fell to 66% at 8,192 chips as per-device batch shrank.</summary>
+</entry>
+<entry>
+<title>Forgotten, or just hidden? Stress testing how AI models unlearn</title>
+<link href="https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/"/>
+<id>urn:rss-system-design:5dd4e1786e</id>
+<updated>2026-11-30T11:59:54Z</updated>
+<author><name>Microsoft</name></author>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
+<summary>Failure analysis of machine unlearning evaluation: methods with Forget Quality up to 0.999 still leaked targeted facts in 72.8% to 84.3% of adversarial attempts on Llama-3.2-3B-Instruct, against 87.5% for a model with no unlearning.</summary>
+</entry>
+<entry>
+<title>How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet</title>
+<link href="https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4"/>
+<id>urn:rss-system-design:58f18bd6d8</id>
+<updated>2026-11-30T11:59:53Z</updated>
+<author><name>Netflix</name></author>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="business-fit" label="Business &amp; Product Drivers"/>
+<summary>Shows the design decision to split GlowNet video enhancement into separate structure, scene and color engines because one monolithic model would face conflicting objectives, plus the HDR media table built to supply scene-referred ACES2065-1 training targets.</summary>
+</entry>
+<entry>
+<title>Transcending Borders: Stripe’s Global Money Management Platform</title>
+<link href="https://stripe.dev/blog/transcending-borders-stripes-global-money-management-platform"/>
+<id>urn:rss-system-design:99b9c2f636</id>
+<updated>2026-11-30T11:59:52Z</updated>
+<author><name>Stripe</name></author>
+<category scheme="urn:rss-system-design:subject" term="service-architecture" label="Service Architecture &amp; APIs"/>
+<category scheme="urn:rss-system-design:subject" term="storage-caching" label="Databases, Storage &amp; Caching"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<category scheme="urn:rss-system-design:concern" term="consistency" label="Consistency &amp; Correctness"/>
+<category scheme="urn:rss-system-design:concern" term="business-fit" label="Business &amp; Product Drivers"/>
+<summary>Shows the design decision to replace per-product vertical money stacks with a shared platform that separates logical from physical money movement, with GPTNAccount and GPTNWorkflows primitives, after which launches went from nearly a year to six weeks for Australia.</summary>
+</entry>
 <entry>
 <title>Training and Serving Multimodal LLMs in Production</title>
 <link href="https://www.canva.dev/blog/engineering/local-jev-multimodal-llms-in-production/"/>
@@ -18,6 +132,57 @@
 <category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
 <category scheme="urn:rss-system-design:concern" term="business-fit" label="Business &amp; Product Drivers"/>
 <summary>Shows the decision to replace third-party LLMs with a fine-tuned Qwen3.5-4B model on own GPUs, cutting costs by 85%, and a template-based speculative decoding design that cut p50 latency from 3.5 s to 240 ms.</summary>
+</entry>
+<entry>
+<title>Scaling metrics queries for AI workloads with Distributed DataFusion</title>
+<link href="https://www.datadoghq.com/blog/engineering/distributed-datafusion-metrics-queries/"/>
+<id>urn:rss-system-design:f76418e98c</id>
+<updated>2026-11-29T11:59:59Z</updated>
+<author><name>Datadog</name></author>
+<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
+<category scheme="urn:rss-system-design:subject" term="storage-caching" label="Databases, Storage &amp; Caching"/>
+<category scheme="urn:rss-system-design:subject" term="observability-ops" label="Observability &amp; Operations"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<summary>Shows the design decision to distribute DataFusion query plans across workers via network shuffles, then remove one shuffle and hash string tags early, cutting a benchmark from 188.01 ms to 42.2 ms.</summary>
+</entry>
+<entry>
+<title>Forward deployed engineers: hire them, contract them, or hand deployment to a firm?</title>
+<link href="https://evilmartians.com/chronicles/forward-deployed-engineers-hire-contract-or-firm"/>
+<id>urn:rss-system-design:e755e6c817</id>
+<updated>2026-11-29T11:59:58Z</updated>
+<author><name>Evil Martians</name></author>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:concern" term="team-process" label="Team &amp; Process Decisions"/>
+<category scheme="urn:rss-system-design:concern" term="business-fit" label="Business &amp; Product Drivers"/>
+<summary>Shows a staffing and build-versus-buy decision for enterprise deployment work: in-house, contracted or firm-run forward deployed engineers, compared on time to start, playbook ownership and feedback into the core product, with margin figures for ServiceNow and Workday.</summary>
+</entry>
+<entry>
+<title>The Web Performance Journey at trivago, Part 1: Doing Less on the Page</title>
+<link href="https://tech.trivago.com/post/2026-11-30-web-performance-journey-part-1-doing-less-on-the-page/"/>
+<id>urn:rss-system-design:3020d305fc</id>
+<updated>2026-11-29T11:59:57Z</updated>
+<author><name>trivago</name></author>
+<category scheme="urn:rss-system-design:subject" term="client-apps" label="Web &amp; Mobile Apps"/>
+<category scheme="urn:rss-system-design:subject" term="search-recsys" label="Search &amp; Recommendations"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="business-fit" label="Business &amp; Product Drivers"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<summary>Shows design decisions with trade-offs on the trivago search page: list virtualization with `IntersectionObserver`, rejecting font subsetting for its maintenance cost in favour of system fonts, and replacing live price polling with a pre-ranked static list for searches without dates.</summary>
+</entry>
+<entry>
+<title>Why We're Doubling Down on One Codebase: Zalando's Mobile Apps on React Native</title>
+<link href="https://engineering.zalando.com/posts/2026/11/doubling-down-on-one-codebase.html"/>
+<id>urn:rss-system-design:edd4572851</id>
+<updated>2026-11-29T11:59:56Z</updated>
+<author><name>Zalando</name></author>
+<category scheme="urn:rss-system-design:subject" term="client-apps" label="Web &amp; Mobile Apps"/>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<category scheme="urn:rss-system-design:concern" term="business-fit" label="Business &amp; Product Drivers"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<summary>Shows the design decision to keep one React Native codebase for iOS and Android, with a platform-independent Rendering Engine core and adapters, in-house `bsdiff`-based over-the-air updates, and the cost of temporary native bridges during the brownfield migration.</summary>
 </entry>
 <entry>
 <title>20s to 4s: How Query Categorization Fixed Text2SQL at Scale</title>
@@ -187,10 +352,23 @@
 <summary>Failure analysis of an N² lookup in GitLab assignment sync that made about 2,000 RPC calls per installation from Region silos to Control, plus a P95 busyness scaling target that adding pods could not satisfy.</summary>
 </entry>
 <entry>
+<title>Did Your AI Harness Change Actually Help? Cases From Squarespace</title>
+<link href="https://engineering.squarespace.com/blog/2026/did-your-ai-harness-change-actually-help-cases-from-squarespace"/>
+<id>urn:rss-system-design:1336c8ef53</id>
+<updated>2026-11-25T11:59:54Z</updated>
+<author><name>Squarespace</name></author>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<summary>Shows the design of an evaluation runner for coding agent harness changes, and the trade-offs of A/A noise measurement, sign-test decision rules and AI judges with human review only on split votes, across about 1,200 runs.</summary>
+</entry>
+<entry>
 <title>How Anthropic builds software in 2026 with Katelyn Lesse</title>
 <link href="https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in"/>
 <id>urn:rss-system-design:8bc07deb0c</id>
-<updated>2026-11-25T11:59:54Z</updated>
+<updated>2026-11-25T11:59:53Z</updated>
 <author><name>The Pragmatic Engineer</name></author>
 <category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
 <category scheme="urn:rss-system-design:subject" term="service-architecture" label="Service Architecture &amp; APIs"/>
@@ -8121,6 +8299,19 @@
 <category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
 <category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
 <summary>OpenAI explains how one Azure PostgreSQL primary with nearly 50 read replicas serves millions of queries per second for ChatGPT, using read offload, PgBouncer, cache locking and rate limiting.</summary>
+</entry>
+<entry>
+<title>Securing Coding Agents with OpenShell and Databricks Lakewatch</title>
+<link href="https://www.databricks.com/blog/securing-coding-agents-with-openshell-and-databricks-lakewatch"/>
+<id>urn:rss-system-design:5ecc7ca82f</id>
+<updated>2026-01-12T12:00:00Z</updated>
+<author><name>Databricks</name></author>
+<category scheme="urn:rss-system-design:subject" term="security-systems" label="Security &amp; Identity"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<summary>Architecture walkthrough of a reference design for securing coding agents: OpenShell sandbox policy locally, Unity Catalog permissions remotely, Unity AI Gateway prompt logging and Lakewatch correlating these events, noting that stopping the sandbox does not cancel remote Databricks work.</summary>
 </entry>
 <entry>
 <title>How We Used Codex to Ship Sora for Android in 28 Days</title>
