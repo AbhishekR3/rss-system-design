@@ -5,8 +5,48 @@
 <link rel="self" href="https://abhishekr3.github.io/rss-system-design/top3_picks.xml"/>
 <link rel="alternate" type="text/html" href="https://abhishekr3.github.io/rss-system-design/"/>
 <id>urn:rss-system-design:top3-picks</id>
-<updated>2026-11-30T12:00:00Z</updated>
+<updated>2026-12-01T12:00:00Z</updated>
 <author><name>rss-triage</name></author>
+<entry>
+<title>How Pinterest Built LLM-Powered Search in 20 Languages With Minimal Training</title>
+<link href="https://blog.bytebytego.com/p/how-pinterest-built-llm-powered-search"/>
+<id>urn:rss-system-design:top3:bbd0a27e75</id>
+<updated>2026-12-01T12:00:00Z</updated>
+<author><name>ByteByteGo</name></author>
+<category scheme="urn:rss-system-design:subject" term="search-recsys" label="Search &amp; Recommendations"/>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<summary>Shows the design decision to run an LLM cross-encoder teacher offline and distill it into a lightweight online student, trading per-pair accuracy for serving cost; 30 million teacher labels raised accuracy from 48.4% to 54.8%.</summary>
+</entry>
+<entry>
+<title>Shared Pools, Individual Limits: How Pinterest Budgets AI Tools</title>
+<link href="https://medium.com/pinterest-engineering/shared-pools-individual-limits-how-pinterest-budgets-ai-tools-d2d35f4390ae?source=rss-ef81ef829bcb------2"/>
+<id>urn:rss-system-design:top3:1fd25da886</id>
+<updated>2026-12-01T11:59:59Z</updated>
+<author><name>Pinterest</name></author>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:subject" term="service-architecture" label="Service Architecture &amp; APIs"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<category scheme="urn:rss-system-design:concern" term="business-fit" label="Business &amp; Product Drivers"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<summary>Shows the design decisions behind AI spend control, moving from proxy request quotas to per-engineer budgets to shared pools on a rolling 28-day window, accepting in-flight overrun and failing open; budget increase requests fell 85%.</summary>
+</entry>
+<entry>
+<title>Declarative Event Streaming on Kubernetes at a Billion Events a Day</title>
+<link href="https://engineering.zalando.com/posts/2026/12/fabric-event-streams.html"/>
+<id>urn:rss-system-design:top3:9a624edafa</id>
+<updated>2026-12-01T11:59:58Z</updated>
+<author><name>Zalando</name></author>
+<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
+<category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
+<category scheme="urn:rss-system-design:subject" term="storage-caching" label="Databases, Storage &amp; Caching"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="team-process" label="Team &amp; Process Decisions"/>
+<summary>Shows the design decision to keep connector pods stateless with progress held in Postgres replication slots, lease tables or Nakadi cursors, the WAL disk and dead-letter failures this caused, and scaling to over a billion events a day.</summary>
+</entry>
 <entry>
 <title>Airbnb’s Same-Day Bug Fix Pipeline for Prod LLMs</title>
 <link href="https://blog.bytebytego.com/p/airbnbs-same-day-bug-fix-pipeline"/>
