@@ -5,8 +5,145 @@
 <link rel="self" href="https://abhishekr3.github.io/rss-system-design/system_design_articles.xml"/>
 <link rel="alternate" type="text/html" href="https://abhishekr3.github.io/rss-system-design/"/>
 <id>urn:rss-system-design:system-design-articles</id>
-<updated>2026-12-01T12:00:00Z</updated>
+<updated>2026-12-02T12:00:00Z</updated>
 <author><name>rss-triage</name></author>
+<entry>
+<title>How LLMs See a Picture</title>
+<link href="https://blog.bytebytego.com/p/how-llms-see-a-picture"/>
+<id>urn:rss-system-design:caea716448</id>
+<updated>2026-12-02T12:00:00Z</updated>
+<author><name>ByteByteGo</name></author>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<summary>Architecture walkthrough of multimodal LLMs from image patches through a Vision Transformer encoder and connector into the language model, with trade-offs between resolution and compute and between early and late fusion.</summary>
+</entry>
+<entry>
+<title>Built for enterprise reliability: Inside Google's self-healing global network for the AI era</title>
+<link href="https://cloud.google.com/blog/products/networking/inside-googles-self-healing-global-network-for-the-ai-era/"/>
+<id>urn:rss-system-design:ceb7ffabd8</id>
+<updated>2026-12-02T11:59:59Z</updated>
+<author><name>Google</name></author>
+<category scheme="urn:rss-system-design:subject" term="networking-edge" label="Networking &amp; Edge"/>
+<category scheme="urn:rss-system-design:subject" term="observability-ops" label="Observability &amp; Operations"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<summary>Architecture walkthrough of failure handling in Google's backbone: decoupled management, control and data planes with fail-static forwarding, Protective ReRoute cutting convergence downtime by up to 84%, and sharding with routers from four manufacturers to contain blast radius.</summary>
+</entry>
+<entry>
+<title>How Confidential Agents can help you achieve continuous compliance</title>
+<link href="https://cloud.google.com/blog/products/identity-security/how-confidential-agents-can-help-you-achieve-continuous-compliance/"/>
+<id>urn:rss-system-design:d2f47e874e</id>
+<updated>2026-12-02T11:59:58Z</updated>
+<author><name>Google</name></author>
+<category scheme="urn:rss-system-design:subject" term="security-systems" label="Security &amp; Identity"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
+<category scheme="urn:rss-system-design:concern" term="business-fit" label="Business &amp; Product Drivers"/>
+<summary>Architecture walkthrough of a reference design with a local agent, a TEE-based compliance bridge and ledger, and an ephemeral attested MCP anonymization tool, built to meet EU AI Act record-keeping requirements without exposing sensitive data.</summary>
+</entry>
+<entry>
+<title>How Google Cloud uses AI to diagnose and repair data center hardware faster</title>
+<link href="https://cloud.google.com/blog/topics/ai-infrastructure/how-google-cloud-uses-ai-to-diagnose-and-repair-hardware-faster/"/>
+<id>urn:rss-system-design:bbdfc09cb7</id>
+<updated>2026-12-02T11:59:57Z</updated>
+<author><name>Google</name></author>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
+<category scheme="urn:rss-system-design:subject" term="observability-ops" label="Observability &amp; Operations"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<summary>Architecture walkthrough of HardwareDx, which models each server tray as a wiring graph with LLM log embeddings and GATv2 plus Graph Transformer layers, chosen over engineer-written rules that failed on cascading multi-part faults, cutting TPU P50 repair time 27.1%.</summary>
+</entry>
+<entry>
+<title>Benchmarking MoE Training on Ironwood, Part 2: Pursuing peak performance</title>
+<link href="https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance/"/>
+<id>urn:rss-system-design:df307ca0c8</id>
+<updated>2026-12-02T11:59:56Z</updated>
+<author><name>Google</name></author>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<summary>Shows the design decision to use batch-split scheduling with EP=16 and 2D FSDP on disjoint ICI links, resolving the trade-off where raising EP shrinks weight traffic but exposes token traffic, reaching 45% EMFU at 8,192 chips.</summary>
+</entry>
+<entry>
+<title>Which Items Deserve a Shelf? Predicting Sell-Through for Quick-Commerce Dark Stores</title>
+<link href="https://medium.com/myntra-engineering/which-items-deserve-a-shelf-predicting-sell-through-for-quick-commerce-dark-stores-46775ea0e044?source=rss----7484818e9f88---4"/>
+<id>urn:rss-system-design:2eba4a6287</id>
+<updated>2026-12-02T11:59:55Z</updated>
+<author><name>Myntra</name></author>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="search-recsys" label="Search &amp; Recommendations"/>
+<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="business-fit" label="Business &amp; Product Drivers"/>
+<category scheme="urn:rss-system-design:concern" term="consistency" label="Consistency &amp; Correctness"/>
+<summary>Shows design decisions for a per-dark-store sell-through ranker: point-wise scoring over learning-to-rank, a dense product x day grid, point-in-time features with a purge gap, and Precision@K over NDCG for a 78K-parameter DCN-V2.</summary>
+</entry>
+<entry>
+<title>Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX</title>
+<link href="https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/"/>
+<id>urn:rss-system-design:5b0c3979e1</id>
+<updated>2026-12-02T11:59:54Z</updated>
+<author><name>NVIDIA</name></author>
+<category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<summary>Walks through the LPX architecture of 256 LPUs with on-chip SRAM and clock-cycle schedules fixed at compile time, and why fixed-dataflow decoders such as belief propagation fit it while branch-heavy blossom matching does not.</summary>
+</entry>
+<entry>
+<title>School of Product 2026: Zefir's AI bet, what really changed (translated from French)</title>
+<link href="https://blog-octo-com.translate.goog/sopo-2026--conference-de-chloe-lemarie?_x_tr_sl=fr&amp;_x_tr_tl=en&amp;_x_tr_hl=en&amp;_x_tr_pto=wapp"/>
+<id>urn:rss-system-design:e612857a38</id>
+<updated>2026-12-02T11:59:53Z</updated>
+<author><name>OCTO Technology</name></author>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:concern" term="business-fit" label="Business &amp; Product Drivers"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="team-process" label="Team &amp; Process Decisions"/>
+<summary>Shows business and product design decisions on AI features: photo retouching at about 4 euros versus 90 for a shoot, a voice agent dropped after bookings had about 4 points more cancellations, and AI moved into per-seller highlights.</summary>
+</entry>
+<entry>
+<title>Inside Shopify’s 2026 BFCM skate game</title>
+<link href="https://shopify.engineering/bfcm-skate-game"/>
+<id>urn:rss-system-design:27debf0821</id>
+<updated>2026-12-02T11:59:52Z</updated>
+<author><name>Shopify</name></author>
+<category scheme="urn:rss-system-design:subject" term="client-apps" label="Web &amp; Mobile Apps"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<summary>Shows client-side architecture decisions for a WebGPU browser game, such as virtual shadow mapping over baked or cascaded shadows that were too costly for mobile, KTX2 textures, an uber shader and WebTransport for player positions.</summary>
+</entry>
+<entry>
+<title>TreeWalker: Avoiding redundant work across rows and trees</title>
+<link href="https://shopify.engineering/treewalker"/>
+<id>urn:rss-system-design:9142f57b8e</id>
+<updated>2026-12-02T11:59:51Z</updated>
+<author><name>Shopify</name></author>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="search-recsys" label="Search &amp; Recommendations"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<summary>Architecture walkthrough of group-aware tree inference using row masks and prepared predicate masks, with the trade-off that setup costs lose in small groups (33 Intel and 78 Arm configurations) against 3.96x faster delivery-model scoring.</summary>
+</entry>
+<entry>
+<title>How Ramp builds with AI</title>
+<link href="https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai"/>
+<id>urn:rss-system-design:408e34ea7e</id>
+<updated>2026-12-02T11:59:50Z</updated>
+<author><name>The Pragmatic Engineer</name></author>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<category scheme="urn:rss-system-design:concern" term="team-process" label="Team &amp; Process Decisions"/>
+<category scheme="urn:rss-system-design:concern" term="business-fit" label="Business &amp; Product Drivers"/>
+<summary>Shows design decisions in Ramp's AI tooling with trade-offs, such as switching to flex-tier tokens off peak, self-serving small models on SGLang or vLLM, trading AI code review thoroughness against token cost, and stopping fine-tuning.</summary>
+</entry>
 <entry>
 <title>How Pinterest Built LLM-Powered Search in 20 Languages With Minimal Training</title>
 <link href="https://blog.bytebytego.com/p/how-pinterest-built-llm-powered-search"/>
@@ -58,10 +195,24 @@
 <summary>Shows the design decisions behind AI spend control, moving from proxy request quotas to per-engineer budgets to shared pools on a rolling 28-day window, accepting in-flight overrun and failing open; budget increase requests fell 85%.</summary>
 </entry>
 <entry>
+<title>Operationalizing SLOs with AI: Service Degradation Detection in Under 5 Minutes</title>
+<link href="https://engineering.salesforce.com/operationalizing-slos-with-ai-service-degradation-detection-in-under-5-minutes/"/>
+<id>urn:rss-system-design:b3f1126054</id>
+<updated>2026-12-01T11:59:56Z</updated>
+<author><name>Salesforce</name></author>
+<category scheme="urn:rss-system-design:subject" term="observability-ops" label="Observability &amp; Operations"/>
+<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="consistency" label="Consistency &amp; Correctness"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<summary>Architecture walkthrough of moving SLO evaluation from batch to a Kafka, Flink and Druid stream, using separate hot and cold jobs, salted sharding and a parity test suite to cut detection from about 24 hours to 2 to 5 minutes.</summary>
+</entry>
+<entry>
 <title>Keeping events from getting lost to ad blockers</title>
 <link href="https://blog.sentry.io/sentry-tunnel-ad-blockers/"/>
 <id>urn:rss-system-design:c319cd03f2</id>
-<updated>2026-12-01T11:59:56Z</updated>
+<updated>2026-12-01T11:59:55Z</updated>
 <author><name>Sentry</name></author>
 <category scheme="urn:rss-system-design:subject" term="client-apps" label="Web &amp; Mobile Apps"/>
 <category scheme="urn:rss-system-design:subject" term="networking-edge" label="Networking &amp; Edge"/>
@@ -75,7 +226,7 @@
 <title>Shipping WebMCP tools in storefronts and Checkout</title>
 <link href="https://shopify.engineering/webmcp"/>
 <id>urn:rss-system-design:1fee0829e3</id>
-<updated>2026-12-01T11:59:55Z</updated>
+<updated>2026-12-01T11:59:54Z</updated>
 <author><name>Shopify</name></author>
 <category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
 <category scheme="urn:rss-system-design:subject" term="client-apps" label="Web &amp; Mobile Apps"/>
@@ -85,10 +236,22 @@
 <summary>Shows the design decision to build WebMCP tools on Standard Actions and UCP schemas, and a failure analysis of duplicate `add_to_cart` calls fixed by full-state `create_cart` and `update_cart` tools; WebMCP ran 2.7x faster than browser automation.</summary>
 </entry>
 <entry>
+<title>Valdi 1.0 : Nine Years of Native UI at Snap Scale</title>
+<link href="https://eng.snap.com/valdi"/>
+<id>urn:rss-system-design:52b764ec1b</id>
+<updated>2026-12-01T11:59:53Z</updated>
+<author><name>Snap</name></author>
+<category scheme="urn:rss-system-design:subject" term="client-apps" label="Web &amp; Mobile Apps"/>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<summary>Walks through Valdi's architecture: a compiler turning TypeScript into an imperative renderer that batches updates into one binary request, a C++ runtime mapping elements to native views with delta-serialization, and lazily loaded modules.</summary>
+</entry>
+<entry>
 <title>When the N+1 fix becomes the problem</title>
 <link href="https://feed.thoughtbot.com/link/24077/17547101/when-the-n-1-fix-becomes-the-problem"/>
 <id>urn:rss-system-design:dc74db6334</id>
-<updated>2026-12-01T11:59:54Z</updated>
+<updated>2026-12-01T11:59:52Z</updated>
 <author><name>thoughtbot</name></author>
 <category scheme="urn:rss-system-design:subject" term="storage-caching" label="Databases, Storage &amp; Caching"/>
 <category scheme="urn:rss-system-design:subject" term="service-architecture" label="Service Architecture &amp; APIs"/>
@@ -100,7 +263,7 @@
 <title>Declarative Event Streaming on Kubernetes at a Billion Events a Day</title>
 <link href="https://engineering.zalando.com/posts/2026/12/fabric-event-streams.html"/>
 <id>urn:rss-system-design:9a624edafa</id>
-<updated>2026-12-01T11:59:53Z</updated>
+<updated>2026-12-01T11:59:51Z</updated>
 <author><name>Zalando</name></author>
 <category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
 <category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
@@ -263,10 +426,21 @@
 <summary>Shows the design decision to replace per-product vertical money stacks with a shared platform that separates logical from physical money movement, with GPTNAccount and GPTNWorkflows primitives, after which launches went from nearly a year to six weeks for Australia.</summary>
 </entry>
 <entry>
+<title>On the Efficiency of Structured Pruning in Small Language Model Pretraining</title>
+<link href="https://machinelearning.apple.com/research/efficiency-structured-pruning"/>
+<id>urn:rss-system-design:1b3f7d3c33</id>
+<updated>2026-11-29T12:00:00Z</updated>
+<author><name>Apple</name></author>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<summary>Shows the training pipeline design decision between direct small-model training and enlarge-and-prune under full-cost accounting, with IDEA Prune unifying pretraining, iterative pruning and recovery under one cosine schedule for 2.8B to 1.3B models.</summary>
+</entry>
+<entry>
 <title>Training and Serving Multimodal LLMs in Production</title>
 <link href="https://www.canva.dev/blog/engineering/local-jev-multimodal-llms-in-production/"/>
 <id>urn:rss-system-design:45c8799957</id>
-<updated>2026-11-29T12:00:00Z</updated>
+<updated>2026-11-29T11:59:59Z</updated>
 <author><name>Canva</name></author>
 <category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
 <category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
@@ -278,7 +452,7 @@
 <title>Scaling metrics queries for AI workloads with Distributed DataFusion</title>
 <link href="https://www.datadoghq.com/blog/engineering/distributed-datafusion-metrics-queries/"/>
 <id>urn:rss-system-design:f76418e98c</id>
-<updated>2026-11-29T11:59:59Z</updated>
+<updated>2026-11-29T11:59:58Z</updated>
 <author><name>Datadog</name></author>
 <category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
 <category scheme="urn:rss-system-design:subject" term="storage-caching" label="Databases, Storage &amp; Caching"/>
@@ -291,7 +465,7 @@
 <title>Forward deployed engineers: hire them, contract them, or hand deployment to a firm?</title>
 <link href="https://evilmartians.com/chronicles/forward-deployed-engineers-hire-contract-or-firm"/>
 <id>urn:rss-system-design:e755e6c817</id>
-<updated>2026-11-29T11:59:58Z</updated>
+<updated>2026-11-29T11:59:57Z</updated>
 <author><name>Evil Martians</name></author>
 <category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
 <category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
@@ -303,7 +477,7 @@
 <title>The Web Performance Journey at trivago, Part 1: Doing Less on the Page</title>
 <link href="https://tech.trivago.com/post/2026-11-30-web-performance-journey-part-1-doing-less-on-the-page/"/>
 <id>urn:rss-system-design:3020d305fc</id>
-<updated>2026-11-29T11:59:57Z</updated>
+<updated>2026-11-29T11:59:56Z</updated>
 <author><name>trivago</name></author>
 <category scheme="urn:rss-system-design:subject" term="client-apps" label="Web &amp; Mobile Apps"/>
 <category scheme="urn:rss-system-design:subject" term="search-recsys" label="Search &amp; Recommendations"/>
@@ -316,7 +490,7 @@
 <title>Why We're Doubling Down on One Codebase: Zalando's Mobile Apps on React Native</title>
 <link href="https://engineering.zalando.com/posts/2026/11/doubling-down-on-one-codebase.html"/>
 <id>urn:rss-system-design:edd4572851</id>
-<updated>2026-11-29T11:59:56Z</updated>
+<updated>2026-11-29T11:59:55Z</updated>
 <author><name>Zalando</name></author>
 <category scheme="urn:rss-system-design:subject" term="client-apps" label="Web &amp; Mobile Apps"/>
 <category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
@@ -2400,10 +2574,20 @@
 <summary>Design decision to embed a durable workflow engine in each service's replicas and database instead of a central orchestration cluster, using leases and checkpoint replay, trading team-owned operations and at-least-once side effects for no extra dependency.</summary>
 </entry>
 <entry>
+<title>TIDE: Every Layer Knows the Token Beneath the Context</title>
+<link href="https://machinelearning.apple.com/research/tide-token-embedding"/>
+<id>urn:rss-system-design:a9e9b1dcd7</id>
+<updated>2026-11-10T11:59:59Z</updated>
+<author><name>Apple</name></author>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<summary>Shows a model architecture design decision: replacing one-time input token embedding with an EmbeddingMemory of K memory blocks routed into every layer, aimed at the Rare Token and Contextual Collapse problems.</summary>
+</entry>
+<entry>
 <title>Self-service regional failover with Amazon Application Recovery Controller Region Switch and centralized ingress controls</title>
 <link href="https://aws.amazon.com/blogs/architecture/self-service-regional-failover-with-amazon-application-recovery-controller-region-switch-and-centralized-ingress-controls/"/>
 <id>urn:rss-system-design:3825bf0105</id>
-<updated>2026-11-10T11:59:59Z</updated>
+<updated>2026-11-10T11:59:58Z</updated>
 <author><name>AWS</name></author>
 <category scheme="urn:rss-system-design:subject" term="networking-edge" label="Networking &amp; Edge"/>
 <category scheme="urn:rss-system-design:subject" term="observability-ops" label="Observability &amp; Operations"/>
@@ -2416,7 +2600,7 @@
 <title>Buzz Shared Compute</title>
 <link href="http://engineering.block.xyz/blog/buzz-shared-compute"/>
 <id>urn:rss-system-design:f84edd86d1</id>
-<updated>2026-11-10T11:59:58Z</updated>
+<updated>2026-11-10T11:59:57Z</updated>
 <author><name>Block</name></author>
 <category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
 <category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
@@ -2429,7 +2613,7 @@
 <title>How GitHub Used AI to Port Copilot From TypeScript to Rust in Record Time</title>
 <link href="https://blog.bytebytego.com/p/how-github-used-ai-to-port-copilot"/>
 <id>urn:rss-system-design:c7433ec470</id>
-<updated>2026-11-10T11:59:57Z</updated>
+<updated>2026-11-10T11:59:56Z</updated>
 <author><name>ByteByteGo</name></author>
 <category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
 <category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
@@ -2443,7 +2627,7 @@
 <title>Building an Automated Improvement Harness for an AI Support Agent</title>
 <link href="https://careersatdoordash.com/blog/building-an-automated-improvement-harness-for-an-ai-support-agent/"/>
 <id>urn:rss-system-design:4d02b0fd44</id>
-<updated>2026-11-10T11:59:56Z</updated>
+<updated>2026-11-10T11:59:55Z</updated>
 <author><name>DoorDash</name></author>
 <category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
 <category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
@@ -2456,7 +2640,7 @@
 <title>Building Uscreen’s remote, multi-tenant MCP server inside a Rails app</title>
 <link href="https://evilmartians.com/chronicles/building-uscreens-remote-multi-tenant-mcp-server-inside-a-rails-app"/>
 <id>urn:rss-system-design:49f4a04b3e</id>
-<updated>2026-11-10T11:59:55Z</updated>
+<updated>2026-11-10T11:59:54Z</updated>
 <author><name>Evil Martians</name></author>
 <category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
 <category scheme="urn:rss-system-design:subject" term="security-systems" label="Security &amp; Identity"/>
@@ -2470,7 +2654,7 @@
 <title>How I Taught an AI to Read My Logs</title>
 <link href="https://medium.com/expedia-group-tech/how-i-taught-an-ai-to-read-my-logs-9c04f1cfa750?source=rss----38998a53046f---4"/>
 <id>urn:rss-system-design:2e6cf16e40</id>
-<updated>2026-11-10T11:59:54Z</updated>
+<updated>2026-11-10T11:59:53Z</updated>
 <author><name>Expedia Group</name></author>
 <category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
 <category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
@@ -2484,7 +2668,7 @@
 <title>How We Built TLX: A Hardware-Native GPU Compiler for Production ML at Scale</title>
 <link href="https://engineering.fb.com/2026/11/10/open-source/tlx-a-hardware-native-gpu-compiler-for-production-ml/"/>
 <id>urn:rss-system-design:c59bd18a7f</id>
-<updated>2026-11-10T11:59:53Z</updated>
+<updated>2026-11-10T11:59:52Z</updated>
 <author><name>Meta</name></author>
 <category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
 <category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
@@ -2498,7 +2682,7 @@
 <title>Your Algorithm: Giving People More Ways to Personalize Facebook Recommendations</title>
 <link href="https://engineering.fb.com/2026/11/10/ml-applications/your-algorithm-giving-people-more-ways-to-personalize-facebook-recommendations/"/>
 <id>urn:rss-system-design:35b9134746</id>
-<updated>2026-11-10T11:59:52Z</updated>
+<updated>2026-11-10T11:59:51Z</updated>
 <author><name>Meta</name></author>
 <category scheme="urn:rss-system-design:subject" term="search-recsys" label="Search &amp; Recommendations"/>
 <category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
@@ -2511,7 +2695,7 @@
 <title>Don't just flag it, fix it: How to run CodeMender in your pull requests</title>
 <link href="https://cloud.google.com/blog/products/identity-security/how-to-run-codemender-in-your-pull-requests/"/>
 <id>urn:rss-system-design:0f2e7381a8</id>
-<updated>2026-11-10T11:59:51Z</updated>
+<updated>2026-11-10T11:59:50Z</updated>
 <author><name>Google</name></author>
 <category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
 <category scheme="urn:rss-system-design:subject" term="security-systems" label="Security &amp; Identity"/>
@@ -2524,7 +2708,7 @@
 <title>From Data Silos to Feature Serving: How We Unified Fragmented Data for Training, Inference, and Reuse</title>
 <link href="https://product.hubspot.com/blog/from-data-silos-to-feature-serving-how-we-unified-fragmented-data-for-training-inference-and-reuse"/>
 <id>urn:rss-system-design:70cb7844e7</id>
-<updated>2026-11-10T11:59:50Z</updated>
+<updated>2026-11-10T11:59:49Z</updated>
 <author><name>HubSpot</name></author>
 <category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
 <category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
@@ -2538,7 +2722,7 @@
 <title>Incident Report: August 11, 2026</title>
 <link href="https://product.hubspot.com/blog/incident-report-august-11-2026"/>
 <id>urn:rss-system-design:47481a7ad6</id>
-<updated>2026-11-10T11:59:49Z</updated>
+<updated>2026-11-10T11:59:48Z</updated>
 <author><name>HubSpot</name></author>
 <category scheme="urn:rss-system-design:subject" term="storage-caching" label="Databases, Storage &amp; Caching"/>
 <category scheme="urn:rss-system-design:subject" term="observability-ops" label="Observability &amp; Operations"/>
@@ -2551,7 +2735,7 @@
 <title>Beyond Test Cards: A Fake Payment Provider for Testing at Scale</title>
 <link href="https://eng.lyft.com/beyond-test-cards-a-fake-payment-provider-for-testing-at-scale-c69dddadb115?source=rss----25cd379abb8---4"/>
 <id>urn:rss-system-design:b261743a87</id>
-<updated>2026-11-10T11:59:48Z</updated>
+<updated>2026-11-10T11:59:47Z</updated>
 <author><name>Lyft</name></author>
 <category scheme="urn:rss-system-design:subject" term="service-architecture" label="Service Architecture &amp; APIs"/>
 <category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
@@ -2564,7 +2748,7 @@
 <title>Meituan open-sources LongCat-2.5: from seeing to arriving (translated from Chinese)</title>
 <link href="https://tech-meituan-com.translate.goog/2026/11/10/Meituan-LongCat-2.5-Open-Source.html?_x_tr_sl=zh-CN&amp;_x_tr_tl=en&amp;_x_tr_hl=en&amp;_x_tr_pto=wapp"/>
 <id>urn:rss-system-design:640af74012</id>
-<updated>2026-11-10T11:59:47Z</updated>
+<updated>2026-11-10T11:59:46Z</updated>
 <author><name>Meituan</name></author>
 <category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
 <category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
@@ -2576,7 +2760,7 @@
 <title>Event report: Merpay Tech Talk on product development and generative AI use in the Credit Modeling Team (translated from Japanese)</title>
 <link href="https://engineering-mercari-com.translate.goog/blog/entry/20261109-20261109_mptechtalk_report/?_x_tr_sl=ja&amp;_x_tr_tl=en&amp;_x_tr_hl=en&amp;_x_tr_pto=wapp"/>
 <id>urn:rss-system-design:2e6d9599f8</id>
-<updated>2026-11-10T11:59:46Z</updated>
+<updated>2026-11-10T11:59:45Z</updated>
 <author><name>Mercari</name></author>
 <category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
 <category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
@@ -2589,7 +2773,7 @@
 <title>Making Mercari's product catalog integration AI-native with a prompt generation agent and LLMs (translated from Japanese)</title>
 <link href="https://engineering-mercari-com.translate.goog/blog/entry/20261110-ai-native-catalog-construction/?_x_tr_sl=ja&amp;_x_tr_tl=en&amp;_x_tr_hl=en&amp;_x_tr_pto=wapp"/>
 <id>urn:rss-system-design:485ae21646</id>
-<updated>2026-11-10T11:59:45Z</updated>
+<updated>2026-11-10T11:59:44Z</updated>
 <author><name>Mercari</name></author>
 <category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
 <category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
@@ -2602,7 +2786,7 @@
 <title>Agent Substrate: Advancing Kubernetes for Agents at Scale</title>
 <link href="https://developer.nvidia.com/blog/agent-substrate-advancing-kubernetes-for-agents-at-scale/"/>
 <id>urn:rss-system-design:a1ebe716d4</id>
-<updated>2026-11-10T11:59:44Z</updated>
+<updated>2026-11-10T11:59:43Z</updated>
 <author><name>NVIDIA</name></author>
 <category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
 <category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
@@ -2616,7 +2800,7 @@
 <title>Manage Kubernetes Clusters for GPU Infrastructure with NVIDIA Kubernetes Engine</title>
 <link href="https://developer.nvidia.com/blog/manage-kubernetes-clusters-for-gpu-infrastructure-with-nvidia-kubernetes-engine/"/>
 <id>urn:rss-system-design:fadc01073b</id>
-<updated>2026-11-10T11:59:43Z</updated>
+<updated>2026-11-10T11:59:42Z</updated>
 <author><name>NVIDIA</name></author>
 <category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
 <category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
@@ -2628,7 +2812,7 @@
 <title>Running AV Reasoning Models Within Onboard Compute and Latency Limits</title>
 <link href="https://developer.nvidia.com/blog/running-av-reasoning-models-within-onboard-compute-and-latency-limits/"/>
 <id>urn:rss-system-design:d218a5f096</id>
-<updated>2026-11-10T11:59:42Z</updated>
+<updated>2026-11-10T11:59:41Z</updated>
 <author><name>NVIDIA</name></author>
 <category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
 <category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
@@ -2640,7 +2824,7 @@
 <title>Start and Restore GPU Workloads in Seconds with NVIDIA Snapshot</title>
 <link href="https://developer.nvidia.com/blog/start-and-restore-gpu-workloads-in-seconds-with-nvidia-snapshot/"/>
 <id>urn:rss-system-design:a0a1d23e60</id>
-<updated>2026-11-10T11:59:41Z</updated>
+<updated>2026-11-10T11:59:40Z</updated>
 <author><name>NVIDIA</name></author>
 <category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
 <category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
@@ -2652,7 +2836,7 @@
 <title>How Salesforce Scaled Engineering AI Adoption Without Stifling Innovation</title>
 <link href="https://engineering.salesforce.com/how-salesforce-scaled-engineering-ai-adoption-without-stifling-innovation/"/>
 <id>urn:rss-system-design:8b4bef4cf2</id>
-<updated>2026-11-10T11:59:40Z</updated>
+<updated>2026-11-10T11:59:39Z</updated>
 <author><name>Salesforce</name></author>
 <category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
 <category scheme="urn:rss-system-design:concern" term="team-process" label="Team &amp; Process Decisions"/>
@@ -2664,7 +2848,7 @@
 <title>MCP or CLI? Yes.</title>
 <link href="https://blog.sentry.io/mcp-or-cli/"/>
 <id>urn:rss-system-design:7ee621e8e8</id>
-<updated>2026-11-10T11:59:39Z</updated>
+<updated>2026-11-10T11:59:38Z</updated>
 <author><name>Sentry</name></author>
 <category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
 <category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
@@ -2677,7 +2861,7 @@
 <title>How we rebuilt the Shopify app in 12 weeks</title>
 <link href="https://shopify.engineering/shopify-app-rebuild"/>
 <id>urn:rss-system-design:f546912bc5</id>
-<updated>2026-11-10T11:59:38Z</updated>
+<updated>2026-11-10T11:59:37Z</updated>
 <author><name>Shopify</name></author>
 <category scheme="urn:rss-system-design:subject" term="client-apps" label="Web &amp; Mobile Apps"/>
 <category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
@@ -8129,6 +8313,19 @@
 <summary>OpenAI describes the GPT-Live voice architecture, including a Go media path, model instance handoff for context compaction, delegation to GPT-5.5, the WARP and Instant Connect protocols and a silent production test.</summary>
 </entry>
 <entry>
+<title>Kafka App? There’s a Skill for That</title>
+<link href="https://www.etsy.com/codeascraft/kafka-app-thereas-a-skill-for-that?_=1773321038210&amp;utm_source=OpenGraph&amp;utm_medium=PageTools&amp;utm_campaign=Share"/>
+<id>urn:rss-system-design:f3048d31e5</id>
+<updated>2026-07-31T12:00:00Z</updated>
+<author><name>Etsy</name></author>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
+<category scheme="urn:rss-system-design:concern" term="team-process" label="Team &amp; Process Decisions"/>
+<summary>Shows the design decision to let agents orchestrate while versioned scaffolding scripts generate Kafka app code, plus least-privilege ACLs and repository-level routing added after an adoption failure where agents never offered the Skills.</summary>
+</entry>
+<entry>
 <title>How GPT-5.6 fuses frontier intelligence with frontier efficiency</title>
 <link href="https://openai.com/index/gpt-5-6-frontier-intelligence-efficiency"/>
 <id>urn:rss-system-design:6d964f10c3</id>
@@ -8242,6 +8439,18 @@
 <category scheme="urn:rss-system-design:concern" term="team-process" label="Team &amp; Process Decisions"/>
 <category scheme="urn:rss-system-design:concern" term="business-fit" label="Business &amp; Product Drivers"/>
 <summary>OpenAI and Thrive Holdings describe Tax AI, which processed 7,000 returns for Crete firms and uses practitioner corrections, production traces and targeted evals to drive Codex-generated fixes.</summary>
+</entry>
+<entry>
+<title>Shaping Product Understanding with Contrastive Reinforcement Learning</title>
+<link href="https://www.etsy.com/codeascraft/shaping-product-understanding-with-contrastive-reinforcement-learning?_=1773321038210&amp;utm_source=OpenGraph&amp;utm_medium=PageTools&amp;utm_campaign=Share"/>
+<id>urn:rss-system-design:5c4cbf748e</id>
+<updated>2026-05-26T12:00:00Z</updated>
+<author><name>Etsy</name></author>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="search-recsys" label="Search &amp; Recommendations"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<summary>Shows the design decision to train Qwen3-VL-8B with GRPO on a reward from the margin between engaged and non-engaged listing similarity in a frozen two-tower retriever, instead of a fixed attribute schema, improving relevance macro F1 by 8.7%.</summary>
 </entry>
 <entry>
 <title>How Agoda Powers Multiple Travel Brands with One Design System</title>
@@ -8387,6 +8596,30 @@
 <summary>Agoda describes a topic-based system mapping 69 image tags and 45 review tags to shared topics, built as PySpark jobs on Kubeflow and served from Couchbase across 700M+ images.</summary>
 </entry>
 <entry>
+<title>Making Ads Count: Using MMoE and Auxiliary Tasks to Better Connect Buyers &amp; Sellers</title>
+<link href="https://www.etsy.com/codeascraft/making-ads-count-using-mmoe-and-auxiliary-tasks-to-better-connect-buyers--sellers?_=1773321038210&amp;utm_source=OpenGraph&amp;utm_medium=PageTools&amp;utm_campaign=Share"/>
+<id>urn:rss-system-design:41a95bd554</id>
+<updated>2026-03-20T12:00:00Z</updated>
+<author><name>Etsy</name></author>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="search-recsys" label="Search &amp; Recommendations"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<summary>Shows the design decision to replace the shared feed-forward layer of the Ads Search multitask ranking model with MMoE, choosing gate temperature scaling over expert dropout and keeping add-to-cart but dropping favorites as an auxiliary task.</summary>
+</entry>
+<entry>
+<title>Migrating Etsy’s database sharding to Vitess</title>
+<link href="https://www.etsy.com/codeascraft/migrating-etsyas-database-sharding-to-vitess?_=1773321038210&amp;utm_source=OpenGraph&amp;utm_medium=PageTools&amp;utm_campaign=Share"/>
+<id>urn:rss-system-design:0bb50856a2</id>
+<updated>2026-03-19T12:00:00Z</updated>
+<author><name>Etsy</name></author>
+<category scheme="urn:rss-system-design:subject" term="storage-caching" label="Databases, Storage &amp; Caching"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<summary>Shows the design decision to port random shard mappings into custom Vitess vindexes, a SQLite lookup plus hash hybrid, instead of resharding, removing the index database single point of failure across about 1,000 shards.</summary>
+</entry>
+<entry>
 <title>Declare and optimize with UNIQUE constraints on Databricks</title>
 <link href="https://www.databricks.com/blog/declare-and-optimize-unique-constraints-databricks"/>
 <id>urn:rss-system-design:16d6b636aa</id>
@@ -8437,6 +8670,19 @@
 <category scheme="urn:rss-system-design:concern" term="business-fit" label="Business &amp; Product Drivers"/>
 <category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
 <summary>OpenAI describes the in-house access engine behind Codex and Sora that combines rate limits and credits per request, using idempotent asynchronous debits and atomic balance updates for auditable billing.</summary>
+</entry>
+<entry>
+<title>Incremental rewind with Spark Declarative Pipelines</title>
+<link href="https://www.databricks.com/blog/incremental-rewind-spark-declarative-pipelines"/>
+<id>urn:rss-system-design:df74036025</id>
+<updated>2026-02-12T12:00:00Z</updated>
+<author><name>Databricks</name></author>
+<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
+<category scheme="urn:rss-system-design:subject" term="storage-caching" label="Databases, Storage &amp; Caching"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<category scheme="urn:rss-system-design:concern" term="consistency" label="Consistency &amp; Correctness"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<summary>Architecture walkthrough of rewinding a whole streaming pipeline instead of per-table RESTORE plus backfills, using consistent rewind points, control batches that skip already consumed data, 7-day checkpoint pinning and an Auto Loader rewind log.</summary>
 </entry>
 <entry>
 <title>Harness engineering: leveraging Codex in an agent-first world</title>
@@ -8505,6 +8751,20 @@
 <summary>OpenAI explains how one Azure PostgreSQL primary with nearly 50 read replicas serves millions of queries per second for ChatGPT, using read offload, PgBouncer, cache locking and rate limiting.</summary>
 </entry>
 <entry>
+<title>How Etsy Uses LLMs to Improve Search Relevance</title>
+<link href="https://www.etsy.com/codeascraft/how-etsy-uses-llms-to-improve-search-relevance?_=1773321038210&amp;utm_source=OpenGraph&amp;utm_medium=PageTools&amp;utm_campaign=Share"/>
+<id>urn:rss-system-design:c3972e5c4a</id>
+<updated>2026-01-16T12:00:00Z</updated>
+<author><name>Etsy</name></author>
+<category scheme="urn:rss-system-design:subject" term="search-recsys" label="Search &amp; Recommendations"/>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<summary>Shows the design decision to cascade an LLM annotator, a fine-tuned teacher and a two-tower student to trade accuracy against cost and latency, adding under 10ms to search and raising fully relevant listings from 58% to 62%.</summary>
+</entry>
+<entry>
 <title>Securing Coding Agents with OpenShell and Databricks Lakewatch</title>
 <link href="https://www.databricks.com/blog/securing-coding-agents-with-openshell-and-databricks-lakewatch"/>
 <id>urn:rss-system-design:5ecc7ca82f</id>
@@ -8530,10 +8790,35 @@
 <summary>Four OpenAI engineers used Codex to build the Sora Android app in 28 days, with hand-built architecture, planning before coding, parallel sessions and translation from the iOS code.</summary>
 </entry>
 <entry>
+<title>Reducing experiment duration with predicted control variates</title>
+<link href="https://www.etsy.com/codeascraft/reducing-experiment-duration-with-predicted-control-variates?_=1773321038210&amp;utm_source=OpenGraph&amp;utm_medium=PageTools&amp;utm_campaign=Share"/>
+<id>urn:rss-system-design:2291f1245a</id>
+<updated>2025-11-25T12:00:00Z</updated>
+<author><name>Etsy</name></author>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<summary>Shows the design decision to add LightGBM-predicted covariates (CUPAC) to the CUPED experimentation pipeline, raising average variance reduction from 7% to 27%, traded against per-metric model training and maintenance cost.</summary>
+</entry>
+<entry>
+<title>Improving performance by prefetching product pages from Etsy Search</title>
+<link href="https://www.etsy.com/codeascraft/search-prefetching-performance?_=1773321038210&amp;utm_source=OpenGraph&amp;utm_medium=PageTools&amp;utm_campaign=Share"/>
+<id>urn:rss-system-design:8e6a425b5c</id>
+<updated>2025-10-29T12:00:00Z</updated>
+<author><name>Etsy</name></author>
+<category scheme="urn:rss-system-design:subject" term="client-apps" label="Web &amp; Mobile Apps"/>
+<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<summary>Shows the design decision to prefetch rather than prerender listing pages with moderate eagerness, trading extra server requests (about 14 prefetches per activation) for a 23.6% faster p75 TTFB, plus deferring `view_listing` event logging until activation.</summary>
+</entry>
+<entry>
 <title>How we built OWL, the new architecture behind our ChatGPT-based browser, Atlas</title>
 <link href="https://openai.com/index/building-chatgpt-atlas"/>
 <id>urn:rss-system-design:b5d0db5c03</id>
-<updated>2025-10-29T12:00:00Z</updated>
+<updated>2025-10-29T11:59:59Z</updated>
 <author><name>OpenAI</name></author>
 <category scheme="urn:rss-system-design:subject" term="client-apps" label="Web &amp; Mobile Apps"/>
 <category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
@@ -8542,6 +8827,33 @@
 <category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
 <category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
 <summary>OpenAI describes OWL, its layer that runs the Chromium browser process outside the Atlas app over Mojo IPC, covering compositing, input forwarding and isolated agent sessions.</summary>
+</entry>
+<entry>
+<title>Understanding Etsy’s Vast Inventory with LLMs</title>
+<link href="https://www.etsy.com/codeascraft/understanding-etsyas-vast-inventory-with-llms?_=1773321038210&amp;utm_source=OpenGraph&amp;utm_medium=PageTools&amp;utm_campaign=Share"/>
+<id>urn:rss-system-design:2f4cccb5ab</id>
+<updated>2025-10-13T12:00:00Z</updated>
+<author><name>Etsy</name></author>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
+<category scheme="urn:rss-system-design:subject" term="search-recsys" label="Search &amp; Recommendations"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<summary>Shows the architecture of an LLM attribute extraction pipeline, with silver labels replacing costly human annotation, LiteLLM routing across regions, Pydantic validation and a pre-run evaluation gate, raising complete attribute coverage from 31% to 91%.</summary>
+</entry>
+<entry>
+<title>Unlocking Faster Insights with Experimenter-Defined Segmentations</title>
+<link href="https://www.etsy.com/codeascraft/unlocking-faster-insights-with-experimenter-defined-segmentations?_=1773321038210&amp;utm_source=OpenGraph&amp;utm_medium=PageTools&amp;utm_campaign=Share"/>
+<id>urn:rss-system-design:eabba0c9f1</id>
+<updated>2025-10-08T12:00:00Z</updated>
+<author><name>Etsy</name></author>
+<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<summary>Shows the design decision to model segmentations as SQL plus join-column configs and generate one pipeline task group per segmentation at runtime, isolating failures that previously delayed a single batch job, growing from 13 to 47 segmentations.</summary>
 </entry>
 <entry>
 <title>Part II: Challenges in Building a Real-Time Feature Engineering System</title>
@@ -8557,6 +8869,19 @@
 <summary>Gojek outlines six challenges in building a real-time feature engineering system for ML models, including misgauged features, OLAP versus OLTP feature disparity, non-reusable features, dynamic Kafka data and feature monitoring.</summary>
 </entry>
 <entry>
+<title>Building Etsy Buyer Profiles with LLMs</title>
+<link href="https://www.etsy.com/codeascraft/building-etsy-buyer-profiles-with-llms?_=1773321038210&amp;utm_source=OpenGraph&amp;utm_medium=PageTools&amp;utm_campaign=Share"/>
+<id>urn:rss-system-design:1d01649956</id>
+<updated>2025-09-03T12:00:00Z</updated>
+<author><name>Etsy</name></author>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:subject" term="search-recsys" label="Search &amp; Recommendations"/>
+<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<summary>Shows the design decisions that scaled LLM buyer profile generation, such as cutting session history from 2 years to 9 months and using a smaller model, reducing run time from 21 to 3 days per 10 million users.</summary>
+</entry>
+<entry>
 <title>Part-I: Proactive Risk Detection in Fintech: From Data to Real-Time Model Deployment</title>
 <link href="https://medium.com/gojekengineering/part-i-proactive-risk-detection-in-fintech-from-data-to-real-time-model-deployment-7c8c76bfdf0c?source=rss----3db38a207261--data_science"/>
 <id>urn:rss-system-design:772f840e6f</id>
@@ -8567,6 +8892,18 @@
 <category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
 <category scheme="urn:rss-system-design:concern" term="consistency" label="Consistency &amp; Correctness"/>
 <summary>Gojek explains moving from rule-based to model-based proactive risk detection and the steps for deploying real-time risk models, including closest-event triggering, a roughly 2-second latency target and feature categorization.</summary>
+</entry>
+<entry>
+<title>Context engineering case studies: Etsy-specific question answering</title>
+<link href="https://www.etsy.com/codeascraft/context-engineering-case-studies-etsy-specific-question-answering?_=1773321038210&amp;utm_source=OpenGraph&amp;utm_medium=PageTools&amp;utm_campaign=Share"/>
+<id>urn:rss-system-design:bb3e2c1973</id>
+<updated>2025-08-19T12:00:00Z</updated>
+<author><name>Etsy</name></author>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:subject" term="search-recsys" label="Search &amp; Recommendations"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<summary>Shows the design decision to use retrieval-augmented prompting rather than fine-tuning for question answering, with measured accuracy of about 86% on 40 policy questions and 72% on 50 forum questions, and where prompting failed.</summary>
 </entry>
 <entry>
 <title>Introducing xkafka — Kafka, but Simpler (for Go)</title>
@@ -8582,6 +8919,30 @@
 <summary>GoTo introduces xkafka, a Go library giving Kafka HTTP-like Message, Handler and Middleware abstractions, streaming and batch consumers, configurable concurrency, offset handling for delivery guarantees and layered error handling.</summary>
 </entry>
 <entry>
+<title>Behind the Scenes - A Glimpse into Tax Calculations</title>
+<link href="https://www.etsy.com/codeascraft/behind-the-scenes---a-glimpse-to-tax-calculations?_=1773321038210&amp;utm_source=OpenGraph&amp;utm_medium=PageTools&amp;utm_campaign=Share"/>
+<id>urn:rss-system-design:8d64868fb7</id>
+<updated>2025-03-29T12:00:00Z</updated>
+<author><name>Etsy</name></author>
+<category scheme="urn:rss-system-design:subject" term="service-architecture" label="Service Architecture &amp; APIs"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<category scheme="urn:rss-system-design:concern" term="business-fit" label="Business &amp; Product Drivers"/>
+<summary>Shows the architecture of tax calculation via the Vertex engine and the scaling decision to split quotation and distribution calls onto separate instances, load balanced by `cart_id` and `receipt_ids`, after report generation slowed checkout.</summary>
+</entry>
+<entry>
+<title>Adopting Jetpack Compose for Etsy’s Android App</title>
+<link href="https://www.etsy.com/codeascraft/adopting-jetpack-compose-for-etsy39s-android-app?_=1773321038210&amp;utm_source=OpenGraph&amp;utm_medium=PageTools&amp;utm_campaign=Share"/>
+<id>urn:rss-system-design:4fcf986e7a</id>
+<updated>2025-01-28T12:00:00Z</updated>
+<author><name>Etsy</name></author>
+<category scheme="urn:rss-system-design:subject" term="client-apps" label="Web &amp; Mobile Apps"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<category scheme="urn:rss-system-design:concern" term="team-process" label="Team &amp; Process Decisions"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<summary>Shows the decision to adopt Jetpack Compose gradually through View interoperability, design system components, an internal screen and bottom sheets before an A/B tested Shop screen rewrite that improved initial rendering time by 5%.</summary>
+</entry>
+<entry>
 <title>GoSage: How We Detect Fraud Syndicates at Gojek with Graph Neural Networks</title>
 <link href="https://medium.com/gojekengineering/gosage-how-we-detect-fraud-syndicates-at-gojek-with-graph-neural-networks-d4d0f4890de1?source=rss----3db38a207261--data_science"/>
 <id>urn:rss-system-design:b73d004f1b</id>
@@ -8592,6 +8953,18 @@
 <category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
 <category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
 <summary>Gojek describes GoSage, a graph neural network with hierarchical attention built on PyTorch Geometric that classifies entities in a customer and merchant interaction graph to detect collusion fraud.</summary>
+</entry>
+<entry>
+<title>Machine Learning in Content Moderation at Etsy</title>
+<link href="https://www.etsy.com/codeascraft/machine-learning-in-content-moderation-at-etsy?_=1773321038210&amp;utm_source=OpenGraph&amp;utm_medium=PageTools&amp;utm_campaign=Share"/>
+<id>urn:rss-system-design:ab575b9473</id>
+<updated>2024-08-06T12:00:00Z</updated>
+<author><name>Etsy</name></author>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
+<summary>Architecture walkthrough of a multimodal moderation model with ALBERT text and EfficientNet image encoders, late concatenation and focal loss, plus the precision-recall trade-off where recall had to be approximated from annotated data.</summary>
 </entry>
 <entry>
 <title>How Gojek Allocates Personalised Vouchers At Scale</title>
@@ -8606,6 +8979,56 @@
 <category scheme="urn:rss-system-design:concern" term="business-fit" label="Business &amp; Product Drivers"/>
 <category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
 <summary>Gojek describes its voucher allocation engine, which uses deep-learning causal inference to predict uplift and cost per customer and a knapsack optimiser under budget, with dbt, elementary and Hydra.</summary>
+</entry>
+<entry>
+<title>Enhancing Cloud Usage Forecasting, Monitoring &amp; Optimizing</title>
+<link href="https://www.etsy.com/codeascraft/enhancing-cloud-usage-forecasting-monitoring--optimizing?_=1773321038210&amp;utm_source=OpenGraph&amp;utm_medium=PageTools&amp;utm_campaign=Share"/>
+<id>urn:rss-system-design:8cbb82834b</id>
+<updated>2024-06-17T12:00:00Z</updated>
+<author><name>Etsy</name></author>
+<category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
+<category scheme="urn:rss-system-design:subject" term="observability-ops" label="Observability &amp; Operations"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<category scheme="urn:rss-system-design:concern" term="team-process" label="Team &amp; Process Decisions"/>
+<category scheme="urn:rss-system-design:concern" term="business-fit" label="Business &amp; Product Drivers"/>
+<summary>Shows the design of a cloud cost process built on a trailing cost per visit forecast, chosen after regression tests against headcount, GMV and revenue, and the decision not to charge costs back to teams to keep engineering velocity.</summary>
+</entry>
+<entry>
+<title>Efficient Visual Representation Learning And Evaluation</title>
+<link href="https://www.etsy.com/codeascraft/efficient-visual-representation-learning-and-evaluation?_=1773321038210&amp;utm_source=OpenGraph&amp;utm_medium=PageTools&amp;utm_campaign=Share"/>
+<id>urn:rss-system-design:7fb46951b3</id>
+<updated>2024-06-07T12:00:00Z</updated>
+<author><name>Etsy</name></author>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="search-recsys" label="Search &amp; Recommendations"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<summary>Shows the design decision between EfficientNetB0, about 5M parameters at 1.7ms on iPhone 12, and EfficientFormer-l3, about 30M parameters at 2.7ms with higher accuracy, for online visual embeddings, a trade-off of latency against accuracy.</summary>
+</entry>
+<entry>
+<title>Macramé: Untangling the Knot on the Etsy Android Listing Screen</title>
+<link href="https://www.etsy.com/codeascraft/macrame-untangling-the-knot-on-the-android-listing-screen?_=1773321038210&amp;utm_source=OpenGraph&amp;utm_medium=PageTools&amp;utm_campaign=Share"/>
+<id>urn:rss-system-design:aa9d0301c3</id>
+<updated>2024-03-18T12:00:00Z</updated>
+<author><name>Etsy</name></author>
+<category scheme="urn:rss-system-design:subject" term="client-apps" label="Web &amp; Mobile Apps"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<summary>Shows the design decision to rebuild a 4000-line listing Fragment as a reactive architecture with one immutable State and small Handlers, trading boilerplate and harder debugging for 76% business-logic test coverage and 18% faster Time to First Content.</summary>
+</entry>
+<entry>
+<title>How We Built The Deals Tab in Swift UI</title>
+<link href="https://www.etsy.com/codeascraft/how-we-built-the-deals-tab-in-swift-ui?_=1773321038210&amp;utm_source=OpenGraph&amp;utm_medium=PageTools&amp;utm_campaign=Share"/>
+<id>urn:rss-system-design:3074129af2</id>
+<updated>2024-03-05T12:00:00Z</updated>
+<author><name>Etsy</name></author>
+<category scheme="urn:rss-system-design:subject" term="client-apps" label="Web &amp; Mobile Apps"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<category scheme="urn:rss-system-design:concern" term="business-fit" label="Business &amp; Product Drivers"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<summary>Shows the design decision to build the Deals tab in a separate Swift UI Tuist module while delegating navigation and legacy Objective-C listing cards back to UIKit, trading a full rewrite for meeting the Cyber Week deadline.</summary>
 </entry>
 <entry>
 <title>Evolution of Bid Notifications to Courier</title>
@@ -8646,6 +9069,18 @@
 <category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
 <category scheme="urn:rss-system-design:concern" term="team-process" label="Team &amp; Process Decisions"/>
 <summary>Gojek describes the results of modularizing its Android driver app, with CI builds dropping from about 30 to a little over 20 minutes and app-module classes falling from 78% to 68%.</summary>
+</entry>
+<entry>
+<title>The AR Measuring Box: Etsy's answer to Big Tape Measure</title>
+<link href="https://www.etsy.com/codeascraft/the-ar-measuring-box-etsys-answer-to-big-tape-measure?_=1773321038210&amp;utm_source=OpenGraph&amp;utm_medium=PageTools&amp;utm_campaign=Share"/>
+<id>urn:rss-system-design:f46d47bd0d</id>
+<updated>2023-09-18T12:00:00Z</updated>
+<author><name>Etsy</name></author>
+<category scheme="urn:rss-system-design:subject" term="client-apps" label="Web &amp; Mobile Apps"/>
+<category scheme="urn:rss-system-design:subject" term="service-architecture" label="Service Architecture &amp; APIs"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<summary>Shows the design decision to move dimension parsing from the iOS client to the backend, decoupling it from app releases and enabling caching, a database backfill and Android support, plus the LiDAR mesh occlusion design.</summary>
 </entry>
 <entry>
 <title>Modularizing Our Driver App For Android: The Process (Part-2)</title>
