@@ -5,8 +5,46 @@
 <link rel="self" href="https://abhishekr3.github.io/rss-system-design/top3_picks.xml"/>
 <link rel="alternate" type="text/html" href="https://abhishekr3.github.io/rss-system-design/"/>
 <id>urn:rss-system-design:top3-picks</id>
-<updated>2026-12-02T12:00:00Z</updated>
+<updated>2026-12-03T12:00:00Z</updated>
 <author><name>rss-triage</name></author>
+<entry>
+<title>From code generation to trustworthy delivery: Meituan's AIDE data development agent in practice (translated from Chinese)</title>
+<link href="https://tech-meituan-com.translate.goog/2026/12/03/Agent-AIDE-in-meituan.html?_x_tr_sl=zh-CN&amp;_x_tr_tl=en&amp;_x_tr_hl=en&amp;_x_tr_pto=wapp"/>
+<id>urn:rss-system-design:top3:1cd70ebf9d</id>
+<updated>2026-12-03T12:00:00Z</updated>
+<author><name>Meituan</name></author>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="team-process" label="Team &amp; Process Decisions"/>
+<summary>Shows the architecture decision to run AIDE as a single main agent with on-demand expert delegation over separate user, rule and asset systems, with risk-tiered human confirmation, platform checks and bounded retries for production data changes.</summary>
+</entry>
+<entry>
+<title>Embracing AI: How Writing Less Code Accelerated Engineering by 10x</title>
+<link href="https://engineering.salesforce.com/embracing-ai-how-writing-less-code-accelerated-engineering-by-10x/"/>
+<id>urn:rss-system-design:top3:01c313e37b</id>
+<updated>2026-12-03T11:59:59Z</updated>
+<author><name>Salesforce</name></author>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:concern" term="team-process" label="Team &amp; Process Decisions"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<summary>Shows the process decision to have FDEs generate Agent Script through reusable Claude skills and validate it with simulated voice calls, since transcript tests missed timing, speech and interruption failures; deployments fell from five or six months to weeks.</summary>
+</entry>
+<entry>
+<title>Making an AI agent cite a source for every claim</title>
+<link href="https://stackoverflow.blog/2026/12/03/making-an-ai-agent-cite-a-source-for-every-claim/"/>
+<id>urn:rss-system-design:top3:1f26d57441</id>
+<updated>2026-12-03T11:59:58Z</updated>
+<author><name>Stack Overflow</name></author>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:concern" term="consistency" label="Consistency &amp; Correctness"/>
+<category scheme="urn:rss-system-design:concern" term="business-fit" label="Business &amp; Product Drivers"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<summary>Shows the design decision to enforce citations in code after the model answers, dropping unsourced statements, and the failure that led version 1.141.4 to stop the server attaching sources by word overlap.</summary>
+</entry>
 <entry>
 <title>Benchmarking MoE Training on Ironwood, Part 2: Pursuing peak performance</title>
 <link href="https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance/"/>
@@ -138,22 +176,10 @@
 <summary>Shows the training pipeline design decision between direct small-model training and enlarge-and-prune under full-cost accounting, with IDEA Prune unifying pretraining, iterative pruning and recovery under one cosine schedule for 2.8B to 1.3B models.</summary>
 </entry>
 <entry>
-<title>Training and Serving Multimodal LLMs in Production</title>
-<link href="https://www.canva.dev/blog/engineering/local-jev-multimodal-llms-in-production/"/>
-<id>urn:rss-system-design:top3:45c8799957</id>
-<updated>2026-11-29T11:59:59Z</updated>
-<author><name>Canva</name></author>
-<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
-<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
-<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
-<category scheme="urn:rss-system-design:concern" term="business-fit" label="Business &amp; Product Drivers"/>
-<summary>Shows the decision to replace third-party LLMs with a fine-tuned Qwen3.5-4B model on own GPUs, cutting costs by 85%, and a template-based speculative decoding design that cut p50 latency from 3.5 s to 240 ms.</summary>
-</entry>
-<entry>
 <title>Scaling metrics queries for AI workloads with Distributed DataFusion</title>
 <link href="https://www.datadoghq.com/blog/engineering/distributed-datafusion-metrics-queries/"/>
 <id>urn:rss-system-design:top3:f76418e98c</id>
-<updated>2026-11-29T11:59:58Z</updated>
+<updated>2026-11-29T11:59:59Z</updated>
 <author><name>Datadog</name></author>
 <category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
 <category scheme="urn:rss-system-design:subject" term="storage-caching" label="Databases, Storage &amp; Caching"/>
@@ -161,6 +187,19 @@
 <category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
 <category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
 <summary>Shows the design decision to distribute DataFusion query plans across workers via network shuffles, then remove one shuffle and hash string tags early, cutting a benchmark from 188.01 ms to 42.2 ms.</summary>
+</entry>
+<entry>
+<title>Why We're Doubling Down on One Codebase: Zalando's Mobile Apps on React Native</title>
+<link href="https://engineering.zalando.com/posts/2026/11/doubling-down-on-one-codebase.html"/>
+<id>urn:rss-system-design:top3:edd4572851</id>
+<updated>2026-11-29T11:59:58Z</updated>
+<author><name>Zalando</name></author>
+<category scheme="urn:rss-system-design:subject" term="client-apps" label="Web &amp; Mobile Apps"/>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<category scheme="urn:rss-system-design:concern" term="business-fit" label="Business &amp; Product Drivers"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<summary>Shows the design decision to keep one React Native codebase for iOS and Android, with a platform-independent Rendering Engine core and adapters, in-house `bsdiff`-based over-the-air updates, and the cost of temporary native bridges during the brownfield migration.</summary>
 </entry>
 <entry>
 <title>20s to 4s: How Query Categorization Fixed Text2SQL at Scale</title>
