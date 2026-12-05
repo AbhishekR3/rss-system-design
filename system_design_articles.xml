@@ -5,8 +5,151 @@
 <link rel="self" href="https://abhishekr3.github.io/rss-system-design/system_design_articles.xml"/>
 <link rel="alternate" type="text/html" href="https://abhishekr3.github.io/rss-system-design/"/>
 <id>urn:rss-system-design:system-design-articles</id>
-<updated>2026-12-03T12:00:00Z</updated>
+<updated>2026-12-04T12:00:00Z</updated>
 <author><name>rss-triage</name></author>
+<entry>
+<title>Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling</title>
+<link href="https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/"/>
+<id>urn:rss-system-design:8f6961c6d9</id>
+<updated>2026-12-04T12:00:00Z</updated>
+<author><name>Meta</name></author>
+<category scheme="urn:rss-system-design:subject" term="search-recsys" label="Search &amp; Recommendations"/>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<summary>Shows the design decision to replace LastN history with RAG-style retrieval over indexed engagement history, using MMR for diversity, weekly chunking, quantization and asynchronous indexing to fit the ranking latency budget.</summary>
+</entry>
+<entry>
+<title>Closing the Loop on Agent Skills</title>
+<link href="https://www.godaddy.com/resources/news/closing-the-loop-on-agent-skills"/>
+<id>urn:rss-system-design:bf64c1cde6</id>
+<updated>2026-12-04T11:59:59Z</updated>
+<author><name>GoDaddy</name></author>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:concern" term="team-process" label="Team &amp; Process Decisions"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
+<summary>Shows an architecture walkthrough of Cyclone, which keeps skill content in git while a PostgreSQL catalog indexes it and opt-in Claude Code hooks report usage, and notes that usage data did not solve discovery.</summary>
+</entry>
+<entry>
+<title>A guide to improve your brand safety</title>
+<link href="https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks/"/>
+<id>urn:rss-system-design:5e4d352c37</id>
+<updated>2026-12-04T11:59:58Z</updated>
+<author><name>Google</name></author>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:subject" term="observability-ops" label="Observability &amp; Operations"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<summary>Describes a reference design for monitoring AI agent output, choosing three-tier stratified sampling over random sampling, with embedding-based outlier routing to full review and sample sizes set by risk appetite.</summary>
+</entry>
+<entry>
+<title>How GKE customers use Managed Lustre to keep accelerators busy during AI training and inference</title>
+<link href="https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre/"/>
+<id>urn:rss-system-design:5333348cdb</id>
+<updated>2026-12-04T11:59:57Z</updated>
+<author><name>Google</name></author>
+<category scheme="urn:rss-system-design:subject" term="storage-caching" label="Databases, Storage &amp; Caching"/>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<summary>Shows the design decision to replace node-local NVMe SSDs with a shared Managed Lustre namespace for training data, checkpoints and a three-tier KV cache, trading local reads for preemption recovery and cross-pod cache reuse.</summary>
+</entry>
+<entry>
+<title>Modernizing cross-border payment settlement with Google Cloud Universal Ledger</title>
+<link href="https://cloud.google.com/blog/topics/financial-services/modernizing-cross-border-payment-settlement-with-google-cloud-universal-ledger/"/>
+<id>urn:rss-system-design:3ea3860903</id>
+<updated>2026-12-04T11:59:56Z</updated>
+<author><name>Google</name></author>
+<category scheme="urn:rss-system-design:subject" term="service-architecture" label="Service Architecture &amp; APIs"/>
+<category scheme="urn:rss-system-design:subject" term="security-systems" label="Security &amp; Identity"/>
+<category scheme="urn:rss-system-design:concern" term="consistency" label="Consistency &amp; Correctness"/>
+<category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
+<category scheme="urn:rss-system-design:concern" term="business-fit" label="Business &amp; Product Drivers"/>
+<summary>Walks through an overlay connector architecture that bridges existing core banking APIs to GCUL without replacing the core, with a four-step atomic transfer that settles or reverts, and mTLS and HSM key custody.</summary>
+</entry>
+<entry>
+<title>The art of sending less: reducing mobile API payloads without breaking clients</title>
+<link href="https://engineering.grab.com/art-of-sending-less"/>
+<id>urn:rss-system-design:dee9814c0f</id>
+<updated>2026-12-04T11:59:55Z</updated>
+<author><name>Grab</name></author>
+<category scheme="urn:rss-system-design:subject" term="service-architecture" label="Service Architecture &amp; APIs"/>
+<category scheme="urn:rss-system-design:subject" term="client-apps" label="Web &amp; Mobile Apps"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<summary>Shows the design decision to normalize repeated modifier groups into entity pools while clients rebuild the legacy model, with a legacy-format retry fallback; it cut average response bytes by about 20% but added Android reconstruction work.</summary>
+</entry>
+<entry>
+<title>How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models</title>
+<link href="https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/"/>
+<id>urn:rss-system-design:fddf6e2341</id>
+<updated>2026-12-04T11:59:54Z</updated>
+<author><name>NVIDIA</name></author>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<summary>Walks through the architecture of an agentic, measurement-gated tuning loop for LLM serving that searches KV cache precision, batching, CUDA graphs and speculative decoding under a 20 ms ITL limit, reaching a 1.39x geometric mean throughput gain.</summary>
+</entry>
+<entry>
+<title>Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization</title>
+<link href="https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/"/>
+<id>urn:rss-system-design:da23ca7d12</id>
+<updated>2026-12-04T11:59:53Z</updated>
+<author><name>NVIDIA</name></author>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="observability-ops" label="Observability &amp; Operations"/>
+<category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<summary>Shows the design decision to estimate training efficiency from DCGM tensor pipe activity and SM clock instead of FLOPs formulas, trading exclusion of non-matmul work and inclusion of padding for fleet-wide collection.</summary>
+</entry>
+<entry>
+<title>When code is no longer the bottleneck: upstream and downstream of the SDLC under pressure (translated from French)</title>
+<link href="https://blog-octo-com.translate.goog/quand-le-code-nest-plus-le-goulot-detranglement--lamont-et-laval-du-sdlc-sous-pression?_x_tr_sl=fr&amp;_x_tr_tl=en&amp;_x_tr_hl=en&amp;_x_tr_pto=wapp"/>
+<id>urn:rss-system-design:22046970a3</id>
+<updated>2026-12-04T11:59:52Z</updated>
+<author><name>OCTO Technology</name></author>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:concern" term="team-process" label="Team &amp; Process Decisions"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<summary>Discusses the design decision to move some validation after merge and before deployment, splitting checks into a blocking per-change loop and a system-coherence loop using architecture fitness functions.</summary>
+</entry>
+<entry>
+<title>Product option standardization: Making product choices clear to AI</title>
+<link href="https://shopify.engineering/option-standardization"/>
+<id>urn:rss-system-design:a76e023376</id>
+<updated>2026-12-04T11:59:51Z</updated>
+<author><name>Shopify</name></author>
+<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<summary>Walks through the design decision to separate a Build pipeline that extends the taxonomy and mappings from an Apply pipeline that standardizes variant options, with embedding retrieval, four LLM judges and a distilled Option Mining model.</summary>
+</entry>
+<entry>
+<title>How Uber Validates Failover Resilience In Production</title>
+<link href="https://www.uber.com/us/en/blog/validating-production-failovers/"/>
+<id>urn:rss-system-design:4ef572e653</id>
+<updated>2026-12-04T11:59:50Z</updated>
+<author><name>Uber</name></author>
+<category scheme="urn:rss-system-design:subject" term="observability-ops" label="Observability &amp; Operations"/>
+<category scheme="urn:rss-system-design:subject" term="networking-edge" label="Networking &amp; Edge"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<summary>Shows the design decision to validate failover capacity by draining live traffic through Muttley onto fewer instances instead of staging load tests, after an October 2020 failover outage, with PID-driven shifting and automatic aborts.</summary>
+</entry>
 <entry>
 <title>Workflows and Durable Execution: Beyond Request-Response</title>
 <link href="https://blog.bytebytego.com/p/workflows-and-durable-execution-beyond"/>
@@ -8717,6 +8860,19 @@
 <summary>Shows design decisions for scaling Databricks Apps: scaling up versus out by which limit is hit first, soft versus hard session state, and budgeting Lakebase connections as instances times workers times pool size.</summary>
 </entry>
 <entry>
+<title>Your CI Pipeline Is the Speed Limit for AI Agents</title>
+<link href="https://tech.trivago.com/post/2026-05-12-turning-build-time-into-flow-time/"/>
+<id>urn:rss-system-design:7bfbe9fa46</id>
+<updated>2026-05-11T11:59:57Z</updated>
+<author><name>trivago</name></author>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<summary>Shows a failure analysis of a slow CI pipeline, tracing the wait to cache eviction, a leftover `--rerun-tasks` flag, building all fourteen services and a small runner pool, cutting peak wait from 14.3 to 6.3 minutes.</summary>
+</entry>
+<entry>
 <title>Unlocking large scale AI training networks with MRC (Multipath Reliable Connection)</title>
 <link href="https://openai.com/index/mrc-supercomputer-networking"/>
 <id>urn:rss-system-design:a654fb6681</id>
@@ -8780,6 +8936,19 @@
 <category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
 <category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
 <summary>OpenAI explains how a WebSocket mode with a connection-scoped in-memory cache made Responses API agent loops 40% faster end-to-end and let GPT‑5.3‑Codex‑Spark reach its 1,000 TPS target.</summary>
+</entry>
+<entry>
+<title>Fair and adaptive admission control for multi-tenant systems</title>
+<link href="https://www.databricks.com/blog/fair-and-adaptive-admission-control-multi-tenant-systems"/>
+<id>urn:rss-system-design:a5cfe496ed</id>
+<updated>2026-04-12T12:00:00Z</updated>
+<author><name>Databricks</name></author>
+<category scheme="urn:rss-system-design:subject" term="service-architecture" label="Service Architecture &amp; APIs"/>
+<category scheme="urn:rss-system-design:subject" term="networking-edge" label="Networking &amp; Edge"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<summary>Walks through the decision to add adaptive admission control to the RPC framework instead of relying on static limits, using JVM hiccup signals, tenant-fair queuing and per-request executors, raising non-offending availability from 91.43% to 99.79%.</summary>
 </entry>
 <entry>
 <title>Say What You See: Building Multimodal Content Signals at Scale</title>
