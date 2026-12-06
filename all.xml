@@ -5,13 +5,49 @@
 <link rel="self" href="https://abhishekr3.github.io/rss-system-design/all.xml"/>
 <link rel="alternate" type="text/html" href="https://abhishekr3.github.io/rss-system-design/?show=all"/>
 <id>urn:rss-system-design:all-public</id>
-<updated>2026-12-04T12:00:00Z</updated>
+<updated>2026-12-05T12:00:00Z</updated>
 <author><name>rss-triage</name></author>
+<entry>
+<title>CoRe: Jointly Learning Contextual Representations for Understanding and Generation</title>
+<link href="https://machinelearning.apple.com/research/core-contextual-representations"/>
+<id>urn:rss-system-design:all:0c8c8bc907</id>
+<updated>2026-12-04T12:00:00Z</updated>
+<author><name>Apple</name></author>
+<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<summary>Shows the model design decision to have understanding and generation share one contextual representation per modality, compared at equal data against a frozen understanding-only representation, with a 383M-parameter model reaching COCO-30K FID 10.10.</summary>
+</entry>
+<entry>
+<title>Beyond the Blue Book: The Challenge of Distributed Business Processes (translated from French)</title>
+<link href="https://blog-octo-com.translate.goog/au-dela-du-livre-bleu--le-defi-des-processus-metier-distribues?_x_tr_sl=fr&amp;_x_tr_tl=en&amp;_x_tr_hl=en&amp;_x_tr_pto=wapp"/>
+<id>urn:rss-system-design:all:317863fa8f</id>
+<updated>2026-12-05T12:00:00Z</updated>
+<author><name>OCTO Technology</name></author>
+<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
+<category scheme="urn:rss-system-design:subject" term="service-architecture" label="Service Architecture &amp; APIs"/>
+<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
+<category scheme="urn:rss-system-design:concern" term="consistency" label="Consistency &amp; Correctness"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<summary>Shows the design decision between orchestrated and choreographed Sagas across Bounded Contexts, analyzing six Process Manager failure scenarios and the Transactional Outbox, idempotency and durable messaging each one requires.</summary>
+</entry>
+<entry>
+<title>EP235: Classic RAG, GraphRAG &amp; Agentic RAG</title>
+<link href="https://blog.bytebytego.com/p/ep235-classic-rag-graphrag-and-agentic"/>
+<id>urn:rss-system-design:all:baca129674</id>
+<updated>2026-12-05T11:59:59Z</updated>
+<author><name>ByteByteGo</name></author>
+<category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:subject" term="service-architecture" label="Service Architecture &amp; APIs"/>
+<category scheme="urn:rss-system-design:subject" term="security-systems" label="Security &amp; Identity"/>
+<summary>Not picked: A newsletter roundup of short concept explainers with no concrete system or trade-off analysis.</summary>
+</entry>
 <entry>
 <title>We're hiring at ByteByteGo</title>
 <link href="https://blog.bytebytego.com/p/were-hiring-at-bytebytego"/>
 <id>urn:rss-system-design:all:0f69425b63</id>
-<updated>2026-12-04T12:00:00Z</updated>
+<updated>2026-12-04T11:59:59Z</updated>
 <author><name>ByteByteGo</name></author>
 <category scheme="urn:rss-system-design:status" term="unchecked" label="Not classified: too short or could not be read"/>
 <summary>Not classified: too short or could not be read.</summary>
@@ -20,7 +56,7 @@
 <title>When code is no longer the bottleneck: upstream and downstream of the SDLC under pressure (translated from French)</title>
 <link href="https://blog-octo-com.translate.goog/quand-le-code-nest-plus-le-goulot-detranglement--lamont-et-laval-du-sdlc-sous-pression?_x_tr_sl=fr&amp;_x_tr_tl=en&amp;_x_tr_hl=en&amp;_x_tr_pto=wapp"/>
 <id>urn:rss-system-design:all:22046970a3</id>
-<updated>2026-12-04T11:59:59Z</updated>
+<updated>2026-12-04T11:59:58Z</updated>
 <author><name>OCTO Technology</name></author>
 <category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
 <category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
@@ -33,7 +69,7 @@
 <title>Modernizing cross-border payment settlement with Google Cloud Universal Ledger</title>
 <link href="https://cloud.google.com/blog/topics/financial-services/modernizing-cross-border-payment-settlement-with-google-cloud-universal-ledger/"/>
 <id>urn:rss-system-design:all:3ea3860903</id>
-<updated>2026-12-04T11:59:58Z</updated>
+<updated>2026-12-04T11:59:57Z</updated>
 <author><name>Google</name></author>
 <category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
 <category scheme="urn:rss-system-design:subject" term="service-architecture" label="Service Architecture &amp; APIs"/>
@@ -47,7 +83,7 @@
 <title>Add a knowledge and context layer to Gemini with the Neo4j Agent</title>
 <link href="https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent/"/>
 <id>urn:rss-system-design:all:48527a0617</id>
-<updated>2026-12-04T11:59:57Z</updated>
+<updated>2026-12-04T11:59:56Z</updated>
 <author><name>Google</name></author>
 <category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
 <category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
@@ -57,7 +93,7 @@
 <title>How GKE customers use Managed Lustre to keep accelerators busy during AI training and inference</title>
 <link href="https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre/"/>
 <id>urn:rss-system-design:all:5333348cdb</id>
-<updated>2026-12-04T11:59:56Z</updated>
+<updated>2026-12-04T11:59:55Z</updated>
 <author><name>Google</name></author>
 <category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
 <category scheme="urn:rss-system-design:subject" term="storage-caching" label="Databases, Storage &amp; Caching"/>
@@ -72,7 +108,7 @@
 <title>A guide to improve your brand safety</title>
 <link href="https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks/"/>
 <id>urn:rss-system-design:all:5e4d352c37</id>
-<updated>2026-12-04T11:59:55Z</updated>
+<updated>2026-12-04T11:59:54Z</updated>
 <author><name>Google</name></author>
 <category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
 <category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
@@ -99,7 +135,7 @@
 <title>Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling</title>
 <link href="https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/"/>
 <id>urn:rss-system-design:all:8f6961c6d9</id>
-<updated>2026-12-04T11:59:54Z</updated>
+<updated>2026-12-04T11:59:53Z</updated>
 <author><name>Meta</name></author>
 <category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
 <category scheme="urn:rss-system-design:subject" term="search-recsys" label="Search &amp; Recommendations"/>
@@ -127,7 +163,7 @@
 <title>Product option standardization: Making product choices clear to AI</title>
 <link href="https://shopify.engineering/option-standardization"/>
 <id>urn:rss-system-design:all:a76e023376</id>
-<updated>2026-12-04T11:59:53Z</updated>
+<updated>2026-12-04T11:59:52Z</updated>
 <author><name>Shopify</name></author>
 <category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
 <category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
@@ -141,7 +177,7 @@
 <title>Inside Shopify's BFCM war room</title>
 <link href="https://shopify.engineering/bfcm-war-room"/>
 <id>urn:rss-system-design:all:b245a27942</id>
-<updated>2026-12-04T11:59:52Z</updated>
+<updated>2026-12-04T11:59:51Z</updated>
 <author><name>Shopify</name></author>
 <category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
 <category scheme="urn:rss-system-design:subject" term="org-community" label="Not System Design"/>
@@ -151,7 +187,7 @@
 <title>Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization</title>
 <link href="https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/"/>
 <id>urn:rss-system-design:all:da23ca7d12</id>
-<updated>2026-12-04T11:59:51Z</updated>
+<updated>2026-12-04T11:59:50Z</updated>
 <author><name>NVIDIA</name></author>
 <category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
 <category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
@@ -166,7 +202,7 @@
 <title>How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models</title>
 <link href="https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/"/>
 <id>urn:rss-system-design:all:fddf6e2341</id>
-<updated>2026-12-04T11:59:50Z</updated>
+<updated>2026-12-04T11:59:49Z</updated>
 <author><name>NVIDIA</name></author>
 <category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
 <category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
@@ -315,7 +351,7 @@
 <title>How Uber Validates Failover Resilience In Production</title>
 <link href="https://www.uber.com/us/en/blog/validating-production-failovers/"/>
 <id>urn:rss-system-design:all:4ef572e653</id>
-<updated>2026-12-04T11:59:49Z</updated>
+<updated>2026-12-04T11:59:48Z</updated>
 <author><name>Uber</name></author>
 <category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
 <category scheme="urn:rss-system-design:subject" term="observability-ops" label="Observability &amp; Operations"/>
@@ -339,7 +375,7 @@
 <title>Escaping the "large language molasses" of the agentic web</title>
 <link href="https://stackoverflow.blog/2026/12/04/large-language-molasses-of-the-agentic-web/"/>
 <id>urn:rss-system-design:all:61c8b945a8</id>
-<updated>2026-12-04T11:59:48Z</updated>
+<updated>2026-12-04T11:59:47Z</updated>
 <author><name>Stack Overflow</name></author>
 <category scheme="urn:rss-system-design:status" term="unchecked" label="Not classified: too short or could not be read"/>
 <summary>Not classified: too short or could not be read.</summary>
@@ -445,7 +481,7 @@
 <title>Closing the Loop on Agent Skills</title>
 <link href="https://www.godaddy.com/resources/news/closing-the-loop-on-agent-skills"/>
 <id>urn:rss-system-design:all:bf64c1cde6</id>
-<updated>2026-12-04T11:59:47Z</updated>
+<updated>2026-12-04T11:59:46Z</updated>
 <author><name>GoDaddy</name></author>
 <category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
 <category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
@@ -471,7 +507,7 @@
 <title>The art of sending less: reducing mobile API payloads without breaking clients</title>
 <link href="https://engineering.grab.com/art-of-sending-less"/>
 <id>urn:rss-system-design:all:dee9814c0f</id>
-<updated>2026-12-04T11:59:46Z</updated>
+<updated>2026-12-04T11:59:45Z</updated>
 <author><name>Grab</name></author>
 <category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
 <category scheme="urn:rss-system-design:subject" term="service-architecture" label="Service Architecture &amp; APIs"/>
@@ -12628,42 +12664,5 @@
 <category scheme="urn:rss-system-design:subject" term="search-recsys" label="Search &amp; Recommendations"/>
 <category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
 <summary>Meta moved its GEM ads recommendation foundation model from per-surface optimization to one central model, with a new architecture, knowledge transfer, cross-domain training and more efficient GPU training.</summary>
-</entry>
-<entry>
-<title>Announcing pg_vectorsearch: Scalable Open-Source Vector Search in PostgreSQL</title>
-<link href="https://www.tigerdata.com/blog/announcing-pg_vectorsearch-scalable-open-source-vector-search-postgresql"/>
-<id>urn:rss-system-design:all:20f7187768</id>
-<updated>2026-10-13T11:59:51Z</updated>
-<author><name>Timescale</name></author>
-<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
-<category scheme="urn:rss-system-design:subject" term="search-recsys" label="Search &amp; Recommendations"/>
-<category scheme="urn:rss-system-design:subject" term="storage-caching" label="Databases, Storage &amp; Caching"/>
-<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
-<summary>Tiger Data introduces pg_vectorsearch, an open-source PostgreSQL extension whose partition-based PRISM index replaces graph-based vector indexing, with benchmarks against pgvector's HNSW.</summary>
-</entry>
-<entry>
-<title>CASTLE: training natural language search before the first real query</title>
-<link href="https://medium.com/airbnb-engineering/castle-training-natural-language-search-before-the-first-real-query-3818ef8b4828?source=rss----53c7c27702d5---4"/>
-<id>urn:rss-system-design:all:23358fac72</id>
-<updated>2026-10-13T11:59:50Z</updated>
-<author><name>Airbnb</name></author>
-<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
-<category scheme="urn:rss-system-design:subject" term="search-recsys" label="Search &amp; Recommendations"/>
-<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
-<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
-<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
-<summary>Airbnb built CASTLE, which generates synthetic queries and relevance labels from de-identified booking sessions to train natural language search before any real queries exist.</summary>
-</entry>
-<entry>
-<title>Rewinding the exponential: How we keep hardware usage down</title>
-<link href="https://blog.cloudflare.com/rewinding-the-exponential/"/>
-<id>urn:rss-system-design:all:6f6e1a4486</id>
-<updated>2026-10-13T11:59:49Z</updated>
-<author><name>Cloudflare</name></author>
-<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
-<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
-<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
-<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
-<summary>Cloudflare describes five data pipeline changes, from splitting a monolithic schema to zstd compression, replication, sampling and aggregation, that deferred about two and a half years of hardware growth.</summary>
 </entry>
 </feed>

@@ -5,8 +5,20 @@
 <link rel="self" href="https://abhishekr3.github.io/rss-system-design/top3_picks.xml"/>
 <link rel="alternate" type="text/html" href="https://abhishekr3.github.io/rss-system-design/"/>
 <id>urn:rss-system-design:top3-picks</id>
-<updated>2026-12-04T12:00:00Z</updated>
+<updated>2026-12-05T12:00:00Z</updated>
 <author><name>rss-triage</name></author>
+<entry>
+<title>Beyond the Blue Book: The Challenge of Distributed Business Processes (translated from French)</title>
+<link href="https://blog-octo-com.translate.goog/au-dela-du-livre-bleu--le-defi-des-processus-metier-distribues?_x_tr_sl=fr&amp;_x_tr_tl=en&amp;_x_tr_hl=en&amp;_x_tr_pto=wapp"/>
+<id>urn:rss-system-design:top3:317863fa8f</id>
+<updated>2026-12-05T12:00:00Z</updated>
+<author><name>OCTO Technology</name></author>
+<category scheme="urn:rss-system-design:subject" term="service-architecture" label="Service Architecture &amp; APIs"/>
+<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
+<category scheme="urn:rss-system-design:concern" term="consistency" label="Consistency &amp; Correctness"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<summary>Shows the design decision between orchestrated and choreographed Sagas across Bounded Contexts, analyzing six Process Manager failure scenarios and the Transactional Outbox, idempotency and durable messaging each one requires.</summary>
+</entry>
 <entry>
 <title>Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling</title>
 <link href="https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/"/>
@@ -21,10 +33,24 @@
 <summary>Shows the design decision to replace LastN history with RAG-style retrieval over indexed engagement history, using MMR for diversity, weekly chunking, quantization and asynchronous indexing to fit the ranking latency budget.</summary>
 </entry>
 <entry>
+<title>Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization</title>
+<link href="https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/"/>
+<id>urn:rss-system-design:top3:da23ca7d12</id>
+<updated>2026-12-04T11:59:59Z</updated>
+<author><name>NVIDIA</name></author>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="observability-ops" label="Observability &amp; Operations"/>
+<category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<summary>Shows the design decision to estimate training efficiency from DCGM tensor pipe activity and SM clock instead of FLOPs formulas, trading exclusion of non-matmul work and inclusion of padding for fleet-wide collection.</summary>
+</entry>
+<entry>
 <title>Product option standardization: Making product choices clear to AI</title>
 <link href="https://shopify.engineering/option-standardization"/>
 <id>urn:rss-system-design:top3:a76e023376</id>
-<updated>2026-12-04T11:59:59Z</updated>
+<updated>2026-12-04T11:59:58Z</updated>
 <author><name>Shopify</name></author>
 <category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
 <category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
@@ -32,19 +58,6 @@
 <category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
 <category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
 <summary>Walks through the design decision to separate a Build pipeline that extends the taxonomy and mappings from an Apply pipeline that standardizes variant options, with embedding retrieval, four LLM judges and a distilled Option Mining model.</summary>
-</entry>
-<entry>
-<title>How Uber Validates Failover Resilience In Production</title>
-<link href="https://www.uber.com/us/en/blog/validating-production-failovers/"/>
-<id>urn:rss-system-design:top3:4ef572e653</id>
-<updated>2026-12-04T11:59:58Z</updated>
-<author><name>Uber</name></author>
-<category scheme="urn:rss-system-design:subject" term="observability-ops" label="Observability &amp; Operations"/>
-<category scheme="urn:rss-system-design:subject" term="networking-edge" label="Networking &amp; Edge"/>
-<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
-<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
-<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
-<summary>Shows the design decision to validate failover capacity by draining live traffic through Muttley onto fewer instances instead of staging load tests, after an October 2020 failover outage, with PID-driven shifting and automatic aborts.</summary>
 </entry>
 <entry>
 <title>From code generation to trustworthy delivery: Meituan's AIDE data development agent in practice (translated from Chinese)</title>
