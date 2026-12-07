@@ -5,8 +5,22 @@
 <link rel="self" href="https://abhishekr3.github.io/rss-system-design/all.xml"/>
 <link rel="alternate" type="text/html" href="https://abhishekr3.github.io/rss-system-design/?show=all"/>
 <id>urn:rss-system-design:all-public</id>
-<updated>2026-12-05T12:00:00Z</updated>
+<updated>2026-12-06T12:00:00Z</updated>
 <author><name>rss-triage</name></author>
+<entry>
+<title>The Web Performance Journey at trivago, Part 2: Third Parties and Tracking</title>
+<link href="https://tech.trivago.com/post/2026-12-07-web-performance-journey-part-2-third-parties-and-tracking/"/>
+<id>urn:rss-system-design:all:07354f817a</id>
+<updated>2026-12-06T12:00:00Z</updated>
+<author><name>trivago</name></author>
+<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
+<category scheme="urn:rss-system-design:subject" term="client-apps" label="Web &amp; Mobile Apps"/>
+<category scheme="urn:rss-system-design:subject" term="observability-ops" label="Observability &amp; Operations"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="business-fit" label="Business &amp; Product Drivers"/>
+<category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
+<summary>Shows the design decision to turn off a client-side bot detection script after A/B tests showed slower FCP and fewer click-throughs, moving bot handling to the edge and server, plus moving tracking to server-side GTM.</summary>
+</entry>
 <entry>
 <title>CoRe: Jointly Learning Contextual Representations for Understanding and Generation</title>
 <link href="https://machinelearning.apple.com/research/core-contextual-representations"/>
@@ -12640,29 +12654,5 @@
 <category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
 <category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
 <summary>Netflix rebuilt its Conductor workflow orchestration engine as usage grew, covering the data plane, evaluation engine, task polling, execution control and authoring SDK.</summary>
-</entry>
-<entry>
-<title>Under the hood, off the hot path: How D1 scales to millions of databases</title>
-<link href="https://blog.cloudflare.com/d1-control-plane/"/>
-<id>urn:rss-system-design:all:201b2521fb</id>
-<updated>2026-10-13T11:59:53Z</updated>
-<author><name>Cloudflare</name></author>
-<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
-<category scheme="urn:rss-system-design:subject" term="storage-caching" label="Databases, Storage &amp; Caching"/>
-<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
-<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
-<summary>Cloudflare rebuilt the control plane of D1, its serverless SQLite database, to support millions of databases while keeping query requests away from central single-region components.</summary>
-</entry>
-<entry>
-<title>Meta’s Generative Ads Model (GEM): Scaling the Central Model and Compute Engine for Frontier Ads AI</title>
-<link href="https://engineering.fb.com/2026/10/13/ml-applications/generative-ads-model-gem-scaling-frontier-ads-ai/"/>
-<id>urn:rss-system-design:all:2064494a55</id>
-<updated>2026-10-13T11:59:52Z</updated>
-<author><name>Meta</name></author>
-<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
-<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
-<category scheme="urn:rss-system-design:subject" term="search-recsys" label="Search &amp; Recommendations"/>
-<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
-<summary>Meta moved its GEM ads recommendation foundation model from per-surface optimization to one central model, with a new architecture, knowledge transfer, cross-domain training and more efficient GPU training.</summary>
 </entry>
 </feed>

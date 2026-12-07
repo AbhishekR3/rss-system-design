@@ -68,7 +68,7 @@ Missing a blog, or have context to add (for example which section is polled)? [O
 | Netflix | [https://medium.com/netflix-techblog](https://medium.com/netflix-techblog) | `https://netflixtechblog.com/feed` | feed | 2026-11-30 | 28 |  |
 | New York Times | [https://open.blogs.nytimes.com](https://open.blogs.nytimes.com) | `https://open.nytimes.com/feed` | feed | 2026-09-17 | 10 |  |
 | NVIDIA | [https://developer.nvidia.com/blog](https://developer.nvidia.com/blog) | `https://developer.nvidia.com/blog/feed/` | feed | 2026-12-04 | 168 | Technical blog |
-| OCTO Technology | [https://blog.octo.com/en/](https://blog.octo.com/en/) | `https://blog.octo.com/feed` | feed | 2026-12-06 | 49 |  |
+| OCTO Technology | [https://blog.octo.com/en/](https://blog.octo.com/en/) | `https://blog.octo.com/feed` | feed | 2026-12-07 | 50 |  |
 | OLX | [https://tech.olx.com/](https://tech.olx.com/) | `https://tech.olx.com/feed` | feed | 2026-08-21 | 10 |  |
 | OpenAI | [https://openai.com/news/engineering/](https://openai.com/news/engineering/) | `https://openai.com/news/rss.xml` | feed | 2026-11-19 | 25 | Engineering section only |
 | Palantir | [https://blog.palantir.com/](https://blog.palantir.com/) | `https://blog.palantir.com/feed` | feed | 2026-11-24 | 12 |  |
@@ -88,7 +88,7 @@ Missing a blog, or have context to add (for example which section is polled)? [O
 | Thoughtbot | [https://robots.thoughtbot.com/](https://robots.thoughtbot.com/) | `https://feeds.feedburner.com/GiantRobotsSmashingIntoOtherGiantRobots` | feed | 2026-12-02 | 14 |  |
 | Thumbtack | [https://www.thumbtack.com/engineering/](https://www.thumbtack.com/engineering/) | `https://medium.com/feed/thumbtack-engineering` | feed | 2026-10-07 | 11 |  |
 | Timescale | [https://blog.timescale.com/](https://blog.timescale.com/) | `https://www.timescale.com/blog/rss/` | feed | 2026-11-19 | 13 |  |
-| Trivago | [http://tech.trivago.com/](http://tech.trivago.com/) | `http://tech.trivago.com/rss.xml` | feed | 2026-11-30 | 164 |  |
+| Trivago | [http://tech.trivago.com/](http://tech.trivago.com/) | `http://tech.trivago.com/rss.xml` | feed | 2026-12-07 | 165 |  |
 | Uber Engineering | [https://www.uber.com/us/en/blog/engineering/](https://www.uber.com/us/en/blog/engineering/) | no feed; listing page read | page | 2026-12-04 | 23 |  |
 | Vinted | [http://engineering.vinted.com/](http://engineering.vinted.com/) | `https://vinted.engineering//atom.xml` | feed | 2026-11-13 | 11 |  |
 | Walmart Global Tech | [https://medium.com/walmartglobaltech](https://medium.com/walmartglobaltech) | `https://medium.com/feed/walmartglobaltech` | feed | 2026-09-30 | 10 |  |

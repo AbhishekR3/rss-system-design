@@ -5,8 +5,21 @@
 <link rel="self" href="https://abhishekr3.github.io/rss-system-design/top3_picks.xml"/>
 <link rel="alternate" type="text/html" href="https://abhishekr3.github.io/rss-system-design/"/>
 <id>urn:rss-system-design:top3-picks</id>
-<updated>2026-12-05T12:00:00Z</updated>
+<updated>2026-12-06T12:00:00Z</updated>
 <author><name>rss-triage</name></author>
+<entry>
+<title>The Web Performance Journey at trivago, Part 2: Third Parties and Tracking</title>
+<link href="https://tech.trivago.com/post/2026-12-07-web-performance-journey-part-2-third-parties-and-tracking/"/>
+<id>urn:rss-system-design:top3:07354f817a</id>
+<updated>2026-12-06T12:00:00Z</updated>
+<author><name>trivago</name></author>
+<category scheme="urn:rss-system-design:subject" term="client-apps" label="Web &amp; Mobile Apps"/>
+<category scheme="urn:rss-system-design:subject" term="observability-ops" label="Observability &amp; Operations"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="business-fit" label="Business &amp; Product Drivers"/>
+<category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
+<summary>Shows the design decision to turn off a client-side bot detection script after A/B tests showed slower FCP and fewer click-throughs, moving bot handling to the edge and server, plus moving tracking to server-side GTM.</summary>
+</entry>
 <entry>
 <title>Beyond the Blue Book: The Challenge of Distributed Business Processes (translated from French)</title>
 <link href="https://blog-octo-com.translate.goog/au-dela-du-livre-bleu--le-defi-des-processus-metier-distribues?_x_tr_sl=fr&amp;_x_tr_tl=en&amp;_x_tr_hl=en&amp;_x_tr_pto=wapp"/>
@@ -124,18 +137,17 @@
 <summary>Architecture walkthrough of HardwareDx, which models each server tray as a wiring graph with LLM log embeddings and GATv2 plus Graph Transformer layers, chosen over engineer-written rules that failed on cascading multi-part faults, cutting TPU P50 repair time 27.1%.</summary>
 </entry>
 <entry>
-<title>Which Items Deserve a Shelf? Predicting Sell-Through for Quick-Commerce Dark Stores</title>
-<link href="https://medium.com/myntra-engineering/which-items-deserve-a-shelf-predicting-sell-through-for-quick-commerce-dark-stores-46775ea0e044?source=rss----7484818e9f88---4"/>
-<id>urn:rss-system-design:top3:2eba4a6287</id>
+<title>TreeWalker: Avoiding redundant work across rows and trees</title>
+<link href="https://shopify.engineering/treewalker"/>
+<id>urn:rss-system-design:top3:9142f57b8e</id>
 <updated>2026-12-02T11:59:58Z</updated>
-<author><name>Myntra</name></author>
+<author><name>Shopify</name></author>
 <category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
 <category scheme="urn:rss-system-design:subject" term="search-recsys" label="Search &amp; Recommendations"/>
-<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
 <category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
-<category scheme="urn:rss-system-design:concern" term="business-fit" label="Business &amp; Product Drivers"/>
-<category scheme="urn:rss-system-design:concern" term="consistency" label="Consistency &amp; Correctness"/>
-<summary>Shows design decisions for a per-dark-store sell-through ranker: point-wise scoring over learning-to-rank, a dense product x day grid, point-in-time features with a purge gap, and Precision@K over NDCG for a 78K-parameter DCN-V2.</summary>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<summary>Architecture walkthrough of group-aware tree inference using row masks and prepared predicate masks, with the trade-off that setup costs lose in small groups (33 Intel and 78 Arm configurations) against 3.96x faster delivery-model scoring.</summary>
 </entry>
 <entry>
 <title>How Pinterest Built LLM-Powered Search in 20 Languages With Minimal Training</title>

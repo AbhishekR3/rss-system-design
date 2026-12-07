@@ -5,8 +5,21 @@
 <link rel="self" href="https://abhishekr3.github.io/rss-system-design/system_design_articles.xml"/>
 <link rel="alternate" type="text/html" href="https://abhishekr3.github.io/rss-system-design/"/>
 <id>urn:rss-system-design:system-design-articles</id>
-<updated>2026-12-05T12:00:00Z</updated>
+<updated>2026-12-06T12:00:00Z</updated>
 <author><name>rss-triage</name></author>
+<entry>
+<title>The Web Performance Journey at trivago, Part 2: Third Parties and Tracking</title>
+<link href="https://tech.trivago.com/post/2026-12-07-web-performance-journey-part-2-third-parties-and-tracking/"/>
+<id>urn:rss-system-design:07354f817a</id>
+<updated>2026-12-06T12:00:00Z</updated>
+<author><name>trivago</name></author>
+<category scheme="urn:rss-system-design:subject" term="client-apps" label="Web &amp; Mobile Apps"/>
+<category scheme="urn:rss-system-design:subject" term="observability-ops" label="Observability &amp; Operations"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="business-fit" label="Business &amp; Product Drivers"/>
+<category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
+<summary>Shows the design decision to turn off a client-side bot detection script after A/B tests showed slower FCP and fewer click-throughs, moving bot handling to the edge and server, plus moving tracking to server-side GTM.</summary>
+</entry>
 <entry>
 <title>Beyond the Blue Book: The Challenge of Distributed Business Processes (translated from French)</title>
 <link href="https://blog-octo-com.translate.goog/au-dela-du-livre-bleu--le-defi-des-processus-metier-distribues?_x_tr_sl=fr&amp;_x_tr_tl=en&amp;_x_tr_hl=en&amp;_x_tr_pto=wapp"/>
