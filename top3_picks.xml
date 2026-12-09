@@ -5,8 +5,48 @@
 <link rel="self" href="https://abhishekr3.github.io/rss-system-design/top3_picks.xml"/>
 <link rel="alternate" type="text/html" href="https://abhishekr3.github.io/rss-system-design/"/>
 <id>urn:rss-system-design:top3-picks</id>
-<updated>2026-12-07T12:00:00Z</updated>
+<updated>2026-12-08T12:00:00Z</updated>
 <author><name>rss-triage</name></author>
+<entry>
+<title>Building Twist, a multimodal content understanding platform</title>
+<link href="https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/"/>
+<id>urn:rss-system-design:top3:9d14e060ff</id>
+<updated>2026-12-08T12:00:00Z</updated>
+<author><name>Google</name></author>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="search-recsys" label="Search &amp; Recommendations"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<summary>Shows the design decision to run each video through VLMs only once in small batches and serve a structured content model to search, chat and an API, trading per-question inference cost and long-context accuracy limits for a reusable representation.</summary>
+</entry>
+<entry>
+<title>How Airwallex ships real-time AI with Zipline and Bigtable</title>
+<link href="https://cloud.google.com/blog/products/databases/how-airwallex-ships-real-time-ai-with-zipline-and-bigtable/"/>
+<id>urn:rss-system-design:top3:3ea7e1581a</id>
+<updated>2026-12-08T11:59:59Z</updated>
+<author><name>Google</name></author>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
+<category scheme="urn:rss-system-design:subject" term="storage-caching" label="Databases, Storage &amp; Caching"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="consistency" label="Consistency &amp; Correctness"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<summary>Architecture walkthrough of a real-time feature platform where Chronon pre-aggregates events into time-bucketed tiles in Bigtable, combining batch snapshots and streaming tiles to keep p99 reads at roughly 8 to 12 ms and online/offline features consistent.</summary>
+</entry>
+<entry>
+<title>Run Global Kilometer-Scale Weather Simulations with 50x More Energy Efficiency</title>
+<link href="https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/"/>
+<id>urn:rss-system-design:top3:91a464ff08</id>
+<updated>2026-12-08T11:59:58Z</updated>
+<author><name>NVIDIA</name></author>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<summary>Shows the design decision to train an atmospheric emulator on local 128 x 128 tiles with halo exchange across GPUs, turning memory-bound physics into compute-bound matrix work at 98.4% strong-scaling efficiency.</summary>
+</entry>
 <entry>
 <title>Copilot Fusion: #1 among coding agents, at one-third the cost</title>
 <link href="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"/>

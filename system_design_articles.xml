@@ -5,8 +5,170 @@
 <link rel="self" href="https://abhishekr3.github.io/rss-system-design/system_design_articles.xml"/>
 <link rel="alternate" type="text/html" href="https://abhishekr3.github.io/rss-system-design/"/>
 <id>urn:rss-system-design:system-design-articles</id>
-<updated>2026-12-07T12:00:00Z</updated>
+<updated>2026-12-08T12:00:00Z</updated>
 <author><name>rss-triage</name></author>
+<entry>
+<title>How Can a Small LLM Outsmart a Bigger Model</title>
+<link href="https://blog.bytebytego.com/p/how-can-a-small-llm-outsmart-a-bigger"/>
+<id>urn:rss-system-design:68c672ba6f</id>
+<updated>2026-12-08T12:00:00Z</updated>
+<author><name>ByteByteGo</name></author>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<summary>Discusses the design decision between a larger general model and a smaller specialized one, and the trade-offs of fine-tuning, distillation, multiple attempts with verification, retrieval and routing in accuracy, cost per request and latency.</summary>
+</entry>
+<entry>
+<title>Our PRs doubled every 45 days. Here's how code review kept up. / claude.dev Blog</title>
+<link href="https://claude.dev/blog/our-prs-doubled-every-45-days/"/>
+<id>urn:rss-system-design:03453df6cd</id>
+<updated>2026-12-08T11:59:59Z</updated>
+<author><name>Anthropic</name></author>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:concern" term="team-process" label="Team &amp; Process Decisions"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<summary>Shows the design decision to gate PR approvals with risk classifiers tuned on 12 months of incidents and reverts, and why a multi-vector decision tree was replaced by a simpler model-based classifier for precision.</summary>
+</entry>
+<entry>
+<title>Unhobbling agent harnesses / claude.dev Blog</title>
+<link href="https://claude.dev/blog/unhobbling-agent-harnesses/"/>
+<id>urn:rss-system-design:dfd021bd41</id>
+<updated>2026-12-08T11:59:58Z</updated>
+<author><name>Anthropic</name></author>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<summary>Discusses the design trade-off between adding harness structure and removing it as models improve, such as per-call reviewers raising cost per ticket about 89% without accuracy gains and general tools like SQL replacing narrow messaging tools.</summary>
+</entry>
+<entry>
+<title>How Expedia Group Builds, Ships and Operates AI Agents with Sira</title>
+<link href="https://medium.com/expedia-group-tech/how-expedia-group-builds-ships-and-operates-ai-agents-with-sira-6dae2ee92067?source=rss----38998a53046f---4"/>
+<id>urn:rss-system-design:af38f93d40</id>
+<updated>2026-12-08T11:59:57Z</updated>
+<author><name>Expedia Group</name></author>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
+<summary>Shows the design decision to build the EGen agent platform on open protocols and swappable layers, an LLM Proxy, MCP and A2A gateway and graded AI Registry, instead of one framework, with calibrated LLM judges.</summary>
+</entry>
+<entry>
+<title>Building a bug-fixing agent that proves its patches and gets better as it learns</title>
+<link href="https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/"/>
+<id>urn:rss-system-design:cc1ee2d438</id>
+<updated>2026-12-08T11:59:56Z</updated>
+<author><name>Google</name></author>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<category scheme="urn:rss-system-design:concern" term="team-process" label="Team &amp; Process Decisions"/>
+<summary>Shows the design decision to gate agent patches with tests run with the fix applied and reverted, and to retrieve human-approved lessons by defect class instead of one global prompt to avoid context bloat and conflicting advice.</summary>
+</entry>
+<entry>
+<title>Building Twist, a multimodal content understanding platform</title>
+<link href="https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/"/>
+<id>urn:rss-system-design:9d14e060ff</id>
+<updated>2026-12-08T11:59:55Z</updated>
+<author><name>Google</name></author>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="search-recsys" label="Search &amp; Recommendations"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<summary>Shows the design decision to run each video through VLMs only once in small batches and serve a structured content model to search, chat and an API, trading per-question inference cost and long-context accuracy limits for a reusable representation.</summary>
+</entry>
+<entry>
+<title>How Airwallex ships real-time AI with Zipline and Bigtable</title>
+<link href="https://cloud.google.com/blog/products/databases/how-airwallex-ships-real-time-ai-with-zipline-and-bigtable/"/>
+<id>urn:rss-system-design:3ea7e1581a</id>
+<updated>2026-12-08T11:59:54Z</updated>
+<author><name>Google</name></author>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
+<category scheme="urn:rss-system-design:subject" term="storage-caching" label="Databases, Storage &amp; Caching"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="consistency" label="Consistency &amp; Correctness"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<summary>Architecture walkthrough of a real-time feature platform where Chronon pre-aggregates events into time-bucketed tiles in Bigtable, combining batch snapshots and streaming tiles to keep p99 reads at roughly 8 to 12 ms and online/offline features consistent.</summary>
+</entry>
+<entry>
+<title>Optimizing Splash Attention with JAX and XLA on Ironwood (TPU v7x)</title>
+<link href="https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x/"/>
+<id>urn:rss-system-design:bd005f06ad</id>
+<updated>2026-12-08T11:59:53Z</updated>
+<author><name>Google</name></author>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<summary>Shows the design decision to express attention in standard JAX with compiler controls instead of a custom kernel, trading manual memory control for maintainability, and the diagnosed bottlenecks of unfused slices, cross-lane transposes and DMA stalls.</summary>
+</entry>
+<entry>
+<title>Securing machine-to-machine access to Gemini Enterprise agents</title>
+<link href="https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/"/>
+<id>urn:rss-system-design:755fa9975d</id>
+<updated>2026-12-08T11:59:52Z</updated>
+<author><name>Google</name></author>
+<category scheme="urn:rss-system-design:subject" term="security-systems" label="Security &amp; Identity"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
+<summary>Shows the design decision to isolate restricted agents with a project-level API gate plus per-agent IAM bindings, and the trade-off between direct Workload Identity Federation and impersonating a Service Account for shorter token lifetimes and uniform audit logs.</summary>
+</entry>
+<entry>
+<title>Part 1: Grading an analytics agent like an exam</title>
+<link href="https://engineering.grab.com/part-1-grading-an-analytics-agent"/>
+<id>urn:rss-system-design:c789d9010e</id>
+<updated>2026-12-08T11:59:51Z</updated>
+<author><name>Grab</name></author>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="team-process" label="Team &amp; Process Decisions"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<summary>Shows the design decisions behind evaluating an analytics agent, including answer contracts per golden case, human approval to stop the agent fitting its own exam, pass@1 over pass^k for cost, and a router split that cut median tokens 28%.</summary>
+</entry>
+<entry>
+<title>Run Global Kilometer-Scale Weather Simulations with 50x More Energy Efficiency</title>
+<link href="https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/"/>
+<id>urn:rss-system-design:91a464ff08</id>
+<updated>2026-12-08T11:59:50Z</updated>
+<author><name>NVIDIA</name></author>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<summary>Shows the design decision to train an atmospheric emulator on local 128 x 128 tiles with halo exchange across GPUs, turning memory-bound physics into compute-bound matrix work at 98.4% strong-scaling efficiency.</summary>
+</entry>
+<entry>
+<title>Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell</title>
+<link href="https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/"/>
+<id>urn:rss-system-design:c01ee1b3f6</id>
+<updated>2026-12-08T11:59:49Z</updated>
+<author><name>NVIDIA</name></author>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<summary>Architecture walkthrough of serving a 1.1T mixture-of-experts model for long-context agents, using sliding-window attention in three of four layers to limit KV cache, fused MegaMoE expert kernels and hierarchical KV caching.</summary>
+</entry>
+<entry>
+<title>90 days to Black Friday: Rewriting Shopify’s Storefront Renderer in Rust</title>
+<link href="https://shopify.engineering/rust"/>
+<id>urn:rss-system-design:64e2572cbe</id>
+<updated>2026-12-08T11:59:48Z</updated>
+<author><name>Shopify</name></author>
+<category scheme="urn:rss-system-design:subject" term="service-architecture" label="Service Architecture &amp; APIs"/>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:subject" term="networking-edge" label="Networking &amp; Edge"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<summary>Shows the design decisions behind an incremental Ruby to Rust rewrite behind Envoy, including JSON parity specs, batched IO, a binomial-test circuit breaker replacing a fixed error count, and per-shop admission control with a pressure signal for autoscaling.</summary>
+</entry>
 <entry>
 <title>How Bajaj General Insurance achieved sub-second log search with Amazon OpenSearch Service</title>
 <link href="https://aws.amazon.com/blogs/architecture/how-bajaj-general-insurance-achieved-sub-second-log-search-with-amazon-opensearch-service/"/>
@@ -8260,6 +8422,17 @@
 <category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
 <category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
 <summary>NVIDIA describes Transformer Engine grouped GEMM, MXFP8 quantization and NCCL EP dispatch and combine for dropless MoE in JAX, raising DeepSeek-V3 training from 103 to 1,068 TFLOPS/GPU with 97% efficiency at 1,024 GPUs.</summary>
+</entry>
+<entry>
+<title>Spark is now the best engine for batch and real-time processing</title>
+<link href="https://www.databricks.com/blog/spark-now-best-engine-batch-and-real-time-processing"/>
+<id>urn:rss-system-design:7365ce29d4</id>
+<updated>2026-09-12T12:00:00Z</updated>
+<author><name>Databricks</name></author>
+<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<summary>Architecture walkthrough of Spark Real-Time Mode, where asynchronous progress tracking cut stateless P99 latency from 849 ms to 61.3 ms and pipelined shuffle enabled stateful operators, which still checkpoint synchronously.</summary>
 </entry>
 <entry>
 <title>Rapidly scaling online storage to serve over 1 billion ChatGPT users</title>

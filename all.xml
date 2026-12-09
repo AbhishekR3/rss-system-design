@@ -5,13 +5,311 @@
 <link rel="self" href="https://abhishekr3.github.io/rss-system-design/all.xml"/>
 <link rel="alternate" type="text/html" href="https://abhishekr3.github.io/rss-system-design/?show=all"/>
 <id>urn:rss-system-design:all-public</id>
-<updated>2026-12-07T12:00:00Z</updated>
+<updated>2026-12-08T12:00:00Z</updated>
 <author><name>rss-triage</name></author>
+<entry>
+<title>Our PRs doubled every 45 days. Here's how code review kept up. / claude.dev Blog</title>
+<link href="https://claude.dev/blog/our-prs-doubled-every-45-days/"/>
+<id>urn:rss-system-design:all:03453df6cd</id>
+<updated>2026-12-08T12:00:00Z</updated>
+<author><name>Anthropic</name></author>
+<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:concern" term="team-process" label="Team &amp; Process Decisions"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<summary>Shows the design decision to gate PR approvals with risk classifiers tuned on 12 months of incidents and reverts, and why a multi-vector decision tree was replaced by a simpler model-based classifier for precision.</summary>
+</entry>
+<entry>
+<title>The ultimate Nano Banana 3 prompting guide</title>
+<link href="https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana/"/>
+<id>urn:rss-system-design:all:0e2bfa118a</id>
+<updated>2026-12-08T11:59:59Z</updated>
+<author><name>Google</name></author>
+<category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<summary>Not picked: A prompting guide for an image model with no system design content.</summary>
+</entry>
+<entry>
+<title>Secure your repository in two minutes with gh secure</title>
+<link href="https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/"/>
+<id>urn:rss-system-design:all:17310eeb82</id>
+<updated>2026-12-08T11:59:58Z</updated>
+<author><name>GitHub</name></author>
+<category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
+<category scheme="urn:rss-system-design:subject" term="security-systems" label="Security &amp; Identity"/>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<summary>Not picked: A tool announcement and how-to with no design trade-offs.</summary>
+</entry>
+<entry>
+<title>Developer's guide to Nano Banana 3</title>
+<link href="https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3/"/>
+<id>urn:rss-system-design:all:1e277f1a90</id>
+<updated>2026-12-08T11:59:57Z</updated>
+<author><name>Google</name></author>
+<category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<summary>Not picked: An API how-to for an image model that walks through parameters and code samples without design trade-offs.</summary>
+</entry>
+<entry>
+<title>Reduce Reference Bias and Improve Splice Junction Detection with NVIDIA Parabricks and DeepSAP</title>
+<link href="https://developer.nvidia.com/blog/reduce-reference-bias-and-improve-splice-junction-detection-with-nvidia-parabricks-and-deepsap/"/>
+<id>urn:rss-system-design:all:30c40cf2c9</id>
+<updated>2026-12-08T11:59:56Z</updated>
+<author><name>NVIDIA</name></author>
+<category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
+<summary>Not picked: Release notes and getting-started commands for GPU genomics tools, without design trade-offs.</summary>
+</entry>
+<entry>
+<title>Making sites using Cloudflare easier to find</title>
+<link href="https://blog.cloudflare.com/ai-discovery/"/>
+<id>urn:rss-system-design:all:3afaed5323</id>
+<updated>2026-12-08T11:59:55Z</updated>
+<author><name>Cloudflare</name></author>
+<category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
+<category scheme="urn:rss-system-design:subject" term="networking-edge" label="Networking &amp; Edge"/>
+<summary>Not picked: A product setting announcement that explains what is shared and how to opt out, without architecture detail.</summary>
+</entry>
+<entry>
+<title>How Airwallex ships real-time AI with Zipline and Bigtable</title>
+<link href="https://cloud.google.com/blog/products/databases/how-airwallex-ships-real-time-ai-with-zipline-and-bigtable/"/>
+<id>urn:rss-system-design:all:3ea7e1581a</id>
+<updated>2026-12-08T11:59:54Z</updated>
+<author><name>Google</name></author>
+<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
+<category scheme="urn:rss-system-design:subject" term="storage-caching" label="Databases, Storage &amp; Caching"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="consistency" label="Consistency &amp; Correctness"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<summary>Architecture walkthrough of a real-time feature platform where Chronon pre-aggregates events into time-bucketed tiles in Bigtable, combining batch snapshots and streaming tiles to keep p99 reads at roughly 8 to 12 ms and online/offline features consistent.</summary>
+</entry>
+<entry>
+<title>Cloud CISO Perspectives: The CISO’s role in focusing on preparedness, not panic</title>
+<link href="https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-the-ciso-role-preparedness-not-panic/"/>
+<id>urn:rss-system-design:all:572f7d949c</id>
+<updated>2026-12-08T11:59:53Z</updated>
+<author><name>Google</name></author>
+<category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
+<category scheme="urn:rss-system-design:subject" term="security-systems" label="Security &amp; Identity"/>
+<summary>Not picked: Security leadership advice and a newsletter roundup without a concrete system or trade-offs.</summary>
+</entry>
+<entry>
+<title>90 days to Black Friday: Rewriting Shopify’s Storefront Renderer in Rust</title>
+<link href="https://shopify.engineering/rust"/>
+<id>urn:rss-system-design:all:64e2572cbe</id>
+<updated>2026-12-08T11:59:52Z</updated>
+<author><name>Shopify</name></author>
+<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
+<category scheme="urn:rss-system-design:subject" term="service-architecture" label="Service Architecture &amp; APIs"/>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:subject" term="networking-edge" label="Networking &amp; Edge"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<summary>Shows the design decisions behind an incremental Ruby to Rust rewrite behind Envoy, including JSON parity specs, batched IO, a binomial-test circuit breaker replacing a fixed error count, and per-shop admission control with a pressure signal for autoscaling.</summary>
+</entry>
+<entry>
+<title>How Can a Small LLM Outsmart a Bigger Model</title>
+<link href="https://blog.bytebytego.com/p/how-can-a-small-llm-outsmart-a-bigger"/>
+<id>urn:rss-system-design:all:68c672ba6f</id>
+<updated>2026-12-08T11:59:51Z</updated>
+<author><name>ByteByteGo</name></author>
+<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<summary>Discusses the design decision between a larger general model and a smaller specialized one, and the trade-offs of fine-tuning, distillation, multiple attempts with verification, retrieval and routing in accuracy, cost per request and latency.</summary>
+</entry>
+<entry>
+<title>Comptoir OCTO avec Mélanie DRUCY de Peaksys : Construire une organisation tech qui apprend en permanence</title>
+<link href="https://blog-octo-com.translate.goog/comptoir-octo--construire-une-organisation-tech-qui-apprend-a-progresser-en-permanence?_x_tr_sl=fr&amp;_x_tr_tl=en&amp;_x_tr_hl=en&amp;_x_tr_pto=wapp"/>
+<id>urn:rss-system-design:all:6960756efb</id>
+<updated>2026-12-08T11:59:50Z</updated>
+<author><name>OCTO Technology</name></author>
+<category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
+<category scheme="urn:rss-system-design:subject" term="org-community" label="Not System Design"/>
+<summary>Not picked: A talk recap on management practice and continuous improvement, with no system described.</summary>
+</entry>
+<entry>
+<title>Spark is now the best engine for batch and real-time processing</title>
+<link href="https://www.databricks.com/blog/spark-now-best-engine-batch-and-real-time-processing"/>
+<id>urn:rss-system-design:all:7365ce29d4</id>
+<updated>2026-09-12T12:00:00Z</updated>
+<author><name>Databricks</name></author>
+<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
+<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<summary>Architecture walkthrough of Spark Real-Time Mode, where asynchronous progress tracking cut stateless P99 latency from 849 ms to 61.3 ms and pipelined shuffle enabled stateful operators, which still checkpoint synchronously.</summary>
+</entry>
+<entry>
+<title>Securing machine-to-machine access to Gemini Enterprise agents</title>
+<link href="https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/"/>
+<id>urn:rss-system-design:all:755fa9975d</id>
+<updated>2026-12-08T11:59:49Z</updated>
+<author><name>Google</name></author>
+<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
+<category scheme="urn:rss-system-design:subject" term="security-systems" label="Security &amp; Identity"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
+<summary>Shows the design decision to isolate restricted agents with a project-level API gate plus per-agent IAM bindings, and the trade-off between direct Workload Identity Federation and impersonating a Service Account for shorter token lifetimes and uniform audit logs.</summary>
+</entry>
+<entry>
+<title>Run Global Kilometer-Scale Weather Simulations with 50x More Energy Efficiency</title>
+<link href="https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/"/>
+<id>urn:rss-system-design:all:91a464ff08</id>
+<updated>2026-12-08T11:59:48Z</updated>
+<author><name>NVIDIA</name></author>
+<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<summary>Shows the design decision to train an atmospheric emulator on local 128 x 128 tiles with halo exchange across GPUs, turning memory-bound physics into compute-bound matrix work at 98.4% strong-scaling efficiency.</summary>
+</entry>
+<entry>
+<title>Building Twist, a multimodal content understanding platform</title>
+<link href="https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/"/>
+<id>urn:rss-system-design:all:9d14e060ff</id>
+<updated>2026-12-08T11:59:47Z</updated>
+<author><name>Google</name></author>
+<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="search-recsys" label="Search &amp; Recommendations"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<summary>Shows the design decision to run each video through VLMs only once in small batches and serve a structured content model to search, chat and an API, trading per-question inference cost and long-context accuracy limits for a reusable representation.</summary>
+</entry>
+<entry>
+<title>Agent Visibility Check: a free 10-point scan showing how ChatGPT and Claude Code read your site</title>
+<link href="https://evilmartians.com/chronicles/agent-visibility-check-a-free-10-point-scan-showing-how-chatgpt-and-claude-code-read-your-site"/>
+<id>urn:rss-system-design:all:a5d1785528</id>
+<updated>2026-12-07T12:00:00Z</updated>
+<author><name>Evil Martians</name></author>
+<category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
+<category scheme="urn:rss-system-design:subject" term="networking-edge" label="Networking &amp; Edge"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<summary>Not picked: A free tool announcement and usage guide without system design trade-offs.</summary>
+</entry>
+<entry>
+<title>Introducing Nano Banana 3: Precision and control over every image, at enterprise scale</title>
+<link href="https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3/"/>
+<id>urn:rss-system-design:all:ac580c40c6</id>
+<updated>2026-12-08T11:59:46Z</updated>
+<author><name>Google</name></author>
+<category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<summary>Not picked: A product launch announcement with features and customer quotes.</summary>
+</entry>
+<entry>
+<title>Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation</title>
+<link href="https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/"/>
+<id>urn:rss-system-design:all:add9076f2b</id>
+<updated>2026-12-08T11:59:45Z</updated>
+<author><name>NVIDIA</name></author>
+<category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
+<category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
+<category scheme="urn:rss-system-design:subject" term="observability-ops" label="Observability &amp; Operations"/>
+<summary>Not picked: A step-by-step tool walkthrough without design trade-offs.</summary>
+</entry>
+<entry>
+<title>Optimizing Splash Attention with JAX and XLA on Ironwood (TPU v7x)</title>
+<link href="https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x/"/>
+<id>urn:rss-system-design:all:bd005f06ad</id>
+<updated>2026-12-08T11:59:44Z</updated>
+<author><name>Google</name></author>
+<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<summary>Shows the design decision to express attention in standard JAX with compiler controls instead of a custom kernel, trading manual memory control for maintainability, and the diagnosed bottlenecks of unfused slices, cross-lane transposes and DMA stalls.</summary>
+</entry>
+<entry>
+<title>Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell</title>
+<link href="https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/"/>
+<id>urn:rss-system-design:all:c01ee1b3f6</id>
+<updated>2026-12-08T11:59:43Z</updated>
+<author><name>NVIDIA</name></author>
+<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<summary>Architecture walkthrough of serving a 1.1T mixture-of-experts model for long-context agents, using sliding-window attention in three of four layers to limit KV cache, fused MegaMoE expert kernels and hierarchical KV caching.</summary>
+</entry>
+<entry>
+<title>Part 1: Grading an analytics agent like an exam</title>
+<link href="https://engineering.grab.com/part-1-grading-an-analytics-agent"/>
+<id>urn:rss-system-design:all:c789d9010e</id>
+<updated>2026-12-08T11:59:42Z</updated>
+<author><name>Grab</name></author>
+<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="team-process" label="Team &amp; Process Decisions"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<summary>Shows the design decisions behind evaluating an analytics agent, including answer contracts per golden case, human approval to stop the agent fitting its own exam, pass@1 over pass^k for cost, and a router split that cut median tokens 28%.</summary>
+</entry>
+<entry>
+<title>Building a bug-fixing agent that proves its patches and gets better as it learns</title>
+<link href="https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/"/>
+<id>urn:rss-system-design:all:cc1ee2d438</id>
+<updated>2026-12-08T11:59:41Z</updated>
+<author><name>Google</name></author>
+<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<category scheme="urn:rss-system-design:concern" term="team-process" label="Team &amp; Process Decisions"/>
+<summary>Shows the design decision to gate agent patches with tests run with the fix applied and reverted, and to retrieve human-approved lessons by defect class instead of one global prompt to avoid context bloat and conflicting advice.</summary>
+</entry>
+<entry>
+<title>Unhobbling agent harnesses / claude.dev Blog</title>
+<link href="https://claude.dev/blog/unhobbling-agent-harnesses/"/>
+<id>urn:rss-system-design:all:dfd021bd41</id>
+<updated>2026-12-08T11:59:40Z</updated>
+<author><name>Anthropic</name></author>
+<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<summary>Discusses the design trade-off between adding harness structure and removing it as models improve, such as per-call reviewers raising cost per ticket about 89% without accuracy gains and general tools like SQL replacing narrow messaging tools.</summary>
+</entry>
+<entry>
+<title>On-device structured decisions in Google AI Edge Gallery</title>
+<link href="https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery/"/>
+<id>urn:rss-system-design:all:e3dfb564b8</id>
+<updated>2026-12-08T11:59:39Z</updated>
+<author><name>Google</name></author>
+<category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="client-apps" label="Web &amp; Mobile Apps"/>
+<summary>Not picked: A release announcement listing features and demos without an architecture walkthrough or trade-off discussion.</summary>
+</entry>
+<entry>
+<title>Bringing Health AI to the Edge with MedGemma 2</title>
+<link href="https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/"/>
+<id>urn:rss-system-design:all:e9a9b74b80</id>
+<updated>2026-12-08T11:59:38Z</updated>
+<author><name>Google</name></author>
+<category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="client-apps" label="Web &amp; Mobile Apps"/>
+<summary>Not picked: A model release and getting-started post without design trade-offs.</summary>
+</entry>
 <entry>
 <title>What Is Machine Unlearning And How It Works</title>
 <link href="https://blog.bytebytego.com/p/what-is-machine-unlearning-and-how"/>
 <id>urn:rss-system-design:all:0772ba2e7c</id>
-<updated>2026-12-07T12:00:00Z</updated>
+<updated>2026-12-07T11:59:59Z</updated>
 <author><name>ByteByteGo</name></author>
 <category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
 <category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
@@ -24,7 +322,7 @@
 <title>Why Most Tabletop Exercises Fail, and What an AI Version Has to Get Right</title>
 <link href="https://stackoverflow.blog/2026/12/07/why-most-tabletop-exercises-fail-and-what-an-ai-version-has-to-get-right/"/>
 <id>urn:rss-system-design:all:17920b43a7</id>
-<updated>2026-12-07T11:59:59Z</updated>
+<updated>2026-12-07T11:59:58Z</updated>
 <author><name>Stack Overflow</name></author>
 <category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
 <category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
@@ -38,7 +336,7 @@
 <title>Copilot Fusion: #1 among coding agents, at one-third the cost</title>
 <link href="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"/>
 <id>urn:rss-system-design:all:18d70e12a0</id>
-<updated>2026-12-07T11:59:58Z</updated>
+<updated>2026-12-07T11:59:57Z</updated>
 <author><name>GitHub</name></author>
 <category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
 <category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
@@ -65,7 +363,7 @@
 <title>How IBM automated IAM access key governance at enterprise scale</title>
 <link href="https://aws.amazon.com/blogs/architecture/how-ibm-automated-iam-access-key-governance-at-enterprise-scale/"/>
 <id>urn:rss-system-design:all:1d832ee122</id>
-<updated>2026-12-07T11:59:57Z</updated>
+<updated>2026-12-07T11:59:56Z</updated>
 <author><name>AWS</name></author>
 <category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
 <category scheme="urn:rss-system-design:subject" term="security-systems" label="Security &amp; Identity"/>
@@ -79,7 +377,7 @@
 <title>To Catch an Uplift: Measuring the Impact of Ads on Netflix</title>
 <link href="https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4"/>
 <id>urn:rss-system-design:all:3ec5d6c4d9</id>
-<updated>2026-12-07T11:59:56Z</updated>
+<updated>2026-12-07T11:59:55Z</updated>
 <author><name>Netflix</name></author>
 <category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
 <category scheme="urn:rss-system-design:subject" term="search-recsys" label="Search &amp; Recommendations"/>
@@ -93,7 +391,7 @@
 <title>How enterprises are scaling agentic work with Gemini 4 Hydrogen and Neon on Google Cloud</title>
 <link href="https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud/"/>
 <id>urn:rss-system-design:all:4f4d8ee24a</id>
-<updated>2026-12-07T11:59:55Z</updated>
+<updated>2026-12-07T11:59:54Z</updated>
 <author><name>Google</name></author>
 <category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
 <category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
@@ -104,7 +402,7 @@
 <title>The Istanbul Bridge Pattern: AWS Local Zones as a PII firewall for generative AI</title>
 <link href="https://aws.amazon.com/blogs/architecture/the-istanbul-bridge-pattern-aws-local-zones-as-a-pii-firewall-for-generative-ai/"/>
 <id>urn:rss-system-design:all:592b9673ad</id>
-<updated>2026-12-07T11:59:54Z</updated>
+<updated>2026-12-07T11:59:53Z</updated>
 <author><name>AWS</name></author>
 <category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
 <category scheme="urn:rss-system-design:subject" term="security-systems" label="Security &amp; Identity"/>
@@ -119,7 +417,7 @@
 <title>How Meltwater boosted Elasticsearch performance with AWS Graviton4</title>
 <link href="https://aws.amazon.com/blogs/architecture/how-meltwater-boosted-elasticsearch-performance-with-aws-graviton4/"/>
 <id>urn:rss-system-design:all:606a5f2759</id>
-<updated>2026-12-07T11:59:53Z</updated>
+<updated>2026-12-07T11:59:52Z</updated>
 <author><name>AWS</name></author>
 <category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
 <category scheme="urn:rss-system-design:subject" term="search-recsys" label="Search &amp; Recommendations"/>
@@ -134,7 +432,7 @@
 <title>Meta Is Contributing Velox to the Linux Foundation</title>
 <link href="https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/"/>
 <id>urn:rss-system-design:all:64a289e0c2</id>
-<updated>2026-12-07T11:59:52Z</updated>
+<updated>2026-12-07T11:59:51Z</updated>
 <author><name>Meta</name></author>
 <category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
 <category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
@@ -158,7 +456,7 @@
 <title>Longitudinal simulations for evaluating AI health agents</title>
 <link href="https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/"/>
 <id>urn:rss-system-design:all:73c21b7697</id>
-<updated>2026-12-07T11:59:51Z</updated>
+<updated>2026-12-07T11:59:50Z</updated>
 <author><name>Google</name></author>
 <category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
 <category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
@@ -171,7 +469,7 @@
 <title>How Bajaj General Insurance achieved sub-second log search with Amazon OpenSearch Service</title>
 <link href="https://aws.amazon.com/blogs/architecture/how-bajaj-general-insurance-achieved-sub-second-log-search-with-amazon-opensearch-service/"/>
 <id>urn:rss-system-design:all:851e2b49df</id>
-<updated>2026-12-07T11:59:50Z</updated>
+<updated>2026-12-07T11:59:49Z</updated>
 <author><name>AWS</name></author>
 <category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
 <category scheme="urn:rss-system-design:subject" term="observability-ops" label="Observability &amp; Operations"/>
@@ -186,12 +484,27 @@
 <title>AI won't replace project managers, but it is reshaping how work gets done</title>
 <link href="https://stackoverflow.blog/2026/12/07/ai-won-t-replace-project-managers-but-it-is-reshaping-how-work-gets-done/"/>
 <id>urn:rss-system-design:all:892375a804</id>
-<updated>2026-12-07T11:59:49Z</updated>
+<updated>2026-12-07T11:59:48Z</updated>
 <author><name>Stack Overflow</name></author>
 <category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
 <category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
 <category scheme="urn:rss-system-design:concern" term="team-process" label="Team &amp; Process Decisions"/>
 <summary>Not picked: An opinion piece on how AI changes technical project management, without a concrete system design.</summary>
+</entry>
+<entry>
+<title>How Expedia Group Builds, Ships and Operates AI Agents with Sira</title>
+<link href="https://medium.com/expedia-group-tech/how-expedia-group-builds-ships-and-operates-ai-agents-with-sira-6dae2ee92067?source=rss----38998a53046f---4"/>
+<id>urn:rss-system-design:all:af38f93d40</id>
+<updated>2026-12-08T11:59:37Z</updated>
+<author><name>Expedia Group</name></author>
+<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
+<summary>Shows the design decision to build the EGen agent platform on open protocols and swappable layers, an LLM Proxy, MCP and A2A gateway and graded AI Registry, instead of one framework, with calibrated LLM judges.</summary>
 </entry>
 <entry>
 <title>Rubrics as Privileged Information for Open-Ended Generation</title>
@@ -222,7 +535,7 @@
 <title>From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta</title>
 <link href="https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/"/>
 <id>urn:rss-system-design:all:d1cc4c3f05</id>
-<updated>2026-12-07T11:59:48Z</updated>
+<updated>2026-12-07T11:59:47Z</updated>
 <author><name>Meta</name></author>
 <category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
 <category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
@@ -237,7 +550,7 @@
 <title>How Pinterest Scales Safety Measurement Across Thousands of A/B Experiments</title>
 <link href="https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e?source=rss-ef81ef829bcb------2"/>
 <id>urn:rss-system-design:all:d9e5042fca</id>
-<updated>2026-12-07T11:59:47Z</updated>
+<updated>2026-12-07T11:59:46Z</updated>
 <author><name>Pinterest</name></author>
 <category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
 <category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
@@ -251,7 +564,7 @@
 <title>Retire your Kafka consumer loop with Amazon MSK and AWS Lambda</title>
 <link href="https://aws.amazon.com/blogs/architecture/retire-your-kafka-consumer-loop-with-amazon-msk-and-aws-lambda/"/>
 <id>urn:rss-system-design:all:ded912596f</id>
-<updated>2026-12-07T11:59:46Z</updated>
+<updated>2026-12-07T11:59:45Z</updated>
 <author><name>AWS</name></author>
 <category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
 <category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
@@ -262,10 +575,19 @@
 <summary>Shows the design decision to replace a poll loop, claim table and sweeper with Lambda event source mappings, and the limits that remain: idempotency, partition-key ordering, header filtering that fails silently and retention as the replay window.</summary>
 </entry>
 <entry>
+<title>The real economics of AI inference</title>
+<link href="https://stackoverflow.blog/2026/12/08/the-real-economics-of-ai-inference/"/>
+<id>urn:rss-system-design:all:ec78fe591f</id>
+<updated>2026-12-08T11:59:36Z</updated>
+<author><name>Stack Overflow</name></author>
+<category scheme="urn:rss-system-design:status" term="unchecked" label="Not classified: too short or could not be read"/>
+<summary>Not classified: too short or could not be read.</summary>
+</entry>
+<entry>
 <title>Automating CI/CD and AgentOps for BigQuery data agents</title>
 <link href="https://cloud.google.com/blog/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents/"/>
 <id>urn:rss-system-design:all:f2aae9e19a</id>
-<updated>2026-12-07T11:59:45Z</updated>
+<updated>2026-12-07T11:59:44Z</updated>
 <author><name>Google</name></author>
 <category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
 <category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
@@ -291,7 +613,7 @@
 <title>D'un Design Sprint à une organisation Produit : l'aventure Louis Vuitton</title>
 <link href="https://blog-octo-com.translate.goog/dun-design-sprint-a-une-organisation-produit--laventure-louis-vuitton?_x_tr_sl=fr&amp;_x_tr_tl=en&amp;_x_tr_hl=en&amp;_x_tr_pto=wapp"/>
 <id>urn:rss-system-design:all:670a08accd</id>
-<updated>2026-12-07T11:59:44Z</updated>
+<updated>2026-12-07T11:59:43Z</updated>
 <author><name>OCTO Technology</name></author>
 <category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
 <category scheme="urn:rss-system-design:subject" term="client-apps" label="Web &amp; Mobile Apps"/>
@@ -12349,328 +12671,5 @@
 <category scheme="urn:rss-system-design:subject" term="security-systems" label="Security &amp; Identity"/>
 <category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
 <summary>Cloudflare describes its response after private keys of eight eMudhra intermediate certificates were compromised, including trust-store updates and CDN and Zero Trust mitigations deployed on October 20.</summary>
-</entry>
-<entry>
-<title>How 3 Java Champions are using GitHub Copilot for increased productivity</title>
-<link href="https://github.blog/ai-and-ml/github-copilot/how-3-java-champions-are-using-github-copilot-for-increased-productivity/"/>
-<id>urn:rss-system-design:all:fbec33bd28</id>
-<updated>2026-10-20T11:59:52Z</updated>
-<author><name>GitHub</name></author>
-<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
-<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
-<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
-<category scheme="urn:rss-system-design:concern" term="team-process" label="Team &amp; Process Decisions"/>
-<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
-<summary>Three Java Champions describe using GitHub Copilot, including migrating about 900 slides from Reveal.js to Marp and diagnosing a Pi4J virtual-thread pinning bug on a Raspberry Pi 4.</summary>
-</entry>
-<entry>
-<title>The Quiet Tax on Machine Learning Teams</title>
-<link href="https://medium.com/expedia-group-tech/the-quiet-tax-on-machine-learning-teams-43d71bd539c7?source=rss----38998a53046f---4"/>
-<id>urn:rss-system-design:all:fe8770f1fd</id>
-<updated>2026-10-20T11:59:51Z</updated>
-<author><name>Expedia Group</name></author>
-<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
-<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
-<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
-<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
-<summary>Expedia Group built a CLI that scaffolds ML projects per business domain and copies shared infrastructure code into each project, to stop repeating CI/CD, permission and cluster setup for every model.</summary>
-</entry>
-<entry>
-<title>Introducing ModuleLens: Zooming into PyTorch Modules for Human and Agentic Engineering</title>
-<link href="https://medium.com/pinterest-engineering/introducing-modulelens-zooming-into-pytorch-modules-for-human-and-agentic-engineering-b7e9be9d29f8?source=rss-ef81ef829bcb------2"/>
-<id>urn:rss-system-design:all:156f20b288</id>
-<updated>2026-10-19T11:59:57Z</updated>
-<author><name>Pinterest</name></author>
-<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
-<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
-<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
-<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
-<summary>Pinterest built ModuleLens, which captures inputs, weights and init arguments of PyTorch modules during training so any module can be reconstructed and debugged locally without multi-GPU setup.</summary>
-</entry>
-<entry>
-<title>GenRecs Tokenization: Transforming Ads Recommendation at Meta with Stable Model Vocabulary</title>
-<link href="https://engineering.fb.com/2026/10/19/ml-applications/genrecs-tokenization-transforming-ads-recommendation-at-meta-with-stable-model-vocabulary/"/>
-<id>urn:rss-system-design:all:219bbb66f6</id>
-<updated>2026-10-19T11:59:56Z</updated>
-<author><name>Meta</name></author>
-<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
-<category scheme="urn:rss-system-design:subject" term="search-recsys" label="Search &amp; Recommendations"/>
-<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
-<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
-<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
-<summary>Meta built GenRecs Tokenization, which quantizes multimodal item embeddings into shared codebook tokens for ads recommendation models, reporting a 0.35% conversion lift with GEM and the Adaptive Ranking Model.</summary>
-</entry>
-<entry>
-<title>Design systems in an AI era; what changes when everyone can build?</title>
-<link href="https://feed.thoughtbot.com/link/24077/17501068/design-systems-in-an-ai-era"/>
-<id>urn:rss-system-design:all:232bb5032f</id>
-<updated>2026-10-19T11:59:55Z</updated>
-<author><name>thoughtbot</name></author>
-<category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
-<category scheme="urn:rss-system-design:subject" term="client-apps" label="Web &amp; Mobile Apps"/>
-<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
-<category scheme="urn:rss-system-design:concern" term="team-process" label="Team &amp; Process Decisions"/>
-<summary>Not picked: Opinion piece on design systems in AI-assisted development with no concrete system or outcomes.</summary>
-</entry>
-<entry>
-<title>"I'm Sorry, Have We Met?" — Frictionless Memory for AI</title>
-<link href="https://tech.trivago.com/post/2026-10-16-im-sorry-have-we-met--frictionless-memory-for-ai/"/>
-<id>urn:rss-system-design:all:2bf9c7d142</id>
-<updated>2026-10-15T11:59:57Z</updated>
-<author><name>trivago</name></author>
-<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
-<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
-<summary>Trivago compares four approaches to AI chatbot memory, from resending the whole conversation to RAG over memories and a three-stage SimpleMem pipeline, using a concierge demo.</summary>
-</entry>
-<entry>
-<title>Introducing Clairic, a new System One class of extraction models</title>
-<link href="https://blog.cloudflare.com/clairic-extraction-model/"/>
-<id>urn:rss-system-design:all:52d55b205d</id>
-<updated>2026-10-19T11:59:54Z</updated>
-<author><name>Cloudflare</name></author>
-<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
-<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
-<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
-<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
-<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
-<summary>Cloudflare previewed Clairic, an extraction model on Workers AI that returns typed values, estimates and forecasts with confidence scores in a single pass instead of generating tokens.</summary>
-</entry>
-<entry>
-<title>How to continue a GitHub Copilot app session in VS Code</title>
-<link href="https://github.blog/ai-and-ml/github-copilot/how-to-continue-a-github-copilot-app-session-in-vs-code/"/>
-<id>urn:rss-system-design:all:88c6cef59a</id>
-<updated>2026-10-19T11:59:53Z</updated>
-<author><name>GitHub</name></author>
-<category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
-<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
-<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
-<summary>Not picked: Product how-to tutorial for moving a Copilot session into VS Code, with no system design trade-offs.</summary>
-</entry>
-<entry>
-<title>Local LLM on iOS 27: what Apple doesn't say in the docs (translated from French)</title>
-<link href="https://blog-octo-com.translate.goog/llm-local-sur-ios-27--ce-qu'apple-ne-dit-pas-dans-la-doc?_x_tr_sl=fr&amp;_x_tr_tl=en&amp;_x_tr_hl=en&amp;_x_tr_pto=wapp"/>
-<id>urn:rss-system-design:all:8b56732555</id>
-<updated>2026-10-20T11:59:50Z</updated>
-<author><name>OCTO Technology</name></author>
-<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
-<category scheme="urn:rss-system-design:subject" term="client-apps" label="Web &amp; Mobile Apps"/>
-<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
-<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
-<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
-<summary>The author embedded Qwen2.5-1.5B-Instruct in an iOS 27 app via Core AI, measured launch time and schema compliance, and found Apple's system model faster on compatible iPhones.</summary>
-</entry>
-<entry>
-<title>Building Overexposed: understanding application exposure</title>
-<link href="https://shopify.engineering/overexposed"/>
-<id>urn:rss-system-design:all:a8bfe67707</id>
-<updated>2026-10-19T11:59:52Z</updated>
-<author><name>Shopify</name></author>
-<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
-<category scheme="urn:rss-system-design:subject" term="security-systems" label="Security &amp; Identity"/>
-<category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
-<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
-<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
-<summary>Shopify built Overexposed, a scanner that lists GKE Ingresses and Cloud Run services from Cloud Asset Inventory and probes each anonymously to find unintended public exposure.</summary>
-</entry>
-<entry>
-<title>Cutting our inference bill by 68% by being obsessive about optimization</title>
-<link href="https://blog.cloudflare.com/obsessive-inference-optimization/"/>
-<id>urn:rss-system-design:all:bddfe01468</id>
-<updated>2026-10-19T11:59:51Z</updated>
-<author><name>Cloudflare</name></author>
-<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
-<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
-<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
-<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
-<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
-<summary>Cloudflare cut its AI code reviewer's average cost per review from $2.43 to $0.77 with a shared prompt-cache prefix, fewer wasted LLM calls and model and effort experiments.</summary>
-</entry>
-<entry>
-<title>Inside Prometheus: Meta’s Journey to a Gigawatt-Scale Supercluster</title>
-<link href="https://engineering.fb.com/2026/10/19/data-center-engineering/inside-prometheus-meta-gigawatt-scale-supercluster/"/>
-<id>urn:rss-system-design:all:bdf2dd774c</id>
-<updated>2026-10-19T11:59:50Z</updated>
-<author><name>Meta</name></author>
-<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
-<category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
-<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
-<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
-<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
-<summary>Meta describes Prometheus, its Ohio GPU supercluster on NVL72 racks, and the in-rack spares, per-replica fault tolerance and asynchronous checkpointing that cut training interruptions by 99%.</summary>
-</entry>
-<entry>
-<title>The Thin Orchestrator: How We Made Our AI Agents More Reliable by Giving the Router Less to Do</title>
-<link href="https://engineering.fb.com/2026/10/19/ml-applications/thin-orchestrator-ai-agent-architecture/"/>
-<id>urn:rss-system-design:all:c854e99d01</id>
-<updated>2026-10-19T11:59:49Z</updated>
-<author><name>Meta</name></author>
-<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
-<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
-<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
-<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
-<summary>Meta replaced a single all-knowing agent for data column onboarding with a 1,300-line deterministic orchestrator that routes workflows to 14 specialist subagents, cutting preparation from days to under an hour.</summary>
-</entry>
-<entry>
-<title>Beyond the patch: Protecting your NetScaler gateway against future vulnerabilities</title>
-<link href="https://blog.cloudflare.com/protect-your-netscaler-gateway/"/>
-<id>urn:rss-system-design:all:e356517d09</id>
-<updated>2026-10-19T11:59:48Z</updated>
-<author><name>Cloudflare</name></author>
-<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
-<category scheme="urn:rss-system-design:subject" term="security-systems" label="Security &amp; Identity"/>
-<category scheme="urn:rss-system-design:subject" term="networking-edge" label="Networking &amp; Edge"/>
-<category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
-<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
-<summary>Cloudflare explains how to protect Citrix NetScaler and other public login gateways after actively exploited vulnerabilities, using access policies, WAF inspection and restricted origin connections.</summary>
-</entry>
-<entry>
-<title>A pragmatic guide to AI-assisted development</title>
-<link href="https://feed.thoughtbot.com/link/24077/17500399/a-pragmatic-guide-to-ai-assisted-development"/>
-<id>urn:rss-system-design:all:f1c56c4fdb</id>
-<updated>2026-10-18T12:00:00Z</updated>
-<author><name>thoughtbot</name></author>
-<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
-<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
-<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
-<category scheme="urn:rss-system-design:concern" term="team-process" label="Team &amp; Process Decisions"/>
-<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
-<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
-<summary>The author used Claude Code with Opus 5.5 to trace and fix a bug in an internal scheduling tool, with separate sessions for implementation, review and verification, ending in a one-line change.</summary>
-</entry>
-<entry>
-<title>Open Source Profiler on an Internet Scale Fleet: Pinterest and Intel Partnership on gProfiler</title>
-<link href="https://medium.com/@Pinterest_Engineering/open-source-profiler-on-an-internet-scale-fleet-pinterest-and-intel-partnership-on-gprofiler-8fcb387d899c?source=rss-ef81ef829bcb------2"/>
-<id>urn:rss-system-design:all:0a44faa137</id>
-<updated>2026-10-16T11:59:59Z</updated>
-<author><name>Pinterest</name></author>
-<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
-<category scheme="urn:rss-system-design:subject" term="observability-ops" label="Observability &amp; Operations"/>
-<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
-<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
-<summary>Pinterest and Intel describe adopting and extending the open-source gProfiler for continuous profiling across hundreds of thousands of instances, including dynamic profiling and hardware counter flame graphs.</summary>
-</entry>
-<entry>
-<title>Continuous accountability for Verified bots</title>
-<link href="https://blog.cloudflare.com/verified-bots-accountability/"/>
-<id>urn:rss-system-design:all:34e98f1886</id>
-<updated>2026-10-16T11:59:58Z</updated>
-<author><name>Cloudflare</name></author>
-<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
-<category scheme="urn:rss-system-design:subject" term="security-systems" label="Security &amp; Identity"/>
-<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
-<summary>Cloudflare built a system that scores whether Verified bots keep following robots.txt and slow down after HTTP 429 responses, turning repeated behaviour into an explainable trust band.</summary>
-</entry>
-<entry>
-<title>Building an Ingest Safety Monitor for Your IIoT Pipeline in SQL</title>
-<link href="https://www.tigerdata.com/blog/building-ingest-safety-monitor-iiot-pipeline-sql"/>
-<id>urn:rss-system-design:all:806a1ec5e6</id>
-<updated>2026-10-16T11:59:57Z</updated>
-<author><name>Timescale</name></author>
-<category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
-<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
-<category scheme="urn:rss-system-design:subject" term="observability-ops" label="Observability &amp; Operations"/>
-<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
-<summary>Not picked: Generic how-to tutorial for building an ingest headroom monitor in SQL without a real system or decision case study.</summary>
-</entry>
-<entry>
-<title>Ontology-Driven Observability: Building an End-to-End Knowledge Graph at Netflix Scale</title>
-<link href="https://netflixtechblog.com/ontology-driven-observability-building-an-end-to-end-knowledge-graph-at-netflix-scale-421392cf5adf?source=rss----2615bd06b42e---4"/>
-<id>urn:rss-system-design:all:82a3371158</id>
-<updated>2026-10-16T11:59:56Z</updated>
-<author><name>Netflix</name></author>
-<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
-<category scheme="urn:rss-system-design:subject" term="observability-ops" label="Observability &amp; Operations"/>
-<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
-<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
-<summary>Netflix describes building an ontology-driven knowledge graph that links metrics, alerts, incidents, deployments and on-call data so incident investigations stop taking hours to reconstruct context.</summary>
-</entry>
-<entry>
-<title>Flex Model: an event-driven feature engineering system</title>
-<link href="https://blog.janestreet.com/flex-model-an-event-driven-feature-engineering-system/"/>
-<id>urn:rss-system-design:all:c43be8ebb5</id>
-<updated>2026-10-12T11:59:58Z</updated>
-<author><name>Jane Street</name></author>
-<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
-<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
-<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
-<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
-<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
-<summary>Jane Street replaced a monolithic feature system with Flex Model, an event-driven engine that turns market events into feature vectors using a fixed per-event plan built at startup.</summary>
-</entry>
-<entry>
-<title>Agent rooms: the only place where you are happy to be contradicted (translated from French)</title>
-<link href="https://blog-octo-com.translate.goog/les-salles-d'agents--le-seul-endroit-ou-l'on-est-content-d'etre-contredit?_x_tr_sl=fr&amp;_x_tr_tl=en&amp;_x_tr_hl=en&amp;_x_tr_pto=wapp"/>
-<id>urn:rss-system-design:all:c9dd80811d</id>
-<updated>2026-10-16T11:59:55Z</updated>
-<author><name>OCTO Technology</name></author>
-<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
-<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
-<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
-<category scheme="urn:rss-system-design:concern" term="team-process" label="Team &amp; Process Decisions"/>
-<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
-<summary>A product coach used twelve agent rooms in which AI agents with written roles gave positions and debated before he decided, and reports what the rooms caught and where they failed.</summary>
-</entry>
-<entry>
-<title>Advancing Generative Recommendation Inference: our collaboration with NVIDIA on TensorRT LLM</title>
-<link href="https://engineering.atspotify.com/2026/10/advancing-generative-recommendation-inference-our-collaboration-with-nvidia-on-tensorrt-llm/"/>
-<id>urn:rss-system-design:all:e42f5608ab</id>
-<updated>2026-10-16T11:59:54Z</updated>
-<author><name>Spotify</name></author>
-<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
-<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
-<category scheme="urn:rss-system-design:subject" term="search-recsys" label="Search &amp; Recommendations"/>
-<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
-<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
-<summary>Spotify and NVIDIA added beam search, embedding inputs and multi-item scoring to TensorRT LLM for Spotify's LLM podcast recommendations, reporting up to 54% lower beam search cost.</summary>
-</entry>
-<entry>
-<title>Deploy with Void</title>
-<link href="https://blog.cloudflare.com/deploy-with-void/"/>
-<id>urn:rss-system-design:all:10217d62a9</id>
-<updated>2026-10-15T11:59:56Z</updated>
-<author><name>Cloudflare</name></author>
-<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
-<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
-<category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
-<summary>Cloudflare and VoidZero open-sourced Void, a Vite-based platform, SDK and CLI that let companies host internal and agent-built apps on Cloudflare without giving every employee cloud access.</summary>
-</entry>
-<entry>
-<title>2026 World Cup: Breaking Records, Spiky Charts and Reliability at Scale</title>
-<link href="https://engineering.fb.com/2026/10/15/production-engineering/2026-world-cup-record-traffic-reliability-at-scale/"/>
-<id>urn:rss-system-design:all:40f3aca09c</id>
-<updated>2026-10-15T11:59:55Z</updated>
-<author><name>Meta</name></author>
-<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
-<category scheme="urn:rss-system-design:subject" term="observability-ops" label="Observability &amp; Operations"/>
-<category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
-<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
-<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
-<category scheme="urn:rss-system-design:concern" term="team-process" label="Team &amp; Process Decisions"/>
-<summary>Meta describes how it prepared its infrastructure for record World Cup 2026 traffic with capacity buffers, graceful degradation, per-region forecasting and continued deployments.</summary>
-</entry>
-<entry>
-<title>Towards a model platform (translated from French)</title>
-<link href="https://blog-octo-com.translate.goog/vers-une-plateforme-de-modeles?_x_tr_sl=fr&amp;_x_tr_tl=en&amp;_x_tr_hl=en&amp;_x_tr_pto=wapp"/>
-<id>urn:rss-system-design:all:48d0baca73</id>
-<updated>2026-10-16T11:59:53Z</updated>
-<author><name>OCTO Technology</name></author>
-<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
-<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
-<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
-<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
-<summary>OCTO describes a model platform for versioning, deploying, serving, monitoring and governing models, motivated by EU AI Act obligations, with the architecture options it compared.</summary>
-</entry>
-<entry>
-<title>Cloudflare and OpenAI: Making AI discovery better for everyone</title>
-<link href="https://blog.cloudflare.com/cloudflare-openai-discovery-agentic-web/"/>
-<id>urn:rss-system-design:all:58433230c3</id>
-<updated>2026-10-15T11:59:54Z</updated>
-<author><name>Cloudflare</name></author>
-<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
-<category scheme="urn:rss-system-design:subject" term="search-recsys" label="Search &amp; Recommendations"/>
-<category scheme="urn:rss-system-design:subject" term="networking-edge" label="Networking &amp; Edge"/>
-<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
-<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
-<summary>Cloudflare and OpenAI ran a research pilot in which signals from Cloudflare's network helped OpenAI's search crawler discover and index new web pages for ChatGPT.</summary>
 </entry>
 </feed>
