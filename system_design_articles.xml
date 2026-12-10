@@ -5,8 +5,151 @@
 <link rel="self" href="https://abhishekr3.github.io/rss-system-design/system_design_articles.xml"/>
 <link rel="alternate" type="text/html" href="https://abhishekr3.github.io/rss-system-design/"/>
 <id>urn:rss-system-design:system-design-articles</id>
-<updated>2026-12-08T12:00:00Z</updated>
+<updated>2026-12-09T12:00:00Z</updated>
 <author><name>rss-triage</name></author>
+<entry>
+<title>How Spotify Used Portal to Reduce Claude Code Tokens by 90%</title>
+<link href="https://blog.bytebytego.com/p/how-spotify-used-portal-to-reduce"/>
+<id>urn:rss-system-design:c4edc79ad0</id>
+<updated>2026-12-09T12:00:00Z</updated>
+<author><name>ByteByteGo</name></author>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<summary>Shows the design decision to delegate bulk file reading and templated code writing to a cheaper worker model via Shunt hooks blocking full reads over 350 lines, trading lossy summaries and latency for about 90% fewer Claude tokens.</summary>
+</entry>
+<entry>
+<title>Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed</title>
+<link href="https://blog.cloudflare.com/new-security-audit-skill/"/>
+<id>urn:rss-system-design:f638382be0</id>
+<updated>2026-12-09T11:59:59Z</updated>
+<author><name>Cloudflare</name></author>
+<category scheme="urn:rss-system-design:subject" term="security-systems" label="Security &amp; Identity"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<summary>Shows the design decision to move audit orchestration from prompts into code with per-unit read-only reviewers, a cross-unit pass and a source-verifying checker, finding seven of 10 known bugs for $190.</summary>
+</entry>
+<entry>
+<title>How Nova helps Dropbox connect AI token spend to measurable engineering ROI</title>
+<link href="https://dropbox.tech/machine-learning/nova-helps-dropbox-connect-ai-token-spend-to-measurable-engineering-roi"/>
+<id>urn:rss-system-design:af14df99d1</id>
+<updated>2026-12-09T11:59:58Z</updated>
+<author><name>Dropbox</name></author>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<summary>Shows the design decision to run coding agents through one shared platform with isolated monorepo environments, deterministic check orchestration outside the model, and per-change token and review tracking for model choice.</summary>
+</entry>
+<entry>
+<title>Blue Collar Security in the Quantum Age</title>
+<link href="https://fly.io/blog/post-quantum-blue-collar-security/"/>
+<id>urn:rss-system-design:d769fa61d8</id>
+<updated>2026-12-09T11:59:57Z</updated>
+<author><name>Fly.io</name></author>
+<category scheme="urn:rss-system-design:subject" term="networking-edge" label="Networking &amp; Edge"/>
+<category scheme="urn:rss-system-design:subject" term="security-systems" label="Security &amp; Identity"/>
+<category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<summary>Shows the design decision to deploy hybrid ML-KEM key exchange at the TLS edge and between proxies, accepting key shares of about 1,200 bytes and one extra round trip, with WireGuard deferred to pre-shared keys.</summary>
+</entry>
+<entry>
+<title>GitHub availability report: November 2026</title>
+<link href="https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/"/>
+<id>urn:rss-system-design:a5dafa940e</id>
+<updated>2026-12-09T11:59:56Z</updated>
+<author><name>GitHub</name></author>
+<category scheme="urn:rss-system-design:subject" term="observability-ops" label="Observability &amp; Operations"/>
+<category scheme="urn:rss-system-design:subject" term="storage-caching" label="Databases, Storage &amp; Caching"/>
+<category scheme="urn:rss-system-design:subject" term="networking-edge" label="Networking &amp; Edge"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<summary>Failure analysis of five incidents during GitHub's Azure migration, including too-low rate limits with non-backing-off retries breaking Actions, and a database proxy that held requests after pool exhaustion until failover.</summary>
+</entry>
+<entry>
+<title>Accurate, trustworthy agents via OKF concepts and Apache Ossie models</title>
+<link href="https://cloud.google.com/blog/products/data-analytics/using-okf-with-apache-ossie-to-model-business-metrics/"/>
+<id>urn:rss-system-design:72f8b6c9e6</id>
+<updated>2026-12-09T11:59:55Z</updated>
+<author><name>Google</name></author>
+<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:concern" term="consistency" label="Consistency &amp; Correctness"/>
+<category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<summary>Shows the design decision to pin agent metric queries to a semantic model version by SHA-256 hash and an exhaustive approved dimension list, refusing requests such as monthly NRR, without a new query engine.</summary>
+</entry>
+<entry>
+<title>Your Agents Can Multitask. Can Your Staging Environment?</title>
+<link href="https://www.heroku.com/blog/your-agents-can-multitask-can-your-staging-environment/"/>
+<id>urn:rss-system-design:6aa818fdd9</id>
+<updated>2026-12-09T11:59:54Z</updated>
+<author><name>Heroku</name></author>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:subject" term="networking-edge" label="Networking &amp; Edge"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<summary>Architecture walkthrough of XP, a buildpack reverse proxy in each staging dyno routing requests to review apps by header, query or weight, with mirror mode and the trade-off of a proxy in the staging path.</summary>
+</entry>
+<entry>
+<title>One customer's spike shouldn't be everyone's outage</title>
+<link href="https://www.honeybadger.io/blog/load-shedding/"/>
+<id>urn:rss-system-design:3d7e7d9b7d</id>
+<updated>2026-12-09T11:59:53Z</updated>
+<author><name>Honeybadger</name></author>
+<category scheme="urn:rss-system-design:subject" term="observability-ops" label="Observability &amp; Operations"/>
+<category scheme="urn:rss-system-design:subject" term="networking-edge" label="Networking &amp; Edge"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<summary>Shows the design decision to replace a rate limiter with CPU-driven load shedding in the Go collector, tripping at 85% smoothed CPU, shedding whoever grew most, and feeding the shed count into autoscaling.</summary>
+</entry>
+<entry>
+<title>Solve NCCL Communication Issues Faster with Runtime Diagnostics</title>
+<link href="https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/"/>
+<id>urn:rss-system-design:1630af809d</id>
+<updated>2026-12-09T11:59:52Z</updated>
+<author><name>NVIDIA</name></author>
+<category scheme="urn:rss-system-design:subject" term="observability-ops" label="Observability &amp; Operations"/>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<summary>Failure analysis of GPU training slowdowns, showing how NCCL 2.32 active diagnostics flag ranks over 30% off median bandwidth and RAS diagnostics traced a 30% slowdown to `NCCL_IB_HCA` unset on one node.</summary>
+</entry>
+<entry>
+<title>Speck: We moved the agent, not the work</title>
+<link href="https://slack.engineering/speck-we-moved-the-agent-not-the-work/"/>
+<id>urn:rss-system-design:900c986414</id>
+<updated>2026-12-09T11:59:51Z</updated>
+<author><name>Slack</name></author>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="team-process" label="Team &amp; Process Decisions"/>
+<summary>Shows the architecture decision to move Speck from a Claude Agent SDK sidecar to a backend harness where the model manages environments, cutting median first reply to 8.5 seconds, then to microVMs after capacity limits.</summary>
+</entry>
+<entry>
+<title>Building a bare-metal cloud provider with 48 people: Railway</title>
+<link href="https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider"/>
+<id>urn:rss-system-design:0dde7744e9</id>
+<updated>2026-12-09T11:59:50Z</updated>
+<author><name>The Pragmatic Engineer</name></author>
+<category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
+<category scheme="urn:rss-system-design:subject" term="storage-caching" label="Databases, Storage &amp; Caching"/>
+<category scheme="urn:rss-system-design:concern" term="business-fit" label="Business &amp; Product Drivers"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<summary>Shows the build-versus-buy decision to move off Google Cloud to self-designed bare-metal racks after outages, with a stated 2.5-month server payback and double or triple redundant components replacing onsite engineers.</summary>
+</entry>
 <entry>
 <title>How Can a Small LLM Outsmart a Bigger Model</title>
 <link href="https://blog.bytebytego.com/p/how-can-a-small-llm-outsmart-a-bigger"/>
@@ -44,10 +187,24 @@
 <summary>Discusses the design trade-off between adding harness structure and removing it as models improve, such as per-call reviewers raising cost per ticket about 89% without accuracy gains and general tools like SQL replacing narrow messaging tools.</summary>
 </entry>
 <entry>
+<title>3 things to protect when agents are writing disposable code</title>
+<link href="https://evilmartians.com/chronicles/3-things-to-protect-when-agents-are-writing-disposable-code"/>
+<id>urn:rss-system-design:536d1b070f</id>
+<updated>2026-12-08T11:59:57Z</updated>
+<author><name>Evil Martians</name></author>
+<category scheme="urn:rss-system-design:subject" term="service-architecture" label="Service Architecture &amp; APIs"/>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:subject" term="storage-caching" label="Databases, Storage &amp; Caching"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<category scheme="urn:rss-system-design:concern" term="team-process" label="Team &amp; Process Decisions"/>
+<category scheme="urn:rss-system-design:concern" term="consistency" label="Consistency &amp; Correctness"/>
+<summary>Shows the design decision to accept disposable agent-written code while enforcing narrow engine interfaces, PostgreSQL constraints such as a partial unique index, tiered `CODEOWNERS` review and independently revertible changes.</summary>
+</entry>
+<entry>
 <title>How Expedia Group Builds, Ships and Operates AI Agents with Sira</title>
 <link href="https://medium.com/expedia-group-tech/how-expedia-group-builds-ships-and-operates-ai-agents-with-sira-6dae2ee92067?source=rss----38998a53046f---4"/>
 <id>urn:rss-system-design:af38f93d40</id>
-<updated>2026-12-08T11:59:57Z</updated>
+<updated>2026-12-08T11:59:56Z</updated>
 <author><name>Expedia Group</name></author>
 <category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
 <category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
@@ -61,7 +218,7 @@
 <title>Building a bug-fixing agent that proves its patches and gets better as it learns</title>
 <link href="https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/"/>
 <id>urn:rss-system-design:cc1ee2d438</id>
-<updated>2026-12-08T11:59:56Z</updated>
+<updated>2026-12-08T11:59:55Z</updated>
 <author><name>Google</name></author>
 <category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
 <category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
@@ -74,7 +231,7 @@
 <title>Building Twist, a multimodal content understanding platform</title>
 <link href="https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/"/>
 <id>urn:rss-system-design:9d14e060ff</id>
-<updated>2026-12-08T11:59:55Z</updated>
+<updated>2026-12-08T11:59:54Z</updated>
 <author><name>Google</name></author>
 <category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
 <category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
@@ -88,7 +245,7 @@
 <title>How Airwallex ships real-time AI with Zipline and Bigtable</title>
 <link href="https://cloud.google.com/blog/products/databases/how-airwallex-ships-real-time-ai-with-zipline-and-bigtable/"/>
 <id>urn:rss-system-design:3ea7e1581a</id>
-<updated>2026-12-08T11:59:54Z</updated>
+<updated>2026-12-08T11:59:53Z</updated>
 <author><name>Google</name></author>
 <category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
 <category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
@@ -102,7 +259,7 @@
 <title>Optimizing Splash Attention with JAX and XLA on Ironwood (TPU v7x)</title>
 <link href="https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x/"/>
 <id>urn:rss-system-design:bd005f06ad</id>
-<updated>2026-12-08T11:59:53Z</updated>
+<updated>2026-12-08T11:59:52Z</updated>
 <author><name>Google</name></author>
 <category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
 <category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
@@ -113,7 +270,7 @@
 <title>Securing machine-to-machine access to Gemini Enterprise agents</title>
 <link href="https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/"/>
 <id>urn:rss-system-design:755fa9975d</id>
-<updated>2026-12-08T11:59:52Z</updated>
+<updated>2026-12-08T11:59:51Z</updated>
 <author><name>Google</name></author>
 <category scheme="urn:rss-system-design:subject" term="security-systems" label="Security &amp; Identity"/>
 <category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
@@ -124,7 +281,7 @@
 <title>Part 1: Grading an analytics agent like an exam</title>
 <link href="https://engineering.grab.com/part-1-grading-an-analytics-agent"/>
 <id>urn:rss-system-design:c789d9010e</id>
-<updated>2026-12-08T11:59:51Z</updated>
+<updated>2026-12-08T11:59:50Z</updated>
 <author><name>Grab</name></author>
 <category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
 <category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
@@ -133,10 +290,21 @@
 <summary>Shows the design decisions behind evaluating an analytics agent, including answer contracts per golden case, human approval to stop the agent fitting its own exam, pass@1 over pass^k for cost, and a router split that cut median tokens 28%.</summary>
 </entry>
 <entry>
+<title>We're building a new ML compilers team at Jane Street, and we're hiring!</title>
+<link href="https://blog.janestreet.com/ml-compilers-at-js/"/>
+<id>urn:rss-system-design:e11183e026</id>
+<updated>2026-12-08T11:59:49Z</updated>
+<author><name>Jane Street</name></author>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:concern" term="business-fit" label="Business &amp; Product Drivers"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<summary>Shows the build-versus-buy decision to write an in-house ML compiler because open-source compilers had brittle fusion heuristics, bugs on unusual architectures and backward compatibility limits, aiming for predictable performance and source-level control.</summary>
+</entry>
+<entry>
 <title>Run Global Kilometer-Scale Weather Simulations with 50x More Energy Efficiency</title>
 <link href="https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/"/>
 <id>urn:rss-system-design:91a464ff08</id>
-<updated>2026-12-08T11:59:50Z</updated>
+<updated>2026-12-08T11:59:48Z</updated>
 <author><name>NVIDIA</name></author>
 <category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
 <category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
@@ -148,7 +316,7 @@
 <title>Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell</title>
 <link href="https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/"/>
 <id>urn:rss-system-design:c01ee1b3f6</id>
-<updated>2026-12-08T11:59:49Z</updated>
+<updated>2026-12-08T11:59:47Z</updated>
 <author><name>NVIDIA</name></author>
 <category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
 <category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
@@ -159,7 +327,7 @@
 <title>90 days to Black Friday: Rewriting Shopify’s Storefront Renderer in Rust</title>
 <link href="https://shopify.engineering/rust"/>
 <id>urn:rss-system-design:64e2572cbe</id>
-<updated>2026-12-08T11:59:48Z</updated>
+<updated>2026-12-08T11:59:46Z</updated>
 <author><name>Shopify</name></author>
 <category scheme="urn:rss-system-design:subject" term="service-architecture" label="Service Architecture &amp; APIs"/>
 <category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
@@ -8424,10 +8592,23 @@
 <summary>NVIDIA describes Transformer Engine grouped GEMM, MXFP8 quantization and NCCL EP dispatch and combine for dropless MoE in JAX, raising DeepSeek-V3 training from 103 to 1,068 TFLOPS/GPU with 97% efficiency at 1,024 GPUs.</summary>
 </entry>
 <entry>
+<title>Running real-time analytics directly on Postgres storage</title>
+<link href="https://www.databricks.com/blog/running-real-time-analytics-directly-postgres-storage"/>
+<id>urn:rss-system-design:081fdcacc1</id>
+<updated>2026-09-12T12:00:00Z</updated>
+<author><name>Databricks</name></author>
+<category scheme="urn:rss-system-design:subject" term="storage-caching" label="Databases, Storage &amp; Caching"/>
+<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
+<category scheme="urn:rss-system-design:concern" term="consistency" label="Consistency &amp; Correctness"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<summary>Shows the design decision to run analytics on shared LSN-versioned Postgres storage instead of a CDC copy, reading object storage plus pageservers and filtering rows by MVCC snapshot, with Postgres indexes unused.</summary>
+</entry>
+<entry>
 <title>Spark is now the best engine for batch and real-time processing</title>
 <link href="https://www.databricks.com/blog/spark-now-best-engine-batch-and-real-time-processing"/>
 <id>urn:rss-system-design:7365ce29d4</id>
-<updated>2026-09-12T12:00:00Z</updated>
+<updated>2026-09-12T11:59:59Z</updated>
 <author><name>Databricks</name></author>
 <category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
 <category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>

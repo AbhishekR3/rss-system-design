@@ -5,21 +5,58 @@
 <link rel="self" href="https://abhishekr3.github.io/rss-system-design/top3_picks.xml"/>
 <link rel="alternate" type="text/html" href="https://abhishekr3.github.io/rss-system-design/"/>
 <id>urn:rss-system-design:top3-picks</id>
-<updated>2026-12-08T12:00:00Z</updated>
+<updated>2026-12-09T12:00:00Z</updated>
 <author><name>rss-triage</name></author>
 <entry>
-<title>Building Twist, a multimodal content understanding platform</title>
-<link href="https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/"/>
-<id>urn:rss-system-design:top3:9d14e060ff</id>
-<updated>2026-12-08T12:00:00Z</updated>
-<author><name>Google</name></author>
+<title>How Spotify Used Portal to Reduce Claude Code Tokens by 90%</title>
+<link href="https://blog.bytebytego.com/p/how-spotify-used-portal-to-reduce"/>
+<id>urn:rss-system-design:top3:c4edc79ad0</id>
+<updated>2026-12-09T12:00:00Z</updated>
+<author><name>ByteByteGo</name></author>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
 <category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
-<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
-<category scheme="urn:rss-system-design:subject" term="search-recsys" label="Search &amp; Recommendations"/>
 <category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
 <category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<summary>Shows the design decision to delegate bulk file reading and templated code writing to a cheaper worker model via Shunt hooks blocking full reads over 350 lines, trading lossy summaries and latency for about 90% fewer Claude tokens.</summary>
+</entry>
+<entry>
+<title>One customer's spike shouldn't be everyone's outage</title>
+<link href="https://www.honeybadger.io/blog/load-shedding/"/>
+<id>urn:rss-system-design:top3:3d7e7d9b7d</id>
+<updated>2026-12-09T11:59:59Z</updated>
+<author><name>Honeybadger</name></author>
+<category scheme="urn:rss-system-design:subject" term="observability-ops" label="Observability &amp; Operations"/>
+<category scheme="urn:rss-system-design:subject" term="networking-edge" label="Networking &amp; Edge"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
 <category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
-<summary>Shows the design decision to run each video through VLMs only once in small batches and serve a structured content model to search, chat and an API, trading per-question inference cost and long-context accuracy limits for a reusable representation.</summary>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<summary>Shows the design decision to replace a rate limiter with CPU-driven load shedding in the Go collector, tripping at 85% smoothed CPU, shedding whoever grew most, and feeding the shed count into autoscaling.</summary>
+</entry>
+<entry>
+<title>Speck: We moved the agent, not the work</title>
+<link href="https://slack.engineering/speck-we-moved-the-agent-not-the-work/"/>
+<id>urn:rss-system-design:top3:900c986414</id>
+<updated>2026-12-09T11:59:58Z</updated>
+<author><name>Slack</name></author>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="team-process" label="Team &amp; Process Decisions"/>
+<summary>Shows the architecture decision to move Speck from a Claude Agent SDK sidecar to a backend harness where the model manages environments, cutting median first reply to 8.5 seconds, then to microVMs after capacity limits.</summary>
+</entry>
+<entry>
+<title>Our PRs doubled every 45 days. Here's how code review kept up. / claude.dev Blog</title>
+<link href="https://claude.dev/blog/our-prs-doubled-every-45-days/"/>
+<id>urn:rss-system-design:top3:03453df6cd</id>
+<updated>2026-12-08T12:00:00Z</updated>
+<author><name>Anthropic</name></author>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:concern" term="team-process" label="Team &amp; Process Decisions"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<summary>Shows the design decision to gate PR approvals with risk classifiers tuned on 12 months of incidents and reverts, and why a multi-vector decision tree was replaced by a simpler model-based classifier for precision.</summary>
 </entry>
 <entry>
 <title>How Airwallex ships real-time AI with Zipline and Bigtable</title>
@@ -36,16 +73,18 @@
 <summary>Architecture walkthrough of a real-time feature platform where Chronon pre-aggregates events into time-bucketed tiles in Bigtable, combining batch snapshots and streaming tiles to keep p99 reads at roughly 8 to 12 ms and online/offline features consistent.</summary>
 </entry>
 <entry>
-<title>Run Global Kilometer-Scale Weather Simulations with 50x More Energy Efficiency</title>
-<link href="https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/"/>
-<id>urn:rss-system-design:top3:91a464ff08</id>
+<title>90 days to Black Friday: Rewriting Shopify’s Storefront Renderer in Rust</title>
+<link href="https://shopify.engineering/rust"/>
+<id>urn:rss-system-design:top3:64e2572cbe</id>
 <updated>2026-12-08T11:59:58Z</updated>
-<author><name>NVIDIA</name></author>
-<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
-<category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
+<author><name>Shopify</name></author>
+<category scheme="urn:rss-system-design:subject" term="service-architecture" label="Service Architecture &amp; APIs"/>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:subject" term="networking-edge" label="Networking &amp; Edge"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
 <category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
-<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
-<summary>Shows the design decision to train an atmospheric emulator on local 128 x 128 tiles with halo exchange across GPUs, turning memory-bound physics into compute-bound matrix work at 98.4% strong-scaling efficiency.</summary>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<summary>Shows the design decisions behind an incremental Ruby to Rust rewrite behind Envoy, including JSON parity specs, batched IO, a binomial-test circuit breaker replacing a fixed error count, and per-shop admission control with a pressure signal for autoscaling.</summary>
 </entry>
 <entry>
 <title>Copilot Fusion: #1 among coding agents, at one-third the cost</title>
