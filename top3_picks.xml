@@ -5,8 +5,46 @@
 <link rel="self" href="https://abhishekr3.github.io/rss-system-design/top3_picks.xml"/>
 <link rel="alternate" type="text/html" href="https://abhishekr3.github.io/rss-system-design/"/>
 <id>urn:rss-system-design:top3-picks</id>
-<updated>2026-12-09T12:00:00Z</updated>
+<updated>2026-12-10T12:00:00Z</updated>
 <author><name>rss-triage</name></author>
+<entry>
+<title>Robust best arm identification</title>
+<link href="https://booking.ai/robust-best-arm-identification-c1ba4a33c0a0?source=rss----4d265f07defc---4"/>
+<id>urn:rss-system-design:top3:66ef056f7b</id>
+<updated>2026-12-10T12:00:00Z</updated>
+<author><name>Booking.com</name></author>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<summary>Shows the design trade-off in adaptive experimentation: randomised sampling with pairwise e-process stopping that stays valid under shifting booking rates, at roughly seven times the samples Track-and-Stop needs without shifts.</summary>
+</entry>
+<entry>
+<title>What we learned from scaling Git to 40 million repos in 3 months</title>
+<link href="https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/"/>
+<id>urn:rss-system-design:top3:74d1552e79</id>
+<updated>2026-12-10T11:59:59Z</updated>
+<author><name>Cloudflare</name></author>
+<category scheme="urn:rss-system-design:subject" term="storage-caching" label="Databases, Storage &amp; Caching"/>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<category scheme="urn:rss-system-design:concern" term="consistency" label="Consistency &amp; Correctness"/>
+<summary>Shows the design decision to back each of over 40 million Git repositories with its own Durable Object and SQLite database, streaming pushes to stay within 128 MB, and the Zig to TypeScript engine rewrite.</summary>
+</entry>
+<entry>
+<title>Helping Agents Understand Business Data: Exploring and Applying Ontology in Search Operations (translated from Chinese)</title>
+<link href="https://tech-meituan-com.translate.goog/2026/12/10/Agent-Ontology-in-meituan.html?_x_tr_sl=zh-CN&amp;_x_tr_tl=en&amp;_x_tr_hl=en&amp;_x_tr_pto=wapp"/>
+<id>urn:rss-system-design:top3:a28ade9dea</id>
+<updated>2026-12-10T11:59:58Z</updated>
+<author><name>Meituan</name></author>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="consistency" label="Consistency &amp; Correctness"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<summary>Shows the design decision to back a data analysis agent with an ontology and registered metrics plus script gates and an independent Verifier Agent, with an ablation raising task completion from 31.7% to 85%.</summary>
+</entry>
 <entry>
 <title>How Spotify Used Portal to Reduce Claude Code Tokens by 90%</title>
 <link href="https://blog.bytebytego.com/p/how-spotify-used-portal-to-reduce"/>
@@ -20,17 +58,18 @@
 <summary>Shows the design decision to delegate bulk file reading and templated code writing to a cheaper worker model via Shunt hooks blocking full reads over 350 lines, trading lossy summaries and latency for about 90% fewer Claude tokens.</summary>
 </entry>
 <entry>
-<title>One customer's spike shouldn't be everyone's outage</title>
-<link href="https://www.honeybadger.io/blog/load-shedding/"/>
-<id>urn:rss-system-design:top3:3d7e7d9b7d</id>
+<title>Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed</title>
+<link href="https://blog.cloudflare.com/new-security-audit-skill/"/>
+<id>urn:rss-system-design:top3:f638382be0</id>
 <updated>2026-12-09T11:59:59Z</updated>
-<author><name>Honeybadger</name></author>
-<category scheme="urn:rss-system-design:subject" term="observability-ops" label="Observability &amp; Operations"/>
-<category scheme="urn:rss-system-design:subject" term="networking-edge" label="Networking &amp; Edge"/>
-<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
-<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<author><name>Cloudflare</name></author>
+<category scheme="urn:rss-system-design:subject" term="security-systems" label="Security &amp; Identity"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
 <category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
-<summary>Shows the design decision to replace a rate limiter with CPU-driven load shedding in the Go collector, tripping at 85% smoothed CPU, shedding whoever grew most, and feeding the shed count into autoscaling.</summary>
+<category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<summary>Shows the design decision to move audit orchestration from prompts into code with per-unit read-only reviewers, a cross-unit pass and a source-verifying checker, finding seven of 10 known bugs for $190.</summary>
 </entry>
 <entry>
 <title>Speck: We moved the agent, not the work</title>
