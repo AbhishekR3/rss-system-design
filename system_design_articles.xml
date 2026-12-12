@@ -5,8 +5,127 @@
 <link rel="self" href="https://abhishekr3.github.io/rss-system-design/system_design_articles.xml"/>
 <link rel="alternate" type="text/html" href="https://abhishekr3.github.io/rss-system-design/"/>
 <id>urn:rss-system-design:system-design-articles</id>
-<updated>2026-12-10T12:00:00Z</updated>
+<updated>2026-12-11T12:00:00Z</updated>
 <author><name>rss-triage</name></author>
+<entry>
+<title>Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography</title>
+<link href="https://blog.cloudflare.com/pq-your-domain/"/>
+<id>urn:rss-system-design:f8d9a6840a</id>
+<updated>2026-12-11T12:00:00Z</updated>
+<author><name>Cloudflare</name></author>
+<category scheme="urn:rss-system-design:subject" term="security-systems" label="Security &amp; Identity"/>
+<category scheme="urn:rss-system-design:subject" term="networking-edge" label="Networking &amp; Edge"/>
+<category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<summary>Shows the design decision to reissue over a hundred million managed certificates from P-256 to P-384 before browser deadlines, offsetting signing cost with BoringSSL assembly that made P-384 signing 14 times faster.</summary>
+</entry>
+<entry>
+<title>Open-sourcing Infire: Lessons from building an inference engine in Rust</title>
+<link href="https://blog.cloudflare.com/open-sourcing-infire/"/>
+<id>urn:rss-system-design:ff37747725</id>
+<updated>2026-12-11T11:59:59Z</updated>
+<author><name>Cloudflare</name></author>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="business-fit" label="Business &amp; Product Drivers"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<summary>Walks through prefill and decode disaggregation in the Infire engine, with a router and RDMA KV-cache transfer via Mooncake, and the build-versus-open-source decision to stop using it for new model deployments.</summary>
+</entry>
+<entry>
+<title>Build production-grade voice and video agents with Gemini with this reference architecture</title>
+<link href="https://cloud.google.com/blog/topics/consulting/a-reference-architecture-for-live-multimodal-agents/"/>
+<id>urn:rss-system-design:55db0849ac</id>
+<updated>2026-12-11T11:59:58Z</updated>
+<author><name>Google</name></author>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:subject" term="networking-edge" label="Networking &amp; Edge"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<summary>Walks through a reference architecture that decouples a real-time media gateway carrying packets every 20 to 40 ms from a session orchestrator running slow tool calls, and an off-path telemetry and evaluation layer.</summary>
+</entry>
+<entry>
+<title>Designing Better Loops: How to Build Reliable Guardrails for Multi-Agent Coding</title>
+<link href="https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding/"/>
+<id>urn:rss-system-design:95e198710a</id>
+<updated>2026-12-11T11:59:57Z</updated>
+<author><name>Google</name></author>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<summary>A failure analysis of a multi-agent coding pipeline: 20 identical workers caught zero of 12 planted faults, and a tech lead with 3 to 4 specialists, mixed-family reviewers, mutation gates and on-disk memory replaced them.</summary>
+</entry>
+<entry>
+<title>Security intelligence: How Thales builds attack stories with BigQuery Graph and Gemini</title>
+<link href="https://cloud.google.com/blog/topics/partners/how-thales-builds-attack-stories-with-bigquery-graph-and-gemini/"/>
+<id>urn:rss-system-design:cd80ec674a</id>
+<updated>2026-12-11T11:59:56Z</updated>
+<author><name>Google</name></author>
+<category scheme="urn:rss-system-design:subject" term="security-systems" label="Security &amp; Identity"/>
+<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
+<category scheme="urn:rss-system-design:subject" term="storage-caching" label="Databases, Storage &amp; Caching"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
+<category scheme="urn:rss-system-design:concern" term="business-fit" label="Business &amp; Product Drivers"/>
+<summary>Shows the design decision to define a property graph over existing BigQuery tables with zero ETL instead of a separate graph database, keeping one governed copy, and to cluster signals with strongly connected components before Gemini summarization.</summary>
+</entry>
+<entry>
+<title>Inference in Netflix’s Model Serving: From Classical ML to LLMs</title>
+<link href="https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4"/>
+<id>urn:rss-system-design:2b1ee15ee6</id>
+<updated>2026-12-11T11:59:55Z</updated>
+<author><name>Netflix</name></author>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="service-architecture" label="Service Architecture &amp; APIs"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<summary>Shows the design decision to move inference out of the JVM into a unified service with KServe V2 and one control plane, trading a network hop and second cluster for independent scaling and GPU engines.</summary>
+</entry>
+<entry>
+<title>Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron</title>
+<link href="https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/"/>
+<id>urn:rss-system-design:0c54944ec8</id>
+<updated>2026-12-11T11:59:54Z</updated>
+<author><name>NVIDIA</name></author>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<summary>Shows the serving design decision to cache prefixes and Mamba state for an agent on vLLM, which halved TTFT and cut a 100 requests per second estimate from 32 to 19 four-H100 servers.</summary>
+</entry>
+<entry>
+<title>Building an internal data science agent at Pinterest</title>
+<link href="https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4?source=rss-ef81ef829bcb------2"/>
+<id>urn:rss-system-design:a39513db53</id>
+<updated>2026-12-11T11:59:53Z</updated>
+<author><name>Pinterest</name></author>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<summary>Walks through the architecture of the Dash data science agent: a simple tool loop over Presto with enforced query guardrails, shareable Skills and Repos for context, one backbone serving five modalities, and evals reaching 88% first-pass accuracy.</summary>
+</entry>
+<entry>
+<title>From Prompt to Solution: The Platform Behind 30,000 AI-Built Apps at Uber</title>
+<link href="https://www.uber.com/us/en/blog/ai-vibe-coding/"/>
+<id>urn:rss-system-design:b645eb24cc</id>
+<updated>2026-12-11T11:59:52Z</updated>
+<author><name>Uber</name></author>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:subject" term="service-architecture" label="Service Architecture &amp; APIs"/>
+<category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<summary>An architecture walkthrough of Vibe, where apps hold no data credentials and call services through the MCP Gateway as the user, store versions in Terrablob with 11 staging slots, and moved from live queries to scheduled Airflow refreshes.</summary>
+</entry>
 <entry>
 <title>Robust best arm identification</title>
 <link href="https://booking.ai/robust-best-arm-identification-c1ba4a33c0a0?source=rss----4d265f07defc---4"/>

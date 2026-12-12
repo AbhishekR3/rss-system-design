@@ -5,8 +5,48 @@
 <link rel="self" href="https://abhishekr3.github.io/rss-system-design/top3_picks.xml"/>
 <link rel="alternate" type="text/html" href="https://abhishekr3.github.io/rss-system-design/"/>
 <id>urn:rss-system-design:top3-picks</id>
-<updated>2026-12-10T12:00:00Z</updated>
+<updated>2026-12-11T12:00:00Z</updated>
 <author><name>rss-triage</name></author>
+<entry>
+<title>Open-sourcing Infire: Lessons from building an inference engine in Rust</title>
+<link href="https://blog.cloudflare.com/open-sourcing-infire/"/>
+<id>urn:rss-system-design:top3:ff37747725</id>
+<updated>2026-12-11T12:00:00Z</updated>
+<author><name>Cloudflare</name></author>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="business-fit" label="Business &amp; Product Drivers"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<summary>Walks through prefill and decode disaggregation in the Infire engine, with a router and RDMA KV-cache transfer via Mooncake, and the build-versus-open-source decision to stop using it for new model deployments.</summary>
+</entry>
+<entry>
+<title>Inference in Netflix’s Model Serving: From Classical ML to LLMs</title>
+<link href="https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4"/>
+<id>urn:rss-system-design:top3:2b1ee15ee6</id>
+<updated>2026-12-11T11:59:59Z</updated>
+<author><name>Netflix</name></author>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="service-architecture" label="Service Architecture &amp; APIs"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<summary>Shows the design decision to move inference out of the JVM into a unified service with KServe V2 and one control plane, trading a network hop and second cluster for independent scaling and GPU engines.</summary>
+</entry>
+<entry>
+<title>From Prompt to Solution: The Platform Behind 30,000 AI-Built Apps at Uber</title>
+<link href="https://www.uber.com/us/en/blog/ai-vibe-coding/"/>
+<id>urn:rss-system-design:top3:b645eb24cc</id>
+<updated>2026-12-11T11:59:58Z</updated>
+<author><name>Uber</name></author>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:subject" term="service-architecture" label="Service Architecture &amp; APIs"/>
+<category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<summary>An architecture walkthrough of Vibe, where apps hold no data credentials and call services through the MCP Gateway as the user, store versions in Terrablob with 11 staging slots, and moved from live queries to scheduled Airflow refreshes.</summary>
+</entry>
 <entry>
 <title>Robust best arm identification</title>
 <link href="https://booking.ai/robust-best-arm-identification-c1ba4a33c0a0?source=rss----4d265f07defc---4"/>
@@ -98,32 +138,30 @@
 <summary>Shows the design decision to gate PR approvals with risk classifiers tuned on 12 months of incidents and reverts, and why a multi-vector decision tree was replaced by a simpler model-based classifier for precision.</summary>
 </entry>
 <entry>
-<title>How Airwallex ships real-time AI with Zipline and Bigtable</title>
-<link href="https://cloud.google.com/blog/products/databases/how-airwallex-ships-real-time-ai-with-zipline-and-bigtable/"/>
-<id>urn:rss-system-design:top3:3ea7e1581a</id>
+<title>Building Twist, a multimodal content understanding platform</title>
+<link href="https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/"/>
+<id>urn:rss-system-design:top3:9d14e060ff</id>
 <updated>2026-12-08T11:59:59Z</updated>
 <author><name>Google</name></author>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
 <category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
-<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
-<category scheme="urn:rss-system-design:subject" term="storage-caching" label="Databases, Storage &amp; Caching"/>
-<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
-<category scheme="urn:rss-system-design:concern" term="consistency" label="Consistency &amp; Correctness"/>
+<category scheme="urn:rss-system-design:subject" term="search-recsys" label="Search &amp; Recommendations"/>
 <category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
-<summary>Architecture walkthrough of a real-time feature platform where Chronon pre-aggregates events into time-bucketed tiles in Bigtable, combining batch snapshots and streaming tiles to keep p99 reads at roughly 8 to 12 ms and online/offline features consistent.</summary>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<summary>Shows the design decision to run each video through VLMs only once in small batches and serve a structured content model to search, chat and an API, trading per-question inference cost and long-context accuracy limits for a reusable representation.</summary>
 </entry>
 <entry>
-<title>90 days to Black Friday: Rewriting Shopify’s Storefront Renderer in Rust</title>
-<link href="https://shopify.engineering/rust"/>
-<id>urn:rss-system-design:top3:64e2572cbe</id>
+<title>Part 1: Grading an analytics agent like an exam</title>
+<link href="https://engineering.grab.com/part-1-grading-an-analytics-agent"/>
+<id>urn:rss-system-design:top3:c789d9010e</id>
 <updated>2026-12-08T11:59:58Z</updated>
-<author><name>Shopify</name></author>
-<category scheme="urn:rss-system-design:subject" term="service-architecture" label="Service Architecture &amp; APIs"/>
-<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
-<category scheme="urn:rss-system-design:subject" term="networking-edge" label="Networking &amp; Edge"/>
-<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
-<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
-<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
-<summary>Shows the design decisions behind an incremental Ruby to Rust rewrite behind Envoy, including JSON parity specs, batched IO, a binomial-test circuit breaker replacing a fixed error count, and per-shop admission control with a pressure signal for autoscaling.</summary>
+<author><name>Grab</name></author>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="team-process" label="Team &amp; Process Decisions"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<summary>Shows the design decisions behind evaluating an analytics agent, including answer contracts per golden case, human approval to stop the agent fitting its own exam, pass@1 over pass^k for cost, and a router split that cut median tokens 28%.</summary>
 </entry>
 <entry>
 <title>Copilot Fusion: #1 among coding agents, at one-third the cost</title>
