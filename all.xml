@@ -5,8 +5,20 @@
 <link rel="self" href="https://abhishekr3.github.io/rss-system-design/all.xml"/>
 <link rel="alternate" type="text/html" href="https://abhishekr3.github.io/rss-system-design/?show=all"/>
 <id>urn:rss-system-design:all-public</id>
-<updated>2026-12-11T12:00:00Z</updated>
+<updated>2026-12-12T12:00:00Z</updated>
 <author><name>rss-triage</name></author>
+<entry>
+<title>EP236: 9 Popular MCP Servers Every Engineer Should Know</title>
+<link href="https://blog.bytebytego.com/p/ep236-9-popular-mcp-servers-every"/>
+<id>urn:rss-system-design:all:e7b97ece55</id>
+<updated>2026-12-12T12:00:00Z</updated>
+<author><name>ByteByteGo</name></author>
+<category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:subject" term="service-architecture" label="Service Architecture &amp; APIs"/>
+<summary>Not picked: Newsletter roundup of short explainers with no concrete system, trade-off analysis or architecture walkthrough.</summary>
+</entry>
 <entry>
 <title>Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron</title>
 <link href="https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/"/>
@@ -12619,18 +12631,5 @@
 <category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
 <category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
 <summary>Dynamo-Triton 26.07 serves TensorRT multi-device plans across GPUs; Cosmos 3 Nano generation with Ulysses context parallelism dropped from 156.595 to 34.183 seconds on eight GPUs.</summary>
-</entry>
-<entry>
-<title>Serve Qwen3.8-2.4T-A95B, a 2.4T-Parameter Model, with Configurable Reasoning on NVIDIA GB300 NVL72</title>
-<link href="https://developer.nvidia.com/blog/serve-qwen3-8-2-4t-a95b-a-2-4t-parameter-model-with-configurable-reasoning-on-nvidia-gb300-nvl72/"/>
-<id>urn:rss-system-design:all:ee0ca67a3d</id>
-<updated>2026-08-12T12:00:00Z</updated>
-<author><name>NVIDIA</name></author>
-<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
-<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
-<category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
-<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
-<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
-<summary>Describes serving Alibaba's open-weight Qwen3.8-2.4T-A95B, a 2.4T-parameter MoE model with 95B active parameters, on NVIDIA GB300 NVL72 at over 4K tokens per second per GPU in FP8.</summary>
 </entry>
 </feed>
