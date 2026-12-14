@@ -5,8 +5,32 @@
 <link rel="self" href="https://abhishekr3.github.io/rss-system-design/all.xml"/>
 <link rel="alternate" type="text/html" href="https://abhishekr3.github.io/rss-system-design/?show=all"/>
 <id>urn:rss-system-design:all-public</id>
-<updated>2026-12-12T12:00:00Z</updated>
+<updated>2026-12-13T12:00:00Z</updated>
 <author><name>rss-triage</name></author>
+<entry>
+<title>Are AI agents changing the economics of software abstraction?</title>
+<link href="https://feed.thoughtbot.com/link/24077/17569604/are-ai-agents-changing-the-economics-of-software-abstraction"/>
+<id>urn:rss-system-design:all:113dd6d457</id>
+<updated>2026-12-13T12:00:00Z</updated>
+<author><name>thoughtbot</name></author>
+<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
+<category scheme="urn:rss-system-design:subject" term="client-apps" label="Web &amp; Mobile Apps"/>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:concern" term="business-fit" label="Business &amp; Product Drivers"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<category scheme="urn:rss-system-design:concern" term="team-process" label="Team &amp; Process Decisions"/>
+<summary>Discusses the design decision to replace a shared React Native implementation with agent-maintained Swift and Kotlin apps, trading framework overhead for the cost of verifying and keeping two implementations consistent.</summary>
+</entry>
+<entry>
+<title>Free workshop: How to Evaluate an AI Agent (Muse)</title>
+<link href="https://blog.bytebytego.com/p/free-workshop-how-to-evaluate-an"/>
+<id>urn:rss-system-design:all:77dded83d0</id>
+<updated>2026-12-13T11:59:59Z</updated>
+<author><name>ByteByteGo</name></author>
+<category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<summary>Not picked: An announcement of a free live workshop, with no system design content.</summary>
+</entry>
 <entry>
 <title>EP236: 9 Popular MCP Servers Every Engineer Should Know</title>
 <link href="https://blog.bytebytego.com/p/ep236-9-popular-mcp-servers-every"/>
@@ -12594,42 +12618,5 @@
 <category scheme="urn:rss-system-design:concern" term="consistency" label="Consistency &amp; Correctness"/>
 <category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
 <summary>NVIDIA introduces CUDA Rust with two tracks, the cuda-oxide SIMT codegen backend and the cutile-rs Tile track, showing a vector addition kernel in each and how Rust ownership catches aliasing.</summary>
-</entry>
-<entry>
-<title>Co-Designing AI Models Using Speculative Decoding for Faster LLM Inference</title>
-<link href="https://developer.nvidia.com/blog/co-designing-ai-models-using-speculative-decoding-for-faster-llm-inference/"/>
-<id>urn:rss-system-design:all:eb9b545470</id>
-<updated>2026-09-02T11:59:59Z</updated>
-<author><name>NVIDIA</name></author>
-<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
-<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
-<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
-<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
-<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
-<summary>NVIDIA presents five guidelines for choosing speculative decoding draft length and draft mechanism across the Pareto frontier, comparing MTP, EAGLE-3, DFlash, DSpark, external drafts and n-gram on SPEED-Bench.</summary>
-</entry>
-<entry>
-<title>How Full-Stack NIM Optimizations Deliver 2.5x More Users on Nemotron 3 Ultra</title>
-<link href="https://developer.nvidia.com/blog/how-full-stack-nim-optimizations-deliver-2-5x-more-users-on-nemotron-3-ultra/"/>
-<id>urn:rss-system-design:all:eca8346ffb</id>
-<updated>2026-09-10T11:59:58Z</updated>
-<author><name>NVIDIA</name></author>
-<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
-<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
-<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
-<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
-<summary>NVIDIA describes how NIM 2.0.12 serving optimizations, including autotuned kernels, prefix reuse, scheduler tuning and MTP speculative decoding, raised Nemotron 3 Ultra throughput on 4xB200 from 718 to 1,997 tok/s at 50 TPS per user.</summary>
-</entry>
-<entry>
-<title>Simplifying Model Serving Across Multiple GPUs with NVIDIA TensorRT Multi-Device Integration in NVIDIA Dynamo-Triton</title>
-<link href="https://developer.nvidia.com/blog/simplifying-model-serving-across-multiple-gpus-with-nvidia-tensorrt-multi-device-integration-in-nvidia-dynamo-triton/"/>
-<id>urn:rss-system-design:all:ed226b851c</id>
-<updated>2026-09-21T11:59:57Z</updated>
-<author><name>NVIDIA</name></author>
-<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
-<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
-<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
-<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
-<summary>Dynamo-Triton 26.07 serves TensorRT multi-device plans across GPUs; Cosmos 3 Nano generation with Ulysses context parallelism dropped from 156.595 to 34.183 seconds on eight GPUs.</summary>
 </entry>
 </feed>

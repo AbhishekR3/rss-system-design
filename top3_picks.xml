@@ -5,8 +5,21 @@
 <link rel="self" href="https://abhishekr3.github.io/rss-system-design/top3_picks.xml"/>
 <link rel="alternate" type="text/html" href="https://abhishekr3.github.io/rss-system-design/"/>
 <id>urn:rss-system-design:top3-picks</id>
-<updated>2026-12-12T12:00:00Z</updated>
+<updated>2026-12-13T12:00:00Z</updated>
 <author><name>rss-triage</name></author>
+<entry>
+<title>Are AI agents changing the economics of software abstraction?</title>
+<link href="https://feed.thoughtbot.com/link/24077/17569604/are-ai-agents-changing-the-economics-of-software-abstraction"/>
+<id>urn:rss-system-design:top3:113dd6d457</id>
+<updated>2026-12-13T12:00:00Z</updated>
+<author><name>thoughtbot</name></author>
+<category scheme="urn:rss-system-design:subject" term="client-apps" label="Web &amp; Mobile Apps"/>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:concern" term="business-fit" label="Business &amp; Product Drivers"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<category scheme="urn:rss-system-design:concern" term="team-process" label="Team &amp; Process Decisions"/>
+<summary>Discusses the design decision to replace a shared React Native implementation with agent-maintained Swift and Kotlin apps, trading framework overhead for the cost of verifying and keeping two implementations consistent.</summary>
+</entry>
 <entry>
 <title>No articles for 2026-12-12</title>
 <link href="https://abhishekr3.github.io/rss-system-design/#day-2026-12-12"/>
@@ -55,21 +68,10 @@
 <summary>An architecture walkthrough of Vibe, where apps hold no data credentials and call services through the MCP Gateway as the user, store versions in Terrablob with 11 staging slots, and moved from live queries to scheduled Airflow refreshes.</summary>
 </entry>
 <entry>
-<title>Robust best arm identification</title>
-<link href="https://booking.ai/robust-best-arm-identification-c1ba4a33c0a0?source=rss----4d265f07defc---4"/>
-<id>urn:rss-system-design:top3:66ef056f7b</id>
-<updated>2026-12-10T12:00:00Z</updated>
-<author><name>Booking.com</name></author>
-<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
-<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
-<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
-<summary>Shows the design trade-off in adaptive experimentation: randomised sampling with pairwise e-process stopping that stays valid under shifting booking rates, at roughly seven times the samples Track-and-Stop needs without shifts.</summary>
-</entry>
-<entry>
 <title>What we learned from scaling Git to 40 million repos in 3 months</title>
 <link href="https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/"/>
 <id>urn:rss-system-design:top3:74d1552e79</id>
-<updated>2026-12-10T11:59:59Z</updated>
+<updated>2026-12-10T12:00:00Z</updated>
 <author><name>Cloudflare</name></author>
 <category scheme="urn:rss-system-design:subject" term="storage-caching" label="Databases, Storage &amp; Caching"/>
 <category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
@@ -80,17 +82,30 @@
 <summary>Shows the design decision to back each of over 40 million Git repositories with its own Durable Object and SQLite database, streaming pushes to stay within 128 MB, and the Zig to TypeScript engine rewrite.</summary>
 </entry>
 <entry>
-<title>Helping Agents Understand Business Data: Exploring and Applying Ontology in Search Operations (translated from Chinese)</title>
-<link href="https://tech-meituan-com.translate.goog/2026/12/10/Agent-Ontology-in-meituan.html?_x_tr_sl=zh-CN&amp;_x_tr_tl=en&amp;_x_tr_hl=en&amp;_x_tr_pto=wapp"/>
-<id>urn:rss-system-design:top3:a28ade9dea</id>
-<updated>2026-12-10T11:59:58Z</updated>
-<author><name>Meituan</name></author>
-<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<title>How to make your agentic workloads in BigQuery cost-effective with fluid scaling</title>
+<link href="https://cloud.google.com/blog/products/data-analytics/bigquery-fluid-scaling/"/>
+<id>urn:rss-system-design:top3:ddb8f2c8de</id>
+<updated>2026-12-10T11:59:59Z</updated>
+<author><name>Google</name></author>
 <category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
-<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
-<category scheme="urn:rss-system-design:concern" term="consistency" label="Consistency &amp; Correctness"/>
+<category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="business-fit" label="Business &amp; Product Drivers"/>
+<summary>Shows the design change from a 60-second minimum billing duration to per-second slot scaling in BigQuery, and how it lets teams isolate agent, BI and ETL reservations instead of sharing one, with a reported 4.3x speedup for 22% more cost.</summary>
+</entry>
+<entry>
+<title>Fluid Storage: The Architecture Behind Fluid Services</title>
+<link href="https://www.tigerdata.com/blog/fluid-storage-architecture-part1"/>
+<id>urn:rss-system-design:top3:ed2bd1de81</id>
+<updated>2026-12-10T11:59:58Z</updated>
+<author><name>Timescale</name></author>
+<category scheme="urn:rss-system-design:subject" term="storage-caching" label="Databases, Storage &amp; Caching"/>
+<category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
 <category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
-<summary>Shows the design decision to back a data analysis agent with an ontology and registered metrics plus script gates and an independent Verifier Agent, with an ablation raising task completion from 31.7% to 85%.</summary>
+<summary>Shows the design decision to replace provisioned EBS volumes with a shared NVMe pool behind a ublk block device for unmodified Postgres, with two-copy blocks, a cached block map for one-round-trip writes, copy-on-write branches and cells as the scaling unit.</summary>
 </entry>
 <entry>
 <title>How Spotify Used Portal to Reduce Claude Code Tokens by 90%</title>
