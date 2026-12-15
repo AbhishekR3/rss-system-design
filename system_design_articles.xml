@@ -5,13 +5,190 @@
 <link rel="self" href="https://abhishekr3.github.io/rss-system-design/system_design_articles.xml"/>
 <link rel="alternate" type="text/html" href="https://abhishekr3.github.io/rss-system-design/"/>
 <id>urn:rss-system-design:system-design-articles</id>
-<updated>2026-12-13T12:00:00Z</updated>
+<updated>2026-12-14T12:00:00Z</updated>
 <author><name>rss-triage</name></author>
+<entry>
+<title>How OpenAI Built ChatGPT’s Ad Stack: An Intro to Chat-Based Ad Systems</title>
+<link href="https://blog.bytebytego.com/p/how-openai-built-chatgpts-ad-stack"/>
+<id>urn:rss-system-design:1fb868b44a</id>
+<updated>2026-12-14T12:00:00Z</updated>
+<author><name>ByteByteGo</name></author>
+<category scheme="urn:rss-system-design:subject" term="search-recsys" label="Search &amp; Recommendations"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<category scheme="urn:rss-system-design:concern" term="business-fit" label="Business &amp; Product Drivers"/>
+<summary>Shows the architecture of a chat-based ad stack where a post-trained LLM orchestrator retries retrieval in a stateful session off the answer path, and the trade-off of classical neural models over the LLM for click prediction.</summary>
+</entry>
+<entry>
+<title>Programmable Flow Protection is now generally available</title>
+<link href="https://blog.cloudflare.com/programmable-flow-protection-ga/"/>
+<id>urn:rss-system-design:5ab13ee8b5</id>
+<updated>2026-12-14T11:59:59Z</updated>
+<author><name>Cloudflare</name></author>
+<category scheme="urn:rss-system-design:subject" term="networking-edge" label="Networking &amp; Edge"/>
+<category scheme="urn:rss-system-design:subject" term="security-systems" label="Security &amp; Identity"/>
+<category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<summary>Shows the architecture for running customer C programs compiled to eBPF in user space at the edge, with a PREVAIL-based verifier, fail-open execution, monitoring-mode rules and 99% of executions within 64 microseconds.</summary>
+</entry>
+<entry>
+<title>Exploring AI-Assisted Privacy Vulnerability Discovery</title>
+<link href="https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/"/>
+<id>urn:rss-system-design:d03e7d9cde</id>
+<updated>2026-12-14T11:59:58Z</updated>
+<author><name>Meta</name></author>
+<category scheme="urn:rss-system-design:subject" term="security-systems" label="Security &amp; Identity"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<summary>Shows the architecture of a multistage LLM pipeline that maps privacy requirements to controls and failure modes, then uses an independent skeptic agent to filter findings before human review, reaching a 76% true-positive rate.</summary>
+</entry>
+<entry>
+<title>From Batch to Streaming: Reusing a Migration Methodology at Meta Scale</title>
+<link href="https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/"/>
+<id>urn:rss-system-design:8c725f6802</id>
+<updated>2026-12-14T11:59:57Z</updated>
+<author><name>Meta</name></author>
+<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
+<category scheme="urn:rss-system-design:subject" term="storage-caching" label="Databases, Storage &amp; Caching"/>
+<category scheme="urn:rss-system-design:subject" term="search-recsys" label="Search &amp; Recommendations"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<category scheme="urn:rss-system-design:concern" term="consistency" label="Consistency &amp; Correctness"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<summary>Shows the design decisions for migrating stateful streaming pipelines without downtime, including an event-time cutover, a 2% hourly mismatch threshold chosen from 30 days of measurement, and a backup-based rollback whose safety window costs duplicate capacity.</summary>
+</entry>
+<entry>
+<title>How Pyl.Tech automated its project delivery governance with the Gemini agent</title>
+<link href="https://cloud.google.com/blog/products/ai-machine-learning/how-pyltech-automated-its-project-delivery-governance-with-the-gemini-agent/"/>
+<id>urn:rss-system-design:2a9e13fc1d</id>
+<updated>2026-12-14T11:59:56Z</updated>
+<author><name>Google</name></author>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:concern" term="consistency" label="Consistency &amp; Correctness"/>
+<category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<summary>Shows the design decision that the LLM agent never does financial math, delegating margin calculations to a BigQuery semantic layer and deterministic Python scripts, plus role-separated outputs and human approval of billing packages.</summary>
+</entry>
+<entry>
+<title>Under the hood of Dataflow Streaming: Rebuilding shuffle delivery and state commits</title>
+<link href="https://cloud.google.com/blog/products/data-analytics/how-dataflow-streaming-engine-rebuilt-shuffle-and-state-commits/"/>
+<id>urn:rss-system-design:98592120da</id>
+<updated>2026-12-14T11:59:55Z</updated>
+<author><name>Google</name></author>
+<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<summary>Shows the design decisions to replace per-bundle RPCs with long-lived streams that apply backpressure, and to split key-range commits into sub-shards so a hot key no longer blocks other keys, though maximum latency is unchanged.</summary>
+</entry>
+<entry>
+<title>Why “fast wrong answers” break autonomous AI — and the right approach to fix it</title>
+<link href="https://cloud.google.com/blog/products/media-entertainment/why-fast-wrong-answers-break-autonomous-ai-and-the-right-approach-to-fix-it/"/>
+<id>urn:rss-system-design:6de0d7cbbf</id>
+<updated>2026-12-14T11:59:54Z</updated>
+<author><name>Google</name></author>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
+<category scheme="urn:rss-system-design:subject" term="storage-caching" label="Databases, Storage &amp; Caching"/>
+<category scheme="urn:rss-system-design:concern" term="consistency" label="Consistency &amp; Correctness"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<summary>An architecture walkthrough of agent queries over live and historical data, comparing fresh LLM SQL per turn at 6 to 15 seconds with a 30-second TTL cache, and using partition metadata to invalidate instead of timers.</summary>
+</entry>
+<entry>
+<title>Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog</title>
+<link href="https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/"/>
+<id>urn:rss-system-design:d5bd98d9dd</id>
+<updated>2026-12-14T11:59:53Z</updated>
+<author><name>Google</name></author>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:subject" term="security-systems" label="Security &amp; Identity"/>
+<category scheme="urn:rss-system-design:subject" term="service-architecture" label="Service Architecture &amp; APIs"/>
+<category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<summary>Shows the architecture of federated agent discovery with AI Catalog and ARD, where well-known manifests, URN resolution, signed trust manifests and an enterprise gateway separate public metadata discovery from authenticated execution.</summary>
+</entry>
+<entry>
+<title>Tuning evaluation metrics to your agent's domain</title>
+<link href="https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/"/>
+<id>urn:rss-system-design:6287cec5a9</id>
+<updated>2026-12-14T11:59:52Z</updated>
+<author><name>Google</name></author>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<summary>Shows the design decision to replace regenerated LLM-judge checklists with fixed Python checks and rubric judges with majority voting, which cut verdict flips across 24 sessions from 7 to 1, at the cost of missing unanticipated failures.</summary>
+</entry>
+<entry>
+<title>Personal Hubs for Ever-Changing Workflows</title>
+<link href="https://engineering.gusto.com/personal-hubs-for-ever-changing-workflows-54668cf37df4?source=rss----645edd256348---4"/>
+<id>urn:rss-system-design:796a8a4859</id>
+<updated>2026-12-14T11:59:51Z</updated>
+<author><name>Gusto</name></author>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:concern" term="team-process" label="Team &amp; Process Decisions"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<summary>Shows the process decision to have each engineer build a local AI-written hub for creating or reviewing hundreds of small PRs, trading code quality and reuse for tools that are cheap to change per person.</summary>
+</entry>
+<entry>
+<title>Small model edits can remove AI refusal behavior, but a training-based defense persists</title>
+<link href="https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/"/>
+<id>urn:rss-system-design:877d58e5c8</id>
+<updated>2026-12-14T11:59:50Z</updated>
+<author><name>Microsoft</name></author>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="security-systems" label="Security &amp; Identity"/>
+<category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<summary>Gives a failure analysis of refusal-based model safeguards, which targeted edits to 0.04 to 0.39% of weights removed, and the design of Fool's Gold, which still left a critical flaw in 53 to 96% of useful-looking harmful answers.</summary>
+</entry>
+<entry>
+<title>NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin</title>
+<link href="https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/"/>
+<id>urn:rss-system-design:d55149f3b3</id>
+<updated>2026-12-14T11:59:49Z</updated>
+<author><name>NVIDIA</name></author>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<summary>Shows the design decision to size RL rollout from a latency budget set by the trainer step, trading per-GPU throughput against rollout latency between disaggregated DEP and aggregated TEP layouts, and cutting weight refit from about 21 to 2.5 seconds.</summary>
+</entry>
+<entry>
+<title>Rebuilding the Brain of Agentforce: Inside Its Next-Generation AI Reasoning Engine</title>
+<link href="https://engineering.salesforce.com/rebuilding-the-brain-of-agentforce-inside-its-next-generation-ai-reasoning-engine/"/>
+<id>urn:rss-system-design:52f02daadd</id>
+<updated>2026-12-14T11:59:48Z</updated>
+<author><name>Salesforce</name></author>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:subject" term="service-architecture" label="Service Architecture &amp; APIs"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<summary>Shows the design decision to replace three reasoning engines with one graph engine with plugins, the five validation layers used to keep backward compatibility, and parallel small-talk reasoning to meet a 300ms voice latency target.</summary>
+</entry>
+<entry>
+<title>Scaling API security findings with streaming and bounded memory</title>
+<link href="https://www.datadoghq.com/blog/engineering/scaling-api-security-findings-with-streaming-and-bounded-memory/"/>
+<id>urn:rss-system-design:de0088394a</id>
+<updated>2026-12-13T12:00:00Z</updated>
+<author><name>Datadog</name></author>
+<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
+<category scheme="urn:rss-system-design:subject" term="security-systems" label="Security &amp; Identity"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="consistency" label="Consistency &amp; Correctness"/>
+<category scheme="urn:rss-system-design:concern" term="business-fit" label="Business &amp; Product Drivers"/>
+<summary>Shows the design decision to stream endpoints in chunks and keep capped per-rule fail hash sets, bounding pass-finding memory at roughly 150 MB regardless of endpoint count, at the cost of skipping pass findings for rules over the cap.</summary>
+</entry>
 <entry>
 <title>Are AI agents changing the economics of software abstraction?</title>
 <link href="https://feed.thoughtbot.com/link/24077/17569604/are-ai-agents-changing-the-economics-of-software-abstraction"/>
 <id>urn:rss-system-design:113dd6d457</id>
-<updated>2026-12-13T12:00:00Z</updated>
+<updated>2026-12-13T11:59:59Z</updated>
 <author><name>thoughtbot</name></author>
 <category scheme="urn:rss-system-design:subject" term="client-apps" label="Web &amp; Mobile Apps"/>
 <category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
@@ -19,6 +196,17 @@
 <category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
 <category scheme="urn:rss-system-design:concern" term="team-process" label="Team &amp; Process Decisions"/>
 <summary>Discusses the design decision to replace a shared React Native implementation with agent-maintained Swift and Kotlin apps, trading framework overhead for the cost of verifying and keeping two implementations consistent.</summary>
+</entry>
+<entry>
+<title>The Web Performance Journey at trivago, Part 3: Rendering in the Right Place</title>
+<link href="https://tech.trivago.com/post/2026-12-14-web-performance-journey-part-3-rendering-in-the-right-place/"/>
+<id>urn:rss-system-design:98286af30e</id>
+<updated>2026-12-13T11:59:58Z</updated>
+<author><name>trivago</name></author>
+<category scheme="urn:rss-system-design:subject" term="client-apps" label="Web &amp; Mobile Apps"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<summary>Shows design decisions to decide layout and content on the server or in CSS instead of after hydration, such as server-rendering SEO hotel pages, which cut LCP by 16% in switched markets.</summary>
 </entry>
 <entry>
 <title>Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography</title>

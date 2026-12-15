@@ -5,13 +5,66 @@
 <link rel="self" href="https://abhishekr3.github.io/rss-system-design/top3_picks.xml"/>
 <link rel="alternate" type="text/html" href="https://abhishekr3.github.io/rss-system-design/"/>
 <id>urn:rss-system-design:top3-picks</id>
-<updated>2026-12-13T12:00:00Z</updated>
+<updated>2026-12-14T12:00:00Z</updated>
 <author><name>rss-triage</name></author>
+<entry>
+<title>How OpenAI Built ChatGPT’s Ad Stack: An Intro to Chat-Based Ad Systems</title>
+<link href="https://blog.bytebytego.com/p/how-openai-built-chatgpts-ad-stack"/>
+<id>urn:rss-system-design:top3:1fb868b44a</id>
+<updated>2026-12-14T12:00:00Z</updated>
+<author><name>ByteByteGo</name></author>
+<category scheme="urn:rss-system-design:subject" term="search-recsys" label="Search &amp; Recommendations"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<category scheme="urn:rss-system-design:concern" term="business-fit" label="Business &amp; Product Drivers"/>
+<summary>Shows the architecture of a chat-based ad stack where a post-trained LLM orchestrator retries retrieval in a stateful session off the answer path, and the trade-off of classical neural models over the LLM for click prediction.</summary>
+</entry>
+<entry>
+<title>From Batch to Streaming: Reusing a Migration Methodology at Meta Scale</title>
+<link href="https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/"/>
+<id>urn:rss-system-design:top3:8c725f6802</id>
+<updated>2026-12-14T11:59:59Z</updated>
+<author><name>Meta</name></author>
+<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
+<category scheme="urn:rss-system-design:subject" term="storage-caching" label="Databases, Storage &amp; Caching"/>
+<category scheme="urn:rss-system-design:subject" term="search-recsys" label="Search &amp; Recommendations"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<category scheme="urn:rss-system-design:concern" term="consistency" label="Consistency &amp; Correctness"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<summary>Shows the design decisions for migrating stateful streaming pipelines without downtime, including an event-time cutover, a 2% hourly mismatch threshold chosen from 30 days of measurement, and a backup-based rollback whose safety window costs duplicate capacity.</summary>
+</entry>
+<entry>
+<title>NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin</title>
+<link href="https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/"/>
+<id>urn:rss-system-design:top3:d55149f3b3</id>
+<updated>2026-12-14T11:59:58Z</updated>
+<author><name>NVIDIA</name></author>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<summary>Shows the design decision to size RL rollout from a latency budget set by the trainer step, trading per-GPU throughput against rollout latency between disaggregated DEP and aggregated TEP layouts, and cutting weight refit from about 21 to 2.5 seconds.</summary>
+</entry>
+<entry>
+<title>Scaling API security findings with streaming and bounded memory</title>
+<link href="https://www.datadoghq.com/blog/engineering/scaling-api-security-findings-with-streaming-and-bounded-memory/"/>
+<id>urn:rss-system-design:top3:de0088394a</id>
+<updated>2026-12-13T12:00:00Z</updated>
+<author><name>Datadog</name></author>
+<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
+<category scheme="urn:rss-system-design:subject" term="security-systems" label="Security &amp; Identity"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="consistency" label="Consistency &amp; Correctness"/>
+<category scheme="urn:rss-system-design:concern" term="business-fit" label="Business &amp; Product Drivers"/>
+<summary>Shows the design decision to stream endpoints in chunks and keep capped per-rule fail hash sets, bounding pass-finding memory at roughly 150 MB regardless of endpoint count, at the cost of skipping pass findings for rules over the cap.</summary>
+</entry>
 <entry>
 <title>Are AI agents changing the economics of software abstraction?</title>
 <link href="https://feed.thoughtbot.com/link/24077/17569604/are-ai-agents-changing-the-economics-of-software-abstraction"/>
 <id>urn:rss-system-design:top3:113dd6d457</id>
-<updated>2026-12-13T12:00:00Z</updated>
+<updated>2026-12-13T11:59:59Z</updated>
 <author><name>thoughtbot</name></author>
 <category scheme="urn:rss-system-design:subject" term="client-apps" label="Web &amp; Mobile Apps"/>
 <category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
@@ -19,6 +72,17 @@
 <category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
 <category scheme="urn:rss-system-design:concern" term="team-process" label="Team &amp; Process Decisions"/>
 <summary>Discusses the design decision to replace a shared React Native implementation with agent-maintained Swift and Kotlin apps, trading framework overhead for the cost of verifying and keeping two implementations consistent.</summary>
+</entry>
+<entry>
+<title>The Web Performance Journey at trivago, Part 3: Rendering in the Right Place</title>
+<link href="https://tech.trivago.com/post/2026-12-14-web-performance-journey-part-3-rendering-in-the-right-place/"/>
+<id>urn:rss-system-design:top3:98286af30e</id>
+<updated>2026-12-13T11:59:58Z</updated>
+<author><name>trivago</name></author>
+<category scheme="urn:rss-system-design:subject" term="client-apps" label="Web &amp; Mobile Apps"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<summary>Shows design decisions to decide layout and content on the server or in CSS instead of after hydration, such as server-rendering SEO hotel pages, which cut LCP by 16% in switched markets.</summary>
 </entry>
 <entry>
 <title>No articles for 2026-12-12</title>
@@ -54,18 +118,17 @@
 <summary>Shows the design decision to move inference out of the JVM into a unified service with KServe V2 and one control plane, trading a network hop and second cluster for independent scaling and GPU engines.</summary>
 </entry>
 <entry>
-<title>From Prompt to Solution: The Platform Behind 30,000 AI-Built Apps at Uber</title>
-<link href="https://www.uber.com/us/en/blog/ai-vibe-coding/"/>
-<id>urn:rss-system-design:top3:b645eb24cc</id>
+<title>Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron</title>
+<link href="https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/"/>
+<id>urn:rss-system-design:top3:0c54944ec8</id>
 <updated>2026-12-11T11:59:58Z</updated>
-<author><name>Uber</name></author>
+<author><name>NVIDIA</name></author>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
 <category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
-<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
-<category scheme="urn:rss-system-design:subject" term="service-architecture" label="Service Architecture &amp; APIs"/>
-<category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
-<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
 <category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
-<summary>An architecture walkthrough of Vibe, where apps hold no data credentials and call services through the MCP Gateway as the user, store versions in Terrablob with 11 staging slots, and moved from live queries to scheduled Airflow refreshes.</summary>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<summary>Shows the serving design decision to cache prefixes and Mamba state for an agent on vLLM, which halved TTFT and cut a 100 requests per second estimate from 32 to 19 four-H100 servers.</summary>
 </entry>
 <entry>
 <title>What we learned from scaling Git to 40 million repos in 3 months</title>
