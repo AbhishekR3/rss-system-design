@@ -5,13 +5,68 @@
 <link rel="self" href="https://abhishekr3.github.io/rss-system-design/top3_picks.xml"/>
 <link rel="alternate" type="text/html" href="https://abhishekr3.github.io/rss-system-design/"/>
 <id>urn:rss-system-design:top3-picks</id>
-<updated>2026-12-15T12:00:00Z</updated>
+<updated>2026-12-16T12:00:00Z</updated>
 <author><name>rss-triage</name></author>
+<entry>
+<title>Building Databricks’ cross-cloud billing and rating engine</title>
+<link href="https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine"/>
+<id>urn:rss-system-design:top3:a1d4fd85d0</id>
+<updated>2026-12-16T12:00:00Z</updated>
+<author><name>Databricks</name></author>
+<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
+<category scheme="urn:rss-system-design:subject" term="storage-caching" label="Databases, Storage &amp; Caching"/>
+<category scheme="urn:rss-system-design:subject" term="service-architecture" label="Service Architecture &amp; APIs"/>
+<category scheme="urn:rss-system-design:concern" term="consistency" label="Consistency &amp; Correctness"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="business-fit" label="Business &amp; Product Drivers"/>
+<summary>Shows the build-versus-buy decision behind DBAR and its split between append-only Delta and Structured Streaming rating and a transactional store for atomic commitment drawdowns, with retract-and-restate corrections and five-nines reconciliation accuracy.</summary>
+</entry>
+<entry>
+<title>How Moloco processes 1 trillion bid requests with Google Cloud’s borderless Lakehouse</title>
+<link href="https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/"/>
+<id>urn:rss-system-design:top3:443a440a96</id>
+<updated>2026-12-16T11:59:59Z</updated>
+<author><name>Google</name></author>
+<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
+<category scheme="urn:rss-system-design:subject" term="storage-caching" label="Databases, Storage &amp; Caching"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<category scheme="urn:rss-system-design:concern" term="consistency" label="Consistency &amp; Correctness"/>
+<summary>Shows the design decision to move bid-request pipelines to Iceberg tables on Cloud Storage processed by Spark, with hourly partition overwrites for idempotent retries and bucketed Storage Partitioned Joins, cutting average runtimes by 65%.</summary>
+</entry>
+<entry>
+<title>Personalisation beyond the brink</title>
+<link href="https://blog.hotstar.com/personalisation-beyond-the-brink-997f3bb62a59?source=rss----dbc3fcbc7f07---4"/>
+<id>urn:rss-system-design:top3:5ad8c845fe</id>
+<updated>2026-12-16T11:59:58Z</updated>
+<author><name>JioHotstar</name></author>
+<category scheme="urn:rss-system-design:subject" term="search-recsys" label="Search &amp; Recommendations"/>
+<category scheme="urn:rss-system-design:subject" term="storage-caching" label="Databases, Storage &amp; Caching"/>
+<category scheme="urn:rss-system-design:subject" term="networking-edge" label="Networking &amp; Edge"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="business-fit" label="Business &amp; Product Drivers"/>
+<summary>Shows the design decision to replace n=1 personalisation with a tiered model, keeping CDN in front and origin Redis for cohort personalisation while gating real-time ML to Tier 1 users, run at about 72.5M concurrent users.</summary>
+</entry>
+<entry>
+<title>How Snap cut reinforcement learning time 2.7x on GKE — with the same GPUs</title>
+<link href="https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/"/>
+<id>urn:rss-system-design:top3:fc2bee18ec</id>
+<updated>2026-12-15T12:00:00Z</updated>
+<author><name>Google</name></author>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="search-recsys" label="Search &amp; Recommendations"/>
+<category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<summary>A failure analysis of RL step time for a recommendation model, tracing it to repeated input computation across 32 candidates and Ray workers on a throttled head pod, which together cut step time from 53.4s to 19.9s.</summary>
+</entry>
 <entry>
 <title>How Netflix Sees Inside GenAI Requests</title>
 <link href="https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4"/>
 <id>urn:rss-system-design:top3:b9f0479fd9</id>
-<updated>2026-12-15T12:00:00Z</updated>
+<updated>2026-12-15T11:59:59Z</updated>
 <author><name>Netflix</name></author>
 <category scheme="urn:rss-system-design:subject" term="observability-ops" label="Observability &amp; Operations"/>
 <category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
@@ -20,19 +75,6 @@
 <category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
 <category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
 <summary>Shows the design decision to capture GenAI payloads through a fail-open Envoy external processor and move stream reassembly, a process-wide memory budget and object storage for bodies over the 10 MB DataMesh limit to an off-host cluster.</summary>
-</entry>
-<entry>
-<title>Isolating, observing and controlling AI agents</title>
-<link href="https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4"/>
-<id>urn:rss-system-design:top3:aa7e6a7f8f</id>
-<updated>2026-12-15T11:59:59Z</updated>
-<author><name>Netflix</name></author>
-<category scheme="urn:rss-system-design:subject" term="security-systems" label="Security &amp; Identity"/>
-<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
-<category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
-<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
-<category scheme="urn:rss-system-design:concern" term="business-fit" label="Business &amp; Product Drivers"/>
-<summary>Shows the design decision to wrap agents in bubblewrap or seatbelt with a proxy that attaches identity, and the failure of learn mode and command-level zones that led to central platform-owned policy.</summary>
 </entry>
 <entry>
 <title>How Uber Migrated 1.5 Million cores and 750 Petabytes of Datalake to the Cloud</title>
