@@ -5,8 +5,49 @@
 <link rel="self" href="https://abhishekr3.github.io/rss-system-design/top3_picks.xml"/>
 <link rel="alternate" type="text/html" href="https://abhishekr3.github.io/rss-system-design/"/>
 <id>urn:rss-system-design:top3-picks</id>
-<updated>2026-12-16T12:00:00Z</updated>
+<updated>2026-12-17T12:00:00Z</updated>
 <author><name>rss-triage</name></author>
+<entry>
+<title>Ads Rank Series — Part 1: Decoupling Banner Ranking onto a Sub-50 ms GPU Serving Stack</title>
+<link href="https://medium.com/myntra-engineering/ads-rank-series-part-1-decoupling-banner-ranking-onto-a-sub-50-ms-gpu-serving-stack-bc6650ff826e?source=rss----7484818e9f88---4"/>
+<id>urn:rss-system-design:top3:97d6b258ee</id>
+<updated>2026-12-17T12:00:00Z</updated>
+<author><name>Myntra</name></author>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="search-recsys" label="Search &amp; Recommendations"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<summary>Shows the design decision to freeze the ranking model while moving banner ranking to separate write and read planes and a Triton GPU tier, where removing per-request GPU allocation brought p99 under 50 ms.</summary>
+</entry>
+<entry>
+<title>From 120 Engineer-Days to 7: Upgrading Production Pipelines to Spark 4.0</title>
+<link href="https://medium.com/myntra-engineering/from-120-engineer-days-to-7-upgrading-production-ranking-pipelines-to-spark-4-0-99afad0cc18c?source=rss----7484818e9f88---4"/>
+<id>urn:rss-system-design:top3:490dfa8490</id>
+<updated>2026-12-17T11:59:59Z</updated>
+<author><name>Myntra</name></author>
+<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<category scheme="urn:rss-system-design:concern" term="consistency" label="Consistency &amp; Correctness"/>
+<category scheme="urn:rss-system-design:concern" term="team-process" label="Team &amp; Process Decisions"/>
+<summary>Shows the design decision to migrate ranking pipelines to Spark 4.0 as a fleet because NumPy 2 pickles broke older consumers, validated by dual runs with old-against-old control runs, and an incremental user-vector rebuild using 70-85% less compute.</summary>
+</entry>
+<entry>
+<title>Uber SWE Benchmark: Scoring Coding Agents on Our Own Merged Pull Requests</title>
+<link href="https://www.uber.com/us/en/blog/uber-swe-benchmark/"/>
+<id>urn:rss-system-design:top3:91535aefef</id>
+<updated>2026-12-17T11:59:58Z</updated>
+<author><name>Uber</name></author>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<category scheme="urn:rss-system-design:concern" term="business-fit" label="Business &amp; Product Drivers"/>
+<summary>Shows the design decision to choose coding-agent models per task type with a private benchmark of 1,075 merged pull requests, scored by build and test gates times review quality and run in Kubernetes sandboxes.</summary>
+</entry>
 <entry>
 <title>Building Databricks’ cross-cloud billing and rating engine</title>
 <link href="https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine"/>
@@ -168,11 +209,17 @@
 <summary>Shows design decisions to decide layout and content on the server or in CSS instead of after hydration, such as server-rendering SEO hotel pages, which cut LCP by 16% in switched markets.</summary>
 </entry>
 <entry>
-<title>No articles for 2026-12-12</title>
-<link href="https://abhishekr3.github.io/rss-system-design/#day-2026-12-12"/>
-<id>urn:rss-system-design:top3:none-2026-12-12</id>
+<title>Autohealing Buzz, inside Buzz</title>
+<link href="http://engineering.block.xyz/blog/autohealing-buzz-inside-buzz"/>
+<id>urn:rss-system-design:top3:7bfe695489</id>
 <updated>2026-12-12T12:00:00Z</updated>
-<summary>No articles for 2026-12-12.</summary>
+<author><name>Block</name></author>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:concern" term="team-process" label="Team &amp; Process Decisions"/>
+<category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<summary>Shows the design decision to split bug repair across three agents with a 20-ticket in-progress limit, trading handoff tracking for prompt-injection isolation and independent review, with 47 Healer fixes merged.</summary>
 </entry>
 <entry>
 <title>Open-sourcing Infire: Lessons from building an inference engine in Rust</title>
