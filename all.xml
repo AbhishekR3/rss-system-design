@@ -5,8 +5,17 @@
 <link rel="self" href="https://abhishekr3.github.io/rss-system-design/all.xml"/>
 <link rel="alternate" type="text/html" href="https://abhishekr3.github.io/rss-system-design/?show=all"/>
 <id>urn:rss-system-design:all-public</id>
-<updated>2026-12-18T12:00:00Z</updated>
+<updated>2026-12-19T12:00:00Z</updated>
 <author><name>rss-triage</name></author>
+<entry>
+<title>EP237: Top AI Lab Model Families</title>
+<link href="https://blog.bytebytego.com/p/ep237-top-ai-lab-model-families"/>
+<id>urn:rss-system-design:all:7126865824</id>
+<updated>2026-12-19T12:00:00Z</updated>
+<author><name>ByteByteGo</name></author>
+<category scheme="urn:rss-system-design:status" term="pending" label="Waiting to be classified"/>
+<summary>Waiting to be classified.</summary>
+</entry>
 <entry>
 <title>Using Lakebase to make Lakebase more reliable</title>
 <link href="https://www.databricks.com/blog/using-lakebase-make-lakebase-more-reliable"/>
@@ -76,6 +85,15 @@
 <id>urn:rss-system-design:all:3068698307</id>
 <updated>2026-12-18T11:59:54Z</updated>
 <author><name>Google</name></author>
+<category scheme="urn:rss-system-design:status" term="pending" label="Waiting to be classified"/>
+<summary>Waiting to be classified.</summary>
+</entry>
+<entry>
+<title>Generative Recommendation at Netflix with Semantic IDs</title>
+<link href="https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4"/>
+<id>urn:rss-system-design:all:42f451b0c0</id>
+<updated>2026-12-19T11:59:59Z</updated>
+<author><name>Netflix</name></author>
 <category scheme="urn:rss-system-design:status" term="pending" label="Waiting to be classified"/>
 <summary>Waiting to be classified.</summary>
 </entry>
@@ -220,6 +238,15 @@
 <id>urn:rss-system-design:all:c6e5b907da</id>
 <updated>2026-12-18T11:59:38Z</updated>
 <author><name>eBay</name></author>
+<category scheme="urn:rss-system-design:status" term="pending" label="Waiting to be classified"/>
+<summary>Waiting to be classified.</summary>
+</entry>
+<entry>
+<title>Scaling Service-to-Service Authorization at Uber</title>
+<link href="https://www.uber.com/us/en/blog/service-to-service-authorization/"/>
+<id>urn:rss-system-design:all:c7e81e890a</id>
+<updated>2026-12-19T11:59:58Z</updated>
+<author><name>Uber</name></author>
 <category scheme="urn:rss-system-design:status" term="pending" label="Waiting to be classified"/>
 <summary>Waiting to be classified.</summary>
 </entry>
@@ -12375,18 +12402,5 @@
 <category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
 <category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
 <summary>A research abstract presenting GHARP, a two-stage method that animates 3D Gaussian heads in real time from a few images, reporting state-of-the-art quality on Ava-256 and up to 13× faster runtime on an A100.</summary>
-</entry>
-<entry>
-<title>[Intern report] Re-architecting the Settlement Service that supports merchant settlement (translated from Japanese)</title>
-<link href="https://engineering-mercari-com.translate.goog/blog/entry/20261027-1ac9405984/?_x_tr_sl=ja&amp;_x_tr_tl=en&amp;_x_tr_hl=en&amp;_x_tr_pto=wapp"/>
-<id>urn:rss-system-design:all:f4549b7e39</id>
-<updated>2026-10-27T11:59:34Z</updated>
-<author><name>Mercari</name></author>
-<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
-<category scheme="urn:rss-system-design:subject" term="service-architecture" label="Service Architecture &amp; APIs"/>
-<category scheme="urn:rss-system-design:concern" term="consistency" label="Consistency &amp; Correctness"/>
-<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
-<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
-<summary>An intern describes the Settlement Service v1 to v2 re-architecture and the design of Transaction Clearing, which uses idempotency keys, ordered side effects, error detection and the Magician workflow engine for retries.</summary>
 </entry>
 </feed>
