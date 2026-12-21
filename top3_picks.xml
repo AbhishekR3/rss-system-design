@@ -5,76 +5,136 @@
 <link rel="self" href="https://abhishekr3.github.io/rss-system-design/top3_picks.xml"/>
 <link rel="alternate" type="text/html" href="https://abhishekr3.github.io/rss-system-design/"/>
 <id>urn:rss-system-design:top3-picks</id>
-<updated>2026-12-19T12:00:00Z</updated>
+<updated>2026-12-20T12:00:00Z</updated>
 <author><name>rss-triage</name></author>
 <entry>
-<title>No articles for 2026-12-19</title>
-<link href="https://abhishekr3.github.io/rss-system-design/#day-2026-12-19"/>
-<id>urn:rss-system-design:top3:none-2026-12-19</id>
-<updated>2026-12-19T12:00:00Z</updated>
-<summary>No articles for 2026-12-19.</summary>
-</entry>
-<entry>
-<title>No articles for 2026-12-18</title>
-<link href="https://abhishekr3.github.io/rss-system-design/#day-2026-12-18"/>
-<id>urn:rss-system-design:top3:none-2026-12-18</id>
-<updated>2026-12-18T12:00:00Z</updated>
-<summary>No articles for 2026-12-18.</summary>
-</entry>
-<entry>
-<title>Ads Rank Series — Part 1: Decoupling Banner Ranking onto a Sub-50 ms GPU Serving Stack</title>
-<link href="https://medium.com/myntra-engineering/ads-rank-series-part-1-decoupling-banner-ranking-onto-a-sub-50-ms-gpu-serving-stack-bc6650ff826e?source=rss----7484818e9f88---4"/>
-<id>urn:rss-system-design:top3:97d6b258ee</id>
-<updated>2026-12-17T12:00:00Z</updated>
-<author><name>Myntra</name></author>
-<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
-<category scheme="urn:rss-system-design:subject" term="search-recsys" label="Search &amp; Recommendations"/>
+<title>The Web Performance Journey at trivago, Part 4: Defending the Gains</title>
+<link href="https://tech.trivago.com/post/2026-12-21-web-performance-journey-part-4-defending-the-gains/"/>
+<id>urn:rss-system-design:top3:971888a8c0</id>
+<updated>2026-12-20T12:00:00Z</updated>
+<author><name>trivago</name></author>
+<category scheme="urn:rss-system-design:subject" term="client-apps" label="Web &amp; Mobile Apps"/>
+<category scheme="urn:rss-system-design:subject" term="observability-ops" label="Observability &amp; Operations"/>
 <category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
-<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
 <category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
-<summary>Shows the design decision to freeze the ranking model while moving banner ranking to separate write and read planes and a Triton GPU tier, where removing per-request GPU allocation brought p99 under 50 ms.</summary>
+<summary>Failure analysis of web performance regressions, showing how a JavaScript layout choice raised mobile Homepage CLS to 0.06 until moved into CSS, and how lazy-loading desktop photo carousels in three layers cut search results list INP by 22%.</summary>
 </entry>
 <entry>
-<title>From 120 Engineer-Days to 7: Upgrading Production Pipelines to Spark 4.0</title>
-<link href="https://medium.com/myntra-engineering/from-120-engineer-days-to-7-upgrading-production-ranking-pipelines-to-spark-4-0-99afad0cc18c?source=rss----7484818e9f88---4"/>
-<id>urn:rss-system-design:top3:490dfa8490</id>
-<updated>2026-12-17T11:59:59Z</updated>
-<author><name>Myntra</name></author>
-<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
+<title>Generative Recommendation at Netflix with Semantic IDs</title>
+<link href="https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4"/>
+<id>urn:rss-system-design:top3:42f451b0c0</id>
+<updated>2026-12-19T12:00:00Z</updated>
+<author><name>Netflix</name></author>
+<category scheme="urn:rss-system-design:subject" term="search-recsys" label="Search &amp; Recommendations"/>
 <category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
-<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
-<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
-<category scheme="urn:rss-system-design:concern" term="consistency" label="Consistency &amp; Correctness"/>
-<category scheme="urn:rss-system-design:concern" term="team-process" label="Team &amp; Process Decisions"/>
-<summary>Shows the design decision to migrate ranking pipelines to Spark 4.0 as a fleet because NumPy 2 pickles broke older consumers, validated by dual runs with old-against-old control runs, and an incremental user-vector rebuild using 70-85% less compute.</summary>
-</entry>
-<entry>
-<title>Uber SWE Benchmark: Scoring Coding Agents on Our Own Merged Pull Requests</title>
-<link href="https://www.uber.com/us/en/blog/uber-swe-benchmark/"/>
-<id>urn:rss-system-design:top3:91535aefef</id>
-<updated>2026-12-17T11:59:58Z</updated>
-<author><name>Uber</name></author>
-<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
-<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
-<category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
 <category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
 <category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
-<category scheme="urn:rss-system-design:concern" term="business-fit" label="Business &amp; Product Drivers"/>
-<summary>Shows the design decision to choose coding-agent models per task type with a private benchmark of 1,075 merged pull requests, scored by build and test gates times review quality and run in Kubernetes sandboxes.</summary>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<summary>Shows the design decision between autoregressive and multi-token semantic ID prediction in an LLM recommender: autoregressive gave 2.0% better ranking and 62% lower training cost, while MTP served about 75% more requests per second.</summary>
 </entry>
 <entry>
-<title>Building Databricks’ cross-cloud billing and rating engine</title>
-<link href="https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine"/>
-<id>urn:rss-system-design:top3:a1d4fd85d0</id>
-<updated>2026-12-16T12:00:00Z</updated>
-<author><name>Databricks</name></author>
-<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
-<category scheme="urn:rss-system-design:subject" term="storage-caching" label="Databases, Storage &amp; Caching"/>
-<category scheme="urn:rss-system-design:subject" term="service-architecture" label="Service Architecture &amp; APIs"/>
-<category scheme="urn:rss-system-design:concern" term="consistency" label="Consistency &amp; Correctness"/>
+<title>Scaling Service-to-Service Authorization at Uber</title>
+<link href="https://www.uber.com/us/en/blog/service-to-service-authorization/"/>
+<id>urn:rss-system-design:top3:c7e81e890a</id>
+<updated>2026-12-19T11:59:59Z</updated>
+<author><name>Uber</name></author>
+<category scheme="urn:rss-system-design:subject" term="security-systems" label="Security &amp; Identity"/>
+<category scheme="urn:rss-system-design:subject" term="networking-edge" label="Networking &amp; Edge"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
 <category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<summary>Shows the design decisions behind fleet-wide authorization: policies learned from shadow-mode traffic, service-level rather than per-API granularity, and zone-by-zone rollout, plus failures such as Envoy RBAC updates draining connections, now at 3.5 million decisions per second.</summary>
+</entry>
+<entry>
+<title>How DoorDash Uses Uncertainty to Build Better ETA Windows</title>
+<link href="https://careersatdoordash.com/blog/how-doordash-uses-uncertainty-to-build-better-eta-windows/"/>
+<id>urn:rss-system-design:top3:b098df685c</id>
+<updated>2026-12-18T12:00:00Z</updated>
+<author><name>DoorDash</name></author>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
 <category scheme="urn:rss-system-design:concern" term="business-fit" label="Business &amp; Product Drivers"/>
-<summary>Shows the build-versus-buy decision behind DBAR and its split between append-only Delta and Structured Streaming rating and a transactional store for atomic commitment drawdowns, with retract-and-restate corrections and five-nines reconciliation accuracy.</summary>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<summary>Shows the design decision to separate a probabilistic FiLM Base Model from a Decision Layer that maximizes OTA under severe-lateness and window-size constraints, rejecting CQR, and improved OTA by 2.9% online.</summary>
+</entry>
+<entry>
+<title>Last Write Wins, but Whose? Ingesting Six Million AI Agent Events a Day for Evals</title>
+<link href="https://www.godaddy.com/resources/news/last-write-wins-but-whose-ingesting-six-million-ai-agent-events-a-day-for-evals"/>
+<id>urn:rss-system-design:top3:d6241cafee</id>
+<updated>2026-12-18T11:59:59Z</updated>
+<author><name>GoDaddy</name></author>
+<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
+<category scheme="urn:rss-system-design:subject" term="observability-ops" label="Observability &amp; Operations"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<category scheme="urn:rss-system-design:concern" term="consistency" label="Consistency &amp; Correctness"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<summary>Failure analysis of an agent event pipeline where oversized DynamoDB items caused 110 million failed SQS deliveries unseen by alarms, and 1-millisecond placeholders versioned by processing time erased errors on nearly 15,000 failed tool calls.</summary>
+</entry>
+<entry>
+<title>Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs</title>
+<link href="https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/"/>
+<id>urn:rss-system-design:top3:622e0c850c</id>
+<updated>2026-12-18T11:59:58Z</updated>
+<author><name>Google</name></author>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<summary>Shows the design decision to replace naive length penalties with a two-pool GRPO reward and disaggregated GKE JobSets for multi-turn RL, cutting thinking tokens by 44.4% and BIRD-dev latency by 26.4% while raising EX.</summary>
+</entry>
+<entry>
+<title>1M sandboxes in under 28 seconds: Scaling Agent Substrate on GKE for RL</title>
+<link href="https://cloud.google.com/blog/topics/ai-infrastructure/scaling-agent-substrate-on-gke-1m-rl-sandboxes-in-28s/"/>
+<id>urn:rss-system-design:top3:e45aff3f82</id>
+<updated>2026-12-17T12:00:00Z</updated>
+<author><name>Google</name></author>
+<category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
+<summary>Shows the design decision to manage RL sandboxes as stateful actors with a dedicated control plane above Kubernetes Pods, and the trade-off between ephemeral burst settings and durable state commits, sustaining 1.01M active sandboxes on 628 VMs.</summary>
+</entry>
+<entry>
+<title>Reinforcement Learning for Smarter, Safer Auto-Bidding at Pinterest</title>
+<link href="https://medium.com/@Pinterest_Engineering/reinforcement-learning-for-smarter-safer-auto-bidding-at-pinterest-c83d8142d2fd?source=rss-ef81ef829bcb------2"/>
+<id>urn:rss-system-design:top3:71593915d5</id>
+<updated>2026-12-17T11:59:59Z</updated>
+<author><name>Pinterest</name></author>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="search-recsys" label="Search &amp; Recommendations"/>
+<category scheme="urn:rss-system-design:concern" term="business-fit" label="Business &amp; Product Drivers"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<summary>Shows the design decision to use RL as a daily meta-controller choosing bounded PID gains rather than emitting bids, trading model freedom for safety, interpretability and no online serving.</summary>
+</entry>
+<entry>
+<title>Multi-Agent AI Architecture: How Agentforce Balances Intelligence, Latency, and Security</title>
+<link href="https://engineering.salesforce.com/multi-agent-ai-architecture-how-agentforce-balances-intelligence-latency-and-security/"/>
+<id>urn:rss-system-design:top3:0f57adfa58</id>
+<updated>2026-12-17T11:59:58Z</updated>
+<author><name>Salesforce</name></author>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
+<category scheme="urn:rss-system-design:concern" term="team-process" label="Team &amp; Process Decisions"/>
+<summary>Shows the design decision of when to split Agentforce agents, trading extra context windows and trust boundaries against latency that doubled to 10 to 20 seconds, and the agent handoff with fast decision models adopted to cut it.</summary>
+</entry>
+<entry>
+<title>How Uber Evaluates A Million Agentic Skill Calls Every Month</title>
+<link href="https://blog.bytebytego.com/p/how-uber-evaluates-a-million-agentic"/>
+<id>urn:rss-system-design:top3:74f8784d8a</id>
+<updated>2026-12-16T12:00:00Z</updated>
+<author><name>ByteByteGo</name></author>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<summary>An architecture walkthrough of Uber's agent skill system: a three-tier marketplace, spec-compiled skills graded on outcome and trajectory, blind ablations, per-invocation cost estimates, and Code Mode scripts replacing 50K to 70K tokens of MCP tool definitions.</summary>
 </entry>
 <entry>
 <title>How Moloco processes 1 trillion bid requests with Google Cloud’s borderless Lakehouse</title>
@@ -90,18 +150,18 @@
 <summary>Shows the design decision to move bid-request pipelines to Iceberg tables on Cloud Storage processed by Spark, with hourly partition overwrites for idempotent retries and bucketed Storage Partitioned Joins, cutting average runtimes by 65%.</summary>
 </entry>
 <entry>
-<title>Personalisation beyond the brink</title>
-<link href="https://blog.hotstar.com/personalisation-beyond-the-brink-997f3bb62a59?source=rss----dbc3fcbc7f07---4"/>
-<id>urn:rss-system-design:top3:5ad8c845fe</id>
+<title>A Framework for Anonymizing Unstructured Data</title>
+<link href="https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/"/>
+<id>urn:rss-system-design:top3:f08037bf2f</id>
 <updated>2026-12-16T11:59:58Z</updated>
-<author><name>JioHotstar</name></author>
-<category scheme="urn:rss-system-design:subject" term="search-recsys" label="Search &amp; Recommendations"/>
-<category scheme="urn:rss-system-design:subject" term="storage-caching" label="Databases, Storage &amp; Caching"/>
-<category scheme="urn:rss-system-design:subject" term="networking-edge" label="Networking &amp; Edge"/>
+<author><name>Meta</name></author>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
+<category scheme="urn:rss-system-design:subject" term="security-systems" label="Security &amp; Identity"/>
+<category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
 <category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
-<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
-<category scheme="urn:rss-system-design:concern" term="business-fit" label="Business &amp; Product Drivers"/>
-<summary>Shows the design decision to replace n=1 personalisation with a tiered model, keeping CDN in front and origin Redis for cohort personalisation while gating real-time ML to Tier 1 users, run at about 72.5M concurrent users.</summary>
+<summary>An architecture walkthrough of Meta's text anonymization pipeline, from PriNER identifier detection and LLM-based risk assessment to synthetic replacement and a RIDR threshold of 1%, with the trade-off between removal scope, data quality and compute cost.</summary>
 </entry>
 <entry>
 <title>How Snap cut reinforcement learning time 2.7x on GKE — with the same GPUs</title>

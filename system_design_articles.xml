@@ -5,8 +5,204 @@
 <link rel="self" href="https://abhishekr3.github.io/rss-system-design/system_design_articles.xml"/>
 <link rel="alternate" type="text/html" href="https://abhishekr3.github.io/rss-system-design/"/>
 <id>urn:rss-system-design:system-design-articles</id>
-<updated>2026-12-17T12:00:00Z</updated>
+<updated>2026-12-20T12:00:00Z</updated>
 <author><name>rss-triage</name></author>
+<entry>
+<title>The Web Performance Journey at trivago, Part 4: Defending the Gains</title>
+<link href="https://tech.trivago.com/post/2026-12-21-web-performance-journey-part-4-defending-the-gains/"/>
+<id>urn:rss-system-design:971888a8c0</id>
+<updated>2026-12-20T12:00:00Z</updated>
+<author><name>trivago</name></author>
+<category scheme="urn:rss-system-design:subject" term="client-apps" label="Web &amp; Mobile Apps"/>
+<category scheme="urn:rss-system-design:subject" term="observability-ops" label="Observability &amp; Operations"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<summary>Failure analysis of web performance regressions, showing how a JavaScript layout choice raised mobile Homepage CLS to 0.06 until moved into CSS, and how lazy-loading desktop photo carousels in three layers cut search results list INP by 22%.</summary>
+</entry>
+<entry>
+<title>Generative Recommendation at Netflix with Semantic IDs</title>
+<link href="https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4"/>
+<id>urn:rss-system-design:42f451b0c0</id>
+<updated>2026-12-19T12:00:00Z</updated>
+<author><name>Netflix</name></author>
+<category scheme="urn:rss-system-design:subject" term="search-recsys" label="Search &amp; Recommendations"/>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<summary>Shows the design decision between autoregressive and multi-token semantic ID prediction in an LLM recommender: autoregressive gave 2.0% better ranking and 62% lower training cost, while MTP served about 75% more requests per second.</summary>
+</entry>
+<entry>
+<title>Scaling Service-to-Service Authorization at Uber</title>
+<link href="https://www.uber.com/us/en/blog/service-to-service-authorization/"/>
+<id>urn:rss-system-design:c7e81e890a</id>
+<updated>2026-12-19T11:59:59Z</updated>
+<author><name>Uber</name></author>
+<category scheme="urn:rss-system-design:subject" term="security-systems" label="Security &amp; Identity"/>
+<category scheme="urn:rss-system-design:subject" term="networking-edge" label="Networking &amp; Edge"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<summary>Shows the design decisions behind fleet-wide authorization: policies learned from shadow-mode traffic, service-level rather than per-API granularity, and zone-by-zone rollout, plus failures such as Envoy RBAC updates draining connections, now at 3.5 million decisions per second.</summary>
+</entry>
+<entry>
+<title>Observing BGP during an RPKI outage</title>
+<link href="https://blog.cloudflare.com/bgp-during-rpki-outage/"/>
+<id>urn:rss-system-design:820558e3e4</id>
+<updated>2026-12-18T12:00:00Z</updated>
+<author><name>Cloudflare</name></author>
+<category scheme="urn:rss-system-design:subject" term="networking-edge" label="Networking &amp; Edge"/>
+<category scheme="urn:rss-system-design:subject" term="security-systems" label="Security &amp; Identity"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
+<summary>Failure analysis of a not-yet-valid RIPE NCC trust anchor certificate that broke RPKI validation in Routinator, making Invalid prefixes visible, hiding up to 85 Valid prefixes and causing churn from RPKI state stored in BGP communities.</summary>
+</entry>
+<entry>
+<title>Using Lakebase to make Lakebase more reliable</title>
+<link href="https://www.databricks.com/blog/using-lakebase-make-lakebase-more-reliable"/>
+<id>urn:rss-system-design:027d7df8ea</id>
+<updated>2026-12-18T11:59:59Z</updated>
+<author><name>Databricks</name></author>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:subject" term="observability-ops" label="Observability &amp; Operations"/>
+<category scheme="urn:rss-system-design:subject" term="storage-caching" label="Databases, Storage &amp; Caching"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<summary>Walks through the SLAyer architecture: Postgres as durable state with transaction-scoped locks and leases, a validating CLI that owns the rules, five investigation agents, and signatures that cut investigation costs by about 35%.</summary>
+</entry>
+<entry>
+<title>2026 Summer Engineering Intern Projects – Part Two</title>
+<link href="https://careersatdoordash.com/blog/reliable-engineering-systems-intern-projects/"/>
+<id>urn:rss-system-design:e8edc09137</id>
+<updated>2026-12-18T11:59:58Z</updated>
+<author><name>DoorDash</name></author>
+<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:subject" term="observability-ops" label="Observability &amp; Operations"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<summary>Shows the design decisions to make event scheduler history queryable through table CDC into an OLAP lake, rejecting service-side emit and batch ingestion, and to repair videos with a guarded orchestrator-worker harness.</summary>
+</entry>
+<entry>
+<title>How DoorDash Uses Uncertainty to Build Better ETA Windows</title>
+<link href="https://careersatdoordash.com/blog/how-doordash-uses-uncertainty-to-build-better-eta-windows/"/>
+<id>urn:rss-system-design:b098df685c</id>
+<updated>2026-12-18T11:59:57Z</updated>
+<author><name>DoorDash</name></author>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="business-fit" label="Business &amp; Product Drivers"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<summary>Shows the design decision to separate a probabilistic FiLM Base Model from a Decision Layer that maximizes OTA under severe-lateness and window-size constraints, rejecting CQR, and improved OTA by 2.9% online.</summary>
+</entry>
+<entry>
+<title>Last Write Wins, but Whose? Ingesting Six Million AI Agent Events a Day for Evals</title>
+<link href="https://www.godaddy.com/resources/news/last-write-wins-but-whose-ingesting-six-million-ai-agent-events-a-day-for-evals"/>
+<id>urn:rss-system-design:d6241cafee</id>
+<updated>2026-12-18T11:59:56Z</updated>
+<author><name>GoDaddy</name></author>
+<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
+<category scheme="urn:rss-system-design:subject" term="observability-ops" label="Observability &amp; Operations"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<category scheme="urn:rss-system-design:concern" term="consistency" label="Consistency &amp; Correctness"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<summary>Failure analysis of an agent event pipeline where oversized DynamoDB items caused 110 million failed SQS deliveries unseen by alarms, and 1-millisecond placeholders versioned by processing time erased errors on nearly 15,000 failed tool calls.</summary>
+</entry>
+<entry>
+<title>Co-designing fully open frontier AI on Cloud TPUs with Ai2 (Allen Institute for AI)</title>
+<link href="https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/"/>
+<id>urn:rss-system-design:6c928197ce</id>
+<updated>2026-12-18T11:59:55Z</updated>
+<author><name>Google</name></author>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<summary>Shows the design decisions co-designing a 72.6B hybrid MoE for TPUs, such as 256 wider experts instead of 512 and a 7:1 attention ratio, lifting MFU from 10.6% to 31.8% on 3,072 chips with 96.3% goodput.</summary>
+</entry>
+<entry>
+<title>How our field engineers fixed production issues faster with real-time agent evaluation</title>
+<link href="https://cloud.google.com/blog/topics/consulting/fix-production-issues-faster-with-real-time-agent-evaluation/"/>
+<id>urn:rss-system-design:4da3a15fc1</id>
+<updated>2026-12-18T11:59:54Z</updated>
+<author><name>Google</name></author>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
+<category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="consistency" label="Consistency &amp; Correctness"/>
+<summary>Failure analysis of a real-time agent evaluation pipeline on Pub/Sub, Cloud Run and BigQuery where timeouts, retries and duplicate writes compounded at one million daily interactions, fixed by backoff, parallel metrics and double-checked locking.</summary>
+</entry>
+<entry>
+<title>Self evolving AI in practice: Six emerging enterprise patterns</title>
+<link href="https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/"/>
+<id>urn:rss-system-design:535a1840da</id>
+<updated>2026-12-18T11:59:53Z</updated>
+<author><name>Google</name></author>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="security-systems" label="Security &amp; Identity"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
+<summary>Architecture walkthrough of governed self-evolving loops that separate the runtime agent from an offline loop with sandboxed evals, holdouts and fail-closed gates, with AlphaEvolve raising detection from 9 of 30 attacks and Terraform flaw catch rates.</summary>
+</entry>
+<entry>
+<title>Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs</title>
+<link href="https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/"/>
+<id>urn:rss-system-design:622e0c850c</id>
+<updated>2026-12-18T11:59:52Z</updated>
+<author><name>Google</name></author>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<summary>Shows the design decision to replace naive length penalties with a two-pool GRPO reward and disaggregated GKE JobSets for multi-turn RL, cutting thinking tokens by 44.4% and BIRD-dev latency by 26.4% while raising EX.</summary>
+</entry>
+<entry>
+<title>Run Any Inference Engine in Its Own Container with a More Modular Dynamo</title>
+<link href="https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/"/>
+<id>urn:rss-system-design:78da77ddbc</id>
+<updated>2026-12-18T11:59:51Z</updated>
+<author><name>NVIDIA</name></author>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<summary>Shows the design decision to move from an in-process Python worker to a Rust sidecar calling engines over versioned gRPC, adding about 2 ms per request while removing GIL limits and decoupling engine upgrades.</summary>
+</entry>
+<entry>
+<title>How we built Intelligent UI in ChatGPT</title>
+<link href="https://openai.com/index/how-we-built-intelligent-ui"/>
+<id>urn:rss-system-design:d7e1ba763c</id>
+<updated>2026-12-18T11:59:50Z</updated>
+<author><name>OpenAI</name></author>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:subject" term="client-apps" label="Web &amp; Mobile Apps"/>
+<category scheme="urn:rss-system-design:subject" term="service-architecture" label="Service Architecture &amp; APIs"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<summary>Shows the design decision to replace inline HTML and prebuilt answer cards with a token-efficient JSX response format, served by a server-side compiler, sandboxed client runtime and native renderers whose added CPU cost was cut to low single digits.</summary>
+</entry>
+<entry>
+<title>Fluid Storage: Branching Postgres at the Block Layer</title>
+<link href="https://www.tigerdata.com/blog/fluid-storage-architecture-part2"/>
+<id>urn:rss-system-design:2347ece2e0</id>
+<updated>2026-12-18T11:59:49Z</updated>
+<author><name>Timescale</name></author>
+<category scheme="urn:rss-system-design:subject" term="storage-caching" label="Databases, Storage &amp; Caching"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="consistency" label="Consistency &amp; Correctness"/>
+<summary>Walks through the architecture of branching Postgres at the block layer: a tree-shaped shard map shared by snapshot, reference-counted copy-on-write per shard, and WAL replay for consistency, giving about 0.4 second snapshots at any size.</summary>
+</entry>
 <entry>
 <title>What your first AI product should include</title>
 <link href="https://8thlight.com/insights/first-ai-product"/>
