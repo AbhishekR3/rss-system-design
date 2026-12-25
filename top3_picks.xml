@@ -5,21 +5,149 @@
 <link rel="self" href="https://abhishekr3.github.io/rss-system-design/top3_picks.xml"/>
 <link rel="alternate" type="text/html" href="https://abhishekr3.github.io/rss-system-design/"/>
 <id>urn:rss-system-design:top3-picks</id>
-<updated>2026-12-22T12:00:00Z</updated>
+<updated>2026-12-24T12:00:00Z</updated>
 <author><name>rss-triage</name></author>
 <entry>
-<title>No articles for 2026-12-22</title>
-<link href="https://abhishekr3.github.io/rss-system-design/#day-2026-12-22"/>
-<id>urn:rss-system-design:top3:none-2026-12-22</id>
-<updated>2026-12-22T12:00:00Z</updated>
-<summary>No articles for 2026-12-22.</summary>
+<title>The Different Database Shapes and Why They Exist</title>
+<link href="https://blog.bytebytego.com/p/the-different-database-shapes-and"/>
+<id>urn:rss-system-design:top3:c7d59408c3</id>
+<updated>2026-12-24T12:00:00Z</updated>
+<author><name>ByteByteGo</name></author>
+<category scheme="urn:rss-system-design:subject" term="storage-caching" label="Databases, Storage &amp; Caching"/>
+<category scheme="urn:rss-system-design:subject" term="search-recsys" label="Search &amp; Recommendations"/>
+<category scheme="urn:rss-system-design:concern" term="consistency" label="Consistency &amp; Correctness"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<summary>Examines database design decisions through example access patterns, covering trade-offs such as index write cost, quorum availability and approximate search recall, and using a transactional outbox to keep a second database in sync.</summary>
 </entry>
 <entry>
-<title>No articles for 2026-12-21</title>
-<link href="https://abhishekr3.github.io/rss-system-design/#day-2026-12-21"/>
-<id>urn:rss-system-design:top3:none-2026-12-21</id>
+<title>What we considered and learned when upgrading Aurora Global Database [DeNA Infrastructure SRE] (translated from Japanese)</title>
+<link href="https://engineering-dena-com.translate.goog/blog/2026/12/aurora-global-db-upgrade/?_x_tr_sl=ja&amp;_x_tr_tl=en&amp;_x_tr_hl=en&amp;_x_tr_pto=wapp"/>
+<id>urn:rss-system-design:top3:8c69d8a986</id>
+<updated>2026-12-24T11:59:59Z</updated>
+<author><name>DeNA</name></author>
+<category scheme="urn:rss-system-design:subject" term="storage-caching" label="Databases, Storage &amp; Caching"/>
+<category scheme="urn:rss-system-design:subject" term="observability-ops" label="Observability &amp; Operations"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<summary>Explains the design decision to upgrade Aurora Global Database with Blue/Green Deployment, accepting parallel running costs to keep regional failure tolerance, and reports application downtime of 70 seconds in production.</summary>
+</entry>
+<entry>
+<title>Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation</title>
+<link href="https://blog.cloudflare.com/tepd-disaggregation/"/>
+<id>urn:rss-system-design:top3:ac72e53669</id>
+<updated>2026-12-23T12:00:00Z</updated>
+<author><name>Cloudflare</name></author>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
+<category scheme="urn:rss-system-design:subject" term="networking-edge" label="Networking &amp; Edge"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<summary>Walks through Cloudflare's architecture for multimodal LLM inference and the design decision to separate tokenization and vision encoding from prefill, with exact KV cache-aware routing that relies on an eventually consistent index.</summary>
+</entry>
+<entry>
+<title>Further improving EC2 Spot Instance reliability with custom mechanisms that complement managed features [DeNA Infrastructure SRE] (translated from Japanese)</title>
+<link href="https://engineering-dena-com.translate.goog/blog/2026/12/spot-interruption-mitigation/?_x_tr_sl=ja&amp;_x_tr_tl=en&amp;_x_tr_hl=en&amp;_x_tr_pto=wapp"/>
+<id>urn:rss-system-design:top3:4be97ebc0d</id>
+<updated>2026-12-23T11:59:59Z</updated>
+<author><name>DeNA</name></author>
+<category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
+<category scheme="urn:rss-system-design:subject" term="observability-ops" label="Observability &amp; Operations"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<summary>Explains design decisions for tolerating EC2 Spot interruptions without adding On-Demand capacity: swapping overconcentrated instance types and launching replacements before detachment, at the cost of disabling Capacity Rebalancing.</summary>
+</entry>
+<entry>
+<title>Shaping how AI tools save files: Building the MCP upload standard with Claude</title>
+<link href="https://dropbox.tech/machine-learning/enabling-direct-saves-from-claude-to-dropbox-with-mcp"/>
+<id>urn:rss-system-design:top3:5044073a2b</id>
+<updated>2026-12-23T11:59:58Z</updated>
+<author><name>Dropbox</name></author>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:subject" term="service-architecture" label="Service Architecture &amp; APIs"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<summary>Walks through the design of direct file saves from Claude to Dropbox over MCP, including the decision to validate the destination before transfer and the limit of about 157 MB set because files must upload in one request.</summary>
+</entry>
+<entry>
+<title>What if your data analytics agent can learn in between requests?</title>
+<link href="https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/"/>
+<id>urn:rss-system-design:top3:bc506cf976</id>
+<updated>2026-12-22T12:00:00Z</updated>
+<author><name>GitHub</name></author>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<summary>Explains the design decision to run Qubot's learning loops between requests, because searching months of history per question added time and cost, and walks through the nightly query-curation pipeline and weekly session-log review.</summary>
+</entry>
+<entry>
+<title>Disaggregated Serving for Hybrid MoE Models: Scaling GLM-5.3-Flash on Ironwood TPU with SGLang-TorchTPU</title>
+<link href="https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu/"/>
+<id>urn:rss-system-design:top3:28f42785e9</id>
+<updated>2026-12-22T11:59:59Z</updated>
+<author><name>Google</name></author>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<summary>Explains the design decision to split LLM serving into single-host PP8 prefill and TP8/EP1 decode on Ironwood TPU, and why scaling to two prefill hosts incurred a cache-split tax of about 20%.</summary>
+</entry>
+<entry>
+<title>Shrinking the blast radius of bad config changes: How Grab built canary rollouts</title>
+<link href="https://engineering.grab.com/canary-rollout"/>
+<id>urn:rss-system-design:top3:2e4c609e6c</id>
+<updated>2026-12-22T11:59:58Z</updated>
+<author><name>Grab</name></author>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:subject" term="observability-ops" label="Observability &amp; Operations"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<category scheme="urn:rss-system-design:concern" term="consistency" label="Consistency &amp; Correctness"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<summary>Walks through the architecture of Grab's configuration canary engine and the design decision to bucket users by a deterministic identity hash instead of splitting infrastructure traffic, with immutable snapshots for exact rollback.</summary>
+</entry>
+<entry>
+<title>Introducing global rate limiting</title>
+<link href="https://blog.cloudflare.com/global-rate-limiting/"/>
+<id>urn:rss-system-design:top3:b971387d96</id>
 <updated>2026-12-21T12:00:00Z</updated>
-<summary>No articles for 2026-12-21.</summary>
+<author><name>Cloudflare</name></author>
+<category scheme="urn:rss-system-design:subject" term="networking-edge" label="Networking &amp; Edge"/>
+<category scheme="urn:rss-system-design:subject" term="security-systems" label="Security &amp; Identity"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="consistency" label="Consistency &amp; Correctness"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<summary>Walks through the architecture of Cloudflare's global rate limiting, where a discovery service finds the roughly 1% of counters needing replication, and the trade-off that asynchronous counts keep latency low but can lag during traffic spikes.</summary>
+</entry>
+<entry>
+<title>Building a Real-Time Ads Entity Graph</title>
+<link href="https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4"/>
+<id>urn:rss-system-design:top3:88087f6bb7</id>
+<updated>2026-12-21T11:59:59Z</updated>
+<author><name>Netflix</name></author>
+<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
+<category scheme="urn:rss-system-design:subject" term="storage-caching" label="Databases, Storage &amp; Caching"/>
+<category scheme="urn:rss-system-design:subject" term="service-architecture" label="Service Architecture &amp; APIs"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="consistency" label="Consistency &amp; Correctness"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<summary>Walks through the architecture of Netflix's Ads Entity Graph, an eventually consistent Amazon Neptune mirror fed by per-entity change data capture pipelines, with trade-offs including a shared dependency and Neptune's single writer.</summary>
+</entry>
+<entry>
+<title>Building a More Adaptive and Engaging Ads Retrieval System at Pinterest</title>
+<link href="https://medium.com/@Pinterest_Engineering/building-a-more-adaptive-and-engaging-ads-retrieval-system-at-pinterest-30d15a0336d7?source=rss-ef81ef829bcb------2"/>
+<id>urn:rss-system-design:top3:bbea775fdd</id>
+<updated>2026-12-21T11:59:58Z</updated>
+<author><name>Pinterest</name></author>
+<category scheme="urn:rss-system-design:subject" term="search-recsys" label="Search &amp; Recommendations"/>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<summary>Covers design decisions in Pinterest's ads retrieval, including a Mixture-of-Experts model that roughly tripled training FLOPs and required GPU serving to meet latency limits, and in-trainer sampling that cut annual infrastructure costs by roughly 90%.</summary>
 </entry>
 <entry>
 <title>The Web Performance Journey at trivago, Part 4: Defending the Gains</title>
