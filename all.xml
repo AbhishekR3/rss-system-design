@@ -5,8 +5,18 @@
 <link rel="self" href="https://abhishekr3.github.io/rss-system-design/all.xml"/>
 <link rel="alternate" type="text/html" href="https://abhishekr3.github.io/rss-system-design/?show=all"/>
 <id>urn:rss-system-design:all-public</id>
-<updated>2026-12-24T12:00:00Z</updated>
+<updated>2026-12-25T12:00:00Z</updated>
 <author><name>rss-triage</name></author>
+<entry>
+<title>AI is becoming a second brain at the expense of your first one</title>
+<link href="https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/"/>
+<id>urn:rss-system-design:all:3c21bdf975</id>
+<updated>2026-12-25T12:00:00Z</updated>
+<author><name>Stack Overflow</name></author>
+<category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<summary>Not picked: Commentary on two research papers about how people defer to AI chatbots, with general advice and no concrete system, architecture or design trade-offs.</summary>
+</entry>
 <entry>
 <title>YAPC::Tokyo 2026 出展レポート：20周年の Mobage と AI を活用したゲーム制作・コードレビュー</title>
 <link href="https://engineering-dena-com.translate.goog/blog/2026/12/yapc-tokyo-2026-report/?_x_tr_sl=ja&amp;_x_tr_tl=en&amp;_x_tr_hl=en&amp;_x_tr_pto=wapp"/>
@@ -12468,15 +12478,5 @@
 <category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
 <category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
 <summary>Smarsh built a Claude skill that reviews an agentic workload against 150 AWS Agentic AI Lens best practices, using a JSON dataset, an evidence rubric and a deterministic workbook generator.</summary>
-</entry>
-<entry>
-<title>eBay Inc. Reports Third Quarter 2026 Results</title>
-<link href="https://www.ebayinc.com/stories/news/ebay-inc-reports-third-quarter-2026-results/"/>
-<id>urn:rss-system-design:all:c19c464fe3</id>
-<updated>2026-10-28T11:59:48Z</updated>
-<author><name>eBay</name></author>
-<category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
-<category scheme="urn:rss-system-design:subject" term="org-community" label="Not System Design"/>
-<summary>Not picked: A quarterly earnings press release with no system content.</summary>
 </entry>
 </feed>
