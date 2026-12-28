@@ -5,8 +5,15 @@
 <link rel="self" href="https://abhishekr3.github.io/rss-system-design/top3_picks.xml"/>
 <link rel="alternate" type="text/html" href="https://abhishekr3.github.io/rss-system-design/"/>
 <id>urn:rss-system-design:top3-picks</id>
-<updated>2026-12-26T12:00:00Z</updated>
+<updated>2026-12-27T12:00:00Z</updated>
 <author><name>rss-triage</name></author>
+<entry>
+<title>No articles for 2026-12-27</title>
+<link href="https://abhishekr3.github.io/rss-system-design/#day-2026-12-27"/>
+<id>urn:rss-system-design:top3:none-2026-12-27</id>
+<updated>2026-12-27T12:00:00Z</updated>
+<summary>No articles for 2026-12-27.</summary>
+</entry>
 <entry>
 <title>No articles for 2026-12-26</title>
 <link href="https://abhishekr3.github.io/rss-system-design/#day-2026-12-26"/>
@@ -44,6 +51,17 @@
 <category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
 <category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
 <summary>Explains the design decision to upgrade Aurora Global Database with Blue/Green Deployment, accepting parallel running costs to keep regional failure tolerance, and reports application downtime of 70 seconds in production.</summary>
+</entry>
+<entry>
+<title>Agent Evaluation White Paper, Business Practice: The Evaluation Loop and Evolution of Meituan Instashopping's Merchant Knowledge Base (translated from Chinese)</title>
+<link href="https://tech-meituan-com.translate.goog/2026/12/24/Agent-Evaluation-White-Paper-03-Knowledge-Base.html?_x_tr_sl=zh-CN&amp;_x_tr_tl=en&amp;_x_tr_hl=en&amp;_x_tr_pto=wapp"/>
+<id>urn:rss-system-design:top3:a70f738d99</id>
+<updated>2026-12-24T11:59:58Z</updated>
+<author><name>Meituan</name></author>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="team-process" label="Team &amp; Process Decisions"/>
+<summary>Shows the design decision to add an LLM Wiki to RAG for complex merchant rules, and the trade-off: answer usability rose from 70% to 85% while median latency grew from 11.7 to 34.3 seconds.</summary>
 </entry>
 <entry>
 <title>Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation</title>

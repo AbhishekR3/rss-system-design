@@ -32,6 +32,17 @@
 <summary>Explains the design decision to upgrade Aurora Global Database with Blue/Green Deployment, accepting parallel running costs to keep regional failure tolerance, and reports application downtime of 70 seconds in production.</summary>
 </entry>
 <entry>
+<title>Agent Evaluation White Paper, Business Practice: The Evaluation Loop and Evolution of Meituan Instashopping's Merchant Knowledge Base (translated from Chinese)</title>
+<link href="https://tech-meituan-com.translate.goog/2026/12/24/Agent-Evaluation-White-Paper-03-Knowledge-Base.html?_x_tr_sl=zh-CN&amp;_x_tr_tl=en&amp;_x_tr_hl=en&amp;_x_tr_pto=wapp"/>
+<id>urn:rss-system-design:a70f738d99</id>
+<updated>2026-12-24T11:59:58Z</updated>
+<author><name>Meituan</name></author>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="team-process" label="Team &amp; Process Decisions"/>
+<summary>Shows the design decision to add an LLM Wiki to RAG for complex merchant rules, and the trade-off: answer usability rose from 70% to 85% while median latency grew from 11.7 to 34.3 seconds.</summary>
+</entry>
+<entry>
 <title>Building partition-aware infrastructure as code for the AWS European Sovereign Cloud</title>
 <link href="https://aws.amazon.com/blogs/architecture/building-partition-aware-infrastructure-as-code-for-the-aws-european-sovereign-cloud/"/>
 <id>urn:rss-system-design:7729107743</id>

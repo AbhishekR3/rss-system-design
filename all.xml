@@ -5,8 +5,30 @@
 <link rel="self" href="https://abhishekr3.github.io/rss-system-design/all.xml"/>
 <link rel="alternate" type="text/html" href="https://abhishekr3.github.io/rss-system-design/?show=all"/>
 <id>urn:rss-system-design:all-public</id>
-<updated>2026-12-25T12:00:00Z</updated>
+<updated>2026-12-27T12:00:00Z</updated>
 <author><name>rss-triage</name></author>
+<entry>
+<title>Gratitude for 2026</title>
+<link href="https://feed.thoughtbot.com/link/24077/17577566/gratitude-for-2026"/>
+<id>urn:rss-system-design:all:3689630207</id>
+<updated>2026-12-27T12:00:00Z</updated>
+<author><name>thoughtbot</name></author>
+<category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
+<category scheme="urn:rss-system-design:subject" term="org-community" label="Not System Design"/>
+<summary>Not picked: A year-end gratitude note that describes no system or engineering decision.</summary>
+</entry>
+<entry>
+<title>Agent Evaluation White Paper, Business Practice: The Evaluation Loop and Evolution of Meituan Instashopping's Merchant Knowledge Base (translated from Chinese)</title>
+<link href="https://tech-meituan-com.translate.goog/2026/12/24/Agent-Evaluation-White-Paper-03-Knowledge-Base.html?_x_tr_sl=zh-CN&amp;_x_tr_tl=en&amp;_x_tr_hl=en&amp;_x_tr_pto=wapp"/>
+<id>urn:rss-system-design:all:a70f738d99</id>
+<updated>2026-12-24T12:00:00Z</updated>
+<author><name>Meituan</name></author>
+<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="team-process" label="Team &amp; Process Decisions"/>
+<summary>Shows the design decision to add an LLM Wiki to RAG for complex merchant rules, and the trade-off: answer usability rose from 70% to 85% while median latency grew from 11.7 to 34.3 seconds.</summary>
+</entry>
 <entry>
 <title>AI is becoming a second brain at the expense of your first one</title>
 <link href="https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/"/>
@@ -21,7 +43,7 @@
 <title>YAPC::Tokyo 2026 出展レポート：20周年の Mobage と AI を活用したゲーム制作・コードレビュー</title>
 <link href="https://engineering-dena-com.translate.goog/blog/2026/12/yapc-tokyo-2026-report/?_x_tr_sl=ja&amp;_x_tr_tl=en&amp;_x_tr_hl=en&amp;_x_tr_pto=wapp"/>
 <id>urn:rss-system-design:all:0ab1ca5bd5</id>
-<updated>2026-12-24T12:00:00Z</updated>
+<updated>2026-12-24T11:59:59Z</updated>
 <author><name>DeNA</name></author>
 <category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
 <category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
@@ -43,7 +65,7 @@
 <title>Why causality is hard in a two-sided market (aired Jun 13, 2023)</title>
 <link href="https://eng.lyft.com/why-causality-is-hard-in-a-two-sided-market-aired-jun-13-2023-bf18dbdda78b?source=rss----25cd379abb8---4"/>
 <id>urn:rss-system-design:all:2254b477f8</id>
-<updated>2026-12-24T11:59:59Z</updated>
+<updated>2026-12-24T11:59:58Z</updated>
 <author><name>Lyft</name></author>
 <category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
 <category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
@@ -143,7 +165,7 @@
 <title>Agents on a leash: Agentic AI remains mostly single-agent and monitored at work</title>
 <link href="https://stackoverflow.blog/2026/12/24/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/"/>
 <id>urn:rss-system-design:all:8c513e2204</id>
-<updated>2026-12-24T11:59:58Z</updated>
+<updated>2026-12-24T11:59:57Z</updated>
 <author><name>Stack Overflow</name></author>
 <category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
 <category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
@@ -153,7 +175,7 @@
 <title>What we considered and learned when upgrading Aurora Global Database [DeNA Infrastructure SRE] (translated from Japanese)</title>
 <link href="https://engineering-dena-com.translate.goog/blog/2026/12/aurora-global-db-upgrade/?_x_tr_sl=ja&amp;_x_tr_tl=en&amp;_x_tr_hl=en&amp;_x_tr_pto=wapp"/>
 <id>urn:rss-system-design:all:8c69d8a986</id>
-<updated>2026-12-24T11:59:57Z</updated>
+<updated>2026-12-24T11:59:56Z</updated>
 <author><name>DeNA</name></author>
 <category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
 <category scheme="urn:rss-system-design:subject" term="storage-caching" label="Databases, Storage &amp; Caching"/>
@@ -181,7 +203,7 @@
 <title>The Different Database Shapes and Why They Exist</title>
 <link href="https://blog.bytebytego.com/p/the-different-database-shapes-and"/>
 <id>urn:rss-system-design:all:c7d59408c3</id>
-<updated>2026-12-24T11:59:56Z</updated>
+<updated>2026-12-24T11:59:55Z</updated>
 <author><name>ByteByteGo</name></author>
 <category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
 <category scheme="urn:rss-system-design:subject" term="storage-caching" label="Databases, Storage &amp; Caching"/>
@@ -12452,31 +12474,5 @@
 <category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
 <category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
 <summary>Google describes the pull request pipeline for its Agent Skills repository, with linters, semantic versioning checks, eval-suite validation, link checks, an AI review agent and human approval.</summary>
-</entry>
-<entry>
-<title>Et si votre super idée “innovante” de projet Agentique avait déjà été pensée par votre éditeur de Data Plateforme ?</title>
-<link href="https://blog-octo-com.translate.goog/et-si-votre-super-idee-innovante-de-projet-agentique-avait-deja-ete-pensee-par-votre-editeur-de-data-plateforme--1?_x_tr_sl=fr&amp;_x_tr_tl=en&amp;_x_tr_hl=en&amp;_x_tr_pto=wapp"/>
-<id>urn:rss-system-design:all:844d4ad23f</id>
-<updated>2026-10-28T11:59:50Z</updated>
-<author><name>OCTO Technology</name></author>
-<category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
-<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
-<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
-<category scheme="urn:rss-system-design:concern" term="business-fit" label="Business &amp; Product Drivers"/>
-<summary>Not picked: An opinion piece about data platform vendors without a concrete system or design.</summary>
-</entry>
-<entry>
-<title>Automating agentic AI Well-Architected reviews with the AWS Agentic AI Lens</title>
-<link href="https://aws.amazon.com/blogs/architecture/automating-agentic-ai-well-architected-reviews-with-the-aws-agentic-ai-lens/"/>
-<id>urn:rss-system-design:all:abe3c925b8</id>
-<updated>2026-10-28T11:59:49Z</updated>
-<author><name>AWS</name></author>
-<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
-<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
-<category scheme="urn:rss-system-design:subject" term="security-systems" label="Security &amp; Identity"/>
-<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
-<category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
-<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
-<summary>Smarsh built a Claude skill that reviews an agentic workload against 150 AWS Agentic AI Lens best practices, using a JSON dataset, an evidence rubric and a deterministic workbook generator.</summary>
 </entry>
 </feed>
