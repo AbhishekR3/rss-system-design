@@ -5,13 +5,125 @@
 <link rel="self" href="https://abhishekr3.github.io/rss-system-design/all.xml"/>
 <link rel="alternate" type="text/html" href="https://abhishekr3.github.io/rss-system-design/?show=all"/>
 <id>urn:rss-system-design:all-public</id>
-<updated>2026-12-27T12:00:00Z</updated>
+<updated>2026-12-28T12:00:00Z</updated>
 <author><name>rss-triage</name></author>
+<entry>
+<title>From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog</title>
+<link href="https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4"/>
+<id>urn:rss-system-design:all:266d0164f7</id>
+<updated>2026-12-28T12:00:00Z</updated>
+<author><name>Netflix</name></author>
+<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<summary>Shows the design decisions behind the CPD Suite media ML platform, including versioned run caching, superset-based request coalescing and preprocessing inside the GPU model actor, which cut median episode turnaround about 9×.</summary>
+</entry>
+<entry>
+<title>Astryx: Building a Design System With the Community</title>
+<link href="https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/"/>
+<id>urn:rss-system-design:all:309a81984c</id>
+<updated>2026-12-28T11:59:59Z</updated>
+<author><name>Meta</name></author>
+<category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
+<category scheme="urn:rss-system-design:subject" term="client-apps" label="Web &amp; Mobile Apps"/>
+<summary>Not picked: It is a year-end community and release recap with adoption numbers and feature lists, without an architecture walkthrough or design trade-offs.</summary>
+</entry>
+<entry>
+<title>How Meta’s Andromeda Evaluates More Than a Billion Ads per Second</title>
+<link href="https://blog.bytebytego.com/p/how-metas-andromeda-evaluates-more"/>
+<id>urn:rss-system-design:all:41b034ca22</id>
+<updated>2026-12-28T11:59:58Z</updated>
+<author><name>ByteByteGo</name></author>
+<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
+<category scheme="urn:rss-system-design:subject" term="search-recsys" label="Search &amp; Recommendations"/>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<summary>Walks through the architecture of Meta's Andromeda ads retrieval engine, where a mixture-of-experts user model, kernel fusion and moving index matching and Top-K selection onto one GPU server addressed compute, memory-bandwidth and network bottlenecks.</summary>
+</entry>
+<entry>
+<title>59 companies using Python, Django, and FastAPI in 2027</title>
+<link href="https://feed.thoughtbot.com/link/24077/17578172/59-companies-using-python-django-and-fastapi-in-2027"/>
+<id>urn:rss-system-design:all:47168335c2</id>
+<updated>2026-12-28T11:59:57Z</updated>
+<author><name>thoughtbot</name></author>
+<category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
+<category scheme="urn:rss-system-design:subject" term="service-architecture" label="Service Architecture &amp; APIs"/>
+<summary>Not picked: It is a list of companies with a one-line stack note each and a consulting offer, without design decisions or architecture detail.</summary>
+</entry>
+<entry>
+<title>Re-architecting GitHub’s DNS: Building a simpler, more resilient stack</title>
+<link href="https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/"/>
+<id>urn:rss-system-design:all:55fc487bf3</id>
+<updated>2026-12-28T11:59:56Z</updated>
+<author><name>GitHub</name></author>
+<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
+<category scheme="urn:rss-system-design:subject" term="networking-edge" label="Networking &amp; Edge"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<summary>Shows the design decision to consolidate GitHub's internal DNS on PowerDNS and replace zone transfers with eventually consistent Lightning Stream replication through Azure Blob Storage, so each host serves queries from its local database.</summary>
+</entry>
+<entry>
+<title>Celebrating our Google Intelligent Endpoints Champions and Partners</title>
+<link href="https://cloud.google.com/blog/products/chrome-enterprise/celebrating-our-google-intelligent-endpoints-champions-and-partners/"/>
+<id>urn:rss-system-design:all:6374cbeb89</id>
+<updated>2026-12-28T11:59:55Z</updated>
+<author><name>Google</name></author>
+<category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
+<category scheme="urn:rss-system-design:subject" term="org-community" label="Not System Design"/>
+<summary>Not picked: It is a customer and partner recognition post with no system design subject.</summary>
+</entry>
+<entry>
+<title>Pimp my harness: AGENTS.md, skills and hooks to make your agent reliable (translated from French)</title>
+<link href="https://blog-octo-com.translate.goog/pimp-my-harness?_x_tr_sl=fr&amp;_x_tr_tl=en&amp;_x_tr_hl=en&amp;_x_tr_pto=wapp"/>
+<id>urn:rss-system-design:all:68a684da8b</id>
+<updated>2026-12-28T11:59:54Z</updated>
+<author><name>OCTO Technology</name></author>
+<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
+<category scheme="urn:rss-system-design:concern" term="team-process" label="Team &amp; Process Decisions"/>
+<summary>Explains design decisions for a coding-agent harness, including the trade-off between probabilistic `AGENTS.md` rules and deterministic hooks, micro-VM isolation instead of manual approval, and review levels based on change sensitivity, complexity and test coverage.</summary>
+</entry>
+<entry>
+<title>AI-Powered SRE: How Salesforce Commerce Engineering Sustained 99.999% Availability Under Peak Traffic and Bot Attacks</title>
+<link href="https://engineering.salesforce.com/ai-powered-sre-how-salesforce-commerce-engineering-sustained-99-999-availability-under-peak-traffic-and-bot-attacks/"/>
+<id>urn:rss-system-design:all:b3d1853219</id>
+<updated>2026-12-27T12:00:00Z</updated>
+<author><name>Salesforce</name></author>
+<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
+<category scheme="urn:rss-system-design:subject" term="observability-ops" label="Observability &amp; Operations"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:subject" term="security-systems" label="Security &amp; Identity"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<summary>Walks through the architecture of the Gauntlet and Warden SRE agents, including the decision to separate investigation from authority to change production, and an evaluation that scored incident causation at 64.5/100.</summary>
+</entry>
+<entry>
+<title>Is that allowed? Authentication and authorization in Model Context Protocol</title>
+<link href="https://stackoverflow.blog/2026/12/28/is-that-allowed-authentication-and-authorization-in-model-context-protocol/"/>
+<id>urn:rss-system-design:all:f54a3a85cc</id>
+<updated>2026-12-28T11:59:53Z</updated>
+<author><name>Stack Overflow</name></author>
+<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
+<category scheme="urn:rss-system-design:subject" term="security-systems" label="Security &amp; Identity"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<summary>Walks through the authorization architecture of remote MCP servers, covering OAuth 2.1 metadata discovery, client registration options, token validation and step-up authorization, and the remaining gaps in downstream access and client management.</summary>
+</entry>
 <entry>
 <title>Gratitude for 2026</title>
 <link href="https://feed.thoughtbot.com/link/24077/17577566/gratitude-for-2026"/>
 <id>urn:rss-system-design:all:3689630207</id>
-<updated>2026-12-27T12:00:00Z</updated>
+<updated>2026-12-27T11:59:59Z</updated>
 <author><name>thoughtbot</name></author>
 <category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
 <category scheme="urn:rss-system-design:subject" term="org-community" label="Not System Design"/>
@@ -12335,144 +12447,5 @@
 <category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
 <category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
 <summary>Shows the migration decisions for moving the BMW Connected Vehicle platform to Graviton, including native versus QEMU-emulated multi-arch builds, tainted opt-in Karpenter node pools and x86 fallback, saving about 600,000 dollars annually.</summary>
-</entry>
-<entry>
-<title>Unlocking Tensor Core Performance for Machine Learning Interatomic Potentials</title>
-<link href="https://developer.nvidia.com/blog/unlocking-tensor-core-performance-for-machine-learning-interatomic-potentials/"/>
-<id>urn:rss-system-design:all:fa55622cf9</id>
-<updated>2026-10-29T11:59:40Z</updated>
-<author><name>NVIDIA</name></author>
-<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
-<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
-<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
-<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
-<summary>Shows the precision versus throughput trade-off of running PET interatomic potential inference with BF16x9 and TF32x3 Tensor Core FP32 methods, reaching up to 1.7x MD-step speedups while preserving energy conservation.</summary>
-</entry>
-<entry>
-<title>Adaptive Integer Compression in TimescaleDB: Built for the Read Path</title>
-<link href="https://www.tigerdata.com/blog/adaptive-integer-compression-aic-in-timescaledb"/>
-<id>urn:rss-system-design:all:0231c6ae06</id>
-<updated>2026-10-29T11:59:39Z</updated>
-<author><name>Timescale</name></author>
-<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
-<category scheme="urn:rss-system-design:subject" term="storage-caching" label="Databases, Storage &amp; Caching"/>
-<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
-<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
-<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
-<summary>TimescaleDB introduces Adaptive Integer Compression, which picks a fast-decoding encoding per block of up to 256 values, giving about 10% smaller databases and around 50% faster typical queries.</summary>
-</entry>
-<entry>
-<title>Near-zero downtime upgrades: Announcing Cloud SQL for MySQL blue-green deployments</title>
-<link href="https://cloud.google.com/blog/products/databases/cloud-sql-blue-green-deployments/"/>
-<id>urn:rss-system-design:all:04bc154f7e</id>
-<updated>2026-10-28T11:59:59Z</updated>
-<author><name>Google</name></author>
-<category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
-<category scheme="urn:rss-system-design:subject" term="storage-caching" label="Databases, Storage &amp; Caching"/>
-<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
-<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
-<summary>Not picked: A product announcement that lists blue-green deployment features without design trade-offs or limits.</summary>
-</entry>
-<entry>
-<title>Step into a new dimension with XREAL AURA, the first-of-its-kind wired XR glasses</title>
-<link href="https://cloud.google.com/blog/products/chrome-enterprise/step-in-to-a-new-dimension-with-xreal-aura-a-first-of-its-kind-wired-xr-glasses/"/>
-<id>urn:rss-system-design:all:0c5d9e3e56</id>
-<updated>2026-10-28T11:59:58Z</updated>
-<author><name>Google</name></author>
-<category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
-<category scheme="urn:rss-system-design:subject" term="client-apps" label="Web &amp; Mobile Apps"/>
-<category scheme="urn:rss-system-design:subject" term="security-systems" label="Security &amp; Identity"/>
-<summary>Not picked: A device launch post that lists features and management capabilities.</summary>
-</entry>
-<entry>
-<title>Hill-Climbing Agent Quality with Agents CLI Evaluation</title>
-<link href="https://developers.googleblog.com/hill-climbing-agent-quality-with-agents-cli-evaluation/"/>
-<id>urn:rss-system-design:all:2a8d977a35</id>
-<updated>2026-10-28T11:59:57Z</updated>
-<author><name>Google</name></author>
-<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
-<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
-<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
-<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
-<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
-<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
-<summary>A walkthrough of the Agents CLI eval commands on a LangChain agent, covering baseline scoring, a prompt regression, a model swap, nightly scheduled runs, threshold alerts and prompt optimization.</summary>
-</entry>
-<entry>
-<title>How GKE networking scales to support high densities of concurrent AI agents</title>
-<link href="https://cloud.google.com/blog/products/networking/gke-networking-dataplane-for-large-agentic-ai-workloads/"/>
-<id>urn:rss-system-design:all:2d0629110a</id>
-<updated>2026-10-28T11:59:56Z</updated>
-<author><name>Google</name></author>
-<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
-<category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
-<category scheme="urn:rss-system-design:subject" term="networking-edge" label="Networking &amp; Edge"/>
-<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
-<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
-<summary>Google explains how moving high-cardinality pod labels to annotations and filtering labels in GKE Dataplane V2 avoids the 65,536 Cilium identity limit for high-density agent sandboxes.</summary>
-</entry>
-<entry>
-<title>Meta Andromeda: Powering the Next Generation of Ads Retrieval Through Model-System Co-Design</title>
-<link href="https://engineering.fb.com/2026/10/28/ml-applications/meta-andromeda-next-gen-ads-retrieval-gpu-co-design/"/>
-<id>urn:rss-system-design:all:39127629a9</id>
-<updated>2026-10-28T11:59:55Z</updated>
-<author><name>Meta</name></author>
-<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
-<category scheme="urn:rss-system-design:subject" term="search-recsys" label="Search &amp; Recommendations"/>
-<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
-<category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
-<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
-<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
-<summary>Meta describes the next Andromeda ads retrieval system, using a mixture-of-experts gating model, a fused GPU kernel and single-GPU co-location to score over one billion ads per second per server.</summary>
-</entry>
-<entry>
-<title>Introducing the AlloyDB Omni web UI for easier cluster observability</title>
-<link href="https://cloud.google.com/blog/products/databases/alloydb-omni-delivers-a-web-ui-for-cluster-observability/"/>
-<id>urn:rss-system-design:all:3e102e33a4</id>
-<updated>2026-10-28T11:59:54Z</updated>
-<author><name>Google</name></author>
-<category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
-<category scheme="urn:rss-system-design:subject" term="observability-ops" label="Observability &amp; Operations"/>
-<category scheme="urn:rss-system-design:subject" term="storage-caching" label="Databases, Storage &amp; Caching"/>
-<summary>Not picked: A feature announcement of a monitoring console without architecture or trade-offs.</summary>
-</entry>
-<entry>
-<title>Adopting Cloud SQL Backup Vault to meet strict backup requirements (DeNA Infra SRE) (translated from Japanese)</title>
-<link href="https://engineering-dena-com.translate.goog/blog/2026/10/cloudsql-backupvault/?_x_tr_sl=ja&amp;_x_tr_tl=en&amp;_x_tr_hl=en&amp;_x_tr_pto=wapp"/>
-<id>urn:rss-system-design:all:536f657661</id>
-<updated>2026-10-28T11:59:53Z</updated>
-<author><name>DeNA</name></author>
-<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
-<category scheme="urn:rss-system-design:subject" term="storage-caching" label="Databases, Storage &amp; Caching"/>
-<category scheme="urn:rss-system-design:subject" term="security-systems" label="Security &amp; Identity"/>
-<category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
-<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
-<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
-<summary>DeNA describes adopting Cloud SQL Backup Vault with a cross-project setup for immutable backups, estimating about 77% lower monthly cost than daily GCS exports and noting plan and billing limits.</summary>
-</entry>
-<entry>
-<title>Smaller apps and faster GPU inference with LiteRT in Google Play services</title>
-<link href="https://developers.googleblog.com/smaller-apps-and-faster-gpu-inference-with-litert-in-google-play-services/"/>
-<id>urn:rss-system-design:all:5d4b8a710b</id>
-<updated>2026-10-28T11:59:52Z</updated>
-<author><name>Google</name></author>
-<category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
-<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
-<category scheme="urn:rss-system-design:subject" term="client-apps" label="Web &amp; Mobile Apps"/>
-<summary>Not picked: Release notes and migration steps for an on-device inference runtime.</summary>
-</entry>
-<entry>
-<title>Behind the scenes, two months later: How we ship Google Agent Skills like products</title>
-<link href="https://cloud.google.com/blog/topics/developers-practitioners/behind-the-scenes-two-months-later-how-we-ship-google-agent-skills-like-products/"/>
-<id>urn:rss-system-design:all:813bd371b0</id>
-<updated>2026-10-28T11:59:51Z</updated>
-<author><name>Google</name></author>
-<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
-<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
-<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
-<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
-<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
-<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
-<summary>Google describes the pull request pipeline for its Agent Skills repository, with linters, semantic versioning checks, eval-suite validation, link checks, an AI review agent and human approval.</summary>
 </entry>
 </feed>

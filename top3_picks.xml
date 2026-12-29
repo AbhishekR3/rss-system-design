@@ -5,14 +5,58 @@
 <link rel="self" href="https://abhishekr3.github.io/rss-system-design/top3_picks.xml"/>
 <link rel="alternate" type="text/html" href="https://abhishekr3.github.io/rss-system-design/"/>
 <id>urn:rss-system-design:top3-picks</id>
-<updated>2026-12-27T12:00:00Z</updated>
+<updated>2026-12-28T12:00:00Z</updated>
 <author><name>rss-triage</name></author>
 <entry>
-<title>No articles for 2026-12-27</title>
-<link href="https://abhishekr3.github.io/rss-system-design/#day-2026-12-27"/>
-<id>urn:rss-system-design:top3:none-2026-12-27</id>
+<title>How Meta’s Andromeda Evaluates More Than a Billion Ads per Second</title>
+<link href="https://blog.bytebytego.com/p/how-metas-andromeda-evaluates-more"/>
+<id>urn:rss-system-design:top3:41b034ca22</id>
+<updated>2026-12-28T12:00:00Z</updated>
+<author><name>ByteByteGo</name></author>
+<category scheme="urn:rss-system-design:subject" term="search-recsys" label="Search &amp; Recommendations"/>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<summary>Walks through the architecture of Meta's Andromeda ads retrieval engine, where a mixture-of-experts user model, kernel fusion and moving index matching and Top-K selection onto one GPU server addressed compute, memory-bandwidth and network bottlenecks.</summary>
+</entry>
+<entry>
+<title>Re-architecting GitHub’s DNS: Building a simpler, more resilient stack</title>
+<link href="https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/"/>
+<id>urn:rss-system-design:top3:55fc487bf3</id>
+<updated>2026-12-28T11:59:59Z</updated>
+<author><name>GitHub</name></author>
+<category scheme="urn:rss-system-design:subject" term="networking-edge" label="Networking &amp; Edge"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<summary>Shows the design decision to consolidate GitHub's internal DNS on PowerDNS and replace zone transfers with eventually consistent Lightning Stream replication through Azure Blob Storage, so each host serves queries from its local database.</summary>
+</entry>
+<entry>
+<title>From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog</title>
+<link href="https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4"/>
+<id>urn:rss-system-design:top3:266d0164f7</id>
+<updated>2026-12-28T11:59:58Z</updated>
+<author><name>Netflix</name></author>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<summary>Shows the design decisions behind the CPD Suite media ML platform, including versioned run caching, superset-based request coalescing and preprocessing inside the GPU model actor, which cut median episode turnaround about 9×.</summary>
+</entry>
+<entry>
+<title>AI-Powered SRE: How Salesforce Commerce Engineering Sustained 99.999% Availability Under Peak Traffic and Bot Attacks</title>
+<link href="https://engineering.salesforce.com/ai-powered-sre-how-salesforce-commerce-engineering-sustained-99-999-availability-under-peak-traffic-and-bot-attacks/"/>
+<id>urn:rss-system-design:top3:b3d1853219</id>
 <updated>2026-12-27T12:00:00Z</updated>
-<summary>No articles for 2026-12-27.</summary>
+<author><name>Salesforce</name></author>
+<category scheme="urn:rss-system-design:subject" term="observability-ops" label="Observability &amp; Operations"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:subject" term="security-systems" label="Security &amp; Identity"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<summary>Walks through the architecture of the Gauntlet and Warden SRE agents, including the decision to separate investigation from authority to change production, and an evaluation that scored incident causation at 64.5/100.</summary>
 </entry>
 <entry>
 <title>No articles for 2026-12-26</title>

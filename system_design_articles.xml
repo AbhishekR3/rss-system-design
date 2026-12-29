@@ -5,8 +5,84 @@
 <link rel="self" href="https://abhishekr3.github.io/rss-system-design/system_design_articles.xml"/>
 <link rel="alternate" type="text/html" href="https://abhishekr3.github.io/rss-system-design/"/>
 <id>urn:rss-system-design:system-design-articles</id>
-<updated>2026-12-24T12:00:00Z</updated>
+<updated>2026-12-28T12:00:00Z</updated>
 <author><name>rss-triage</name></author>
+<entry>
+<title>How Meta’s Andromeda Evaluates More Than a Billion Ads per Second</title>
+<link href="https://blog.bytebytego.com/p/how-metas-andromeda-evaluates-more"/>
+<id>urn:rss-system-design:41b034ca22</id>
+<updated>2026-12-28T12:00:00Z</updated>
+<author><name>ByteByteGo</name></author>
+<category scheme="urn:rss-system-design:subject" term="search-recsys" label="Search &amp; Recommendations"/>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<summary>Walks through the architecture of Meta's Andromeda ads retrieval engine, where a mixture-of-experts user model, kernel fusion and moving index matching and Top-K selection onto one GPU server addressed compute, memory-bandwidth and network bottlenecks.</summary>
+</entry>
+<entry>
+<title>Re-architecting GitHub’s DNS: Building a simpler, more resilient stack</title>
+<link href="https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/"/>
+<id>urn:rss-system-design:55fc487bf3</id>
+<updated>2026-12-28T11:59:59Z</updated>
+<author><name>GitHub</name></author>
+<category scheme="urn:rss-system-design:subject" term="networking-edge" label="Networking &amp; Edge"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<summary>Shows the design decision to consolidate GitHub's internal DNS on PowerDNS and replace zone transfers with eventually consistent Lightning Stream replication through Azure Blob Storage, so each host serves queries from its local database.</summary>
+</entry>
+<entry>
+<title>From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog</title>
+<link href="https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4"/>
+<id>urn:rss-system-design:266d0164f7</id>
+<updated>2026-12-28T11:59:58Z</updated>
+<author><name>Netflix</name></author>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<summary>Shows the design decisions behind the CPD Suite media ML platform, including versioned run caching, superset-based request coalescing and preprocessing inside the GPU model actor, which cut median episode turnaround about 9×.</summary>
+</entry>
+<entry>
+<title>Pimp my harness: AGENTS.md, skills and hooks to make your agent reliable (translated from French)</title>
+<link href="https://blog-octo-com.translate.goog/pimp-my-harness?_x_tr_sl=fr&amp;_x_tr_tl=en&amp;_x_tr_hl=en&amp;_x_tr_pto=wapp"/>
+<id>urn:rss-system-design:68a684da8b</id>
+<updated>2026-12-28T11:59:57Z</updated>
+<author><name>OCTO Technology</name></author>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
+<category scheme="urn:rss-system-design:concern" term="team-process" label="Team &amp; Process Decisions"/>
+<summary>Explains design decisions for a coding-agent harness, including the trade-off between probabilistic `AGENTS.md` rules and deterministic hooks, micro-VM isolation instead of manual approval, and review levels based on change sensitivity, complexity and test coverage.</summary>
+</entry>
+<entry>
+<title>Is that allowed? Authentication and authorization in Model Context Protocol</title>
+<link href="https://stackoverflow.blog/2026/12/28/is-that-allowed-authentication-and-authorization-in-model-context-protocol/"/>
+<id>urn:rss-system-design:f54a3a85cc</id>
+<updated>2026-12-28T11:59:56Z</updated>
+<author><name>Stack Overflow</name></author>
+<category scheme="urn:rss-system-design:subject" term="security-systems" label="Security &amp; Identity"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<summary>Walks through the authorization architecture of remote MCP servers, covering OAuth 2.1 metadata discovery, client registration options, token validation and step-up authorization, and the remaining gaps in downstream access and client management.</summary>
+</entry>
+<entry>
+<title>AI-Powered SRE: How Salesforce Commerce Engineering Sustained 99.999% Availability Under Peak Traffic and Bot Attacks</title>
+<link href="https://engineering.salesforce.com/ai-powered-sre-how-salesforce-commerce-engineering-sustained-99-999-availability-under-peak-traffic-and-bot-attacks/"/>
+<id>urn:rss-system-design:b3d1853219</id>
+<updated>2026-12-27T12:00:00Z</updated>
+<author><name>Salesforce</name></author>
+<category scheme="urn:rss-system-design:subject" term="observability-ops" label="Observability &amp; Operations"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:subject" term="security-systems" label="Security &amp; Identity"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<summary>Walks through the architecture of the Gauntlet and Warden SRE agents, including the decision to separate investigation from authority to change production, and an evaluation that scored incident causation at 64.5/100.</summary>
+</entry>
 <entry>
 <title>The Different Database Shapes and Why They Exist</title>
 <link href="https://blog.bytebytego.com/p/the-different-database-shapes-and"/>
