@@ -5,13 +5,40 @@
 <link rel="self" href="https://abhishekr3.github.io/rss-system-design/all.xml"/>
 <link rel="alternate" type="text/html" href="https://abhishekr3.github.io/rss-system-design/?show=all"/>
 <id>urn:rss-system-design:all-public</id>
-<updated>2026-12-28T12:00:00Z</updated>
+<updated>2026-12-29T12:00:00Z</updated>
 <author><name>rss-triage</name></author>
+<entry>
+<title>Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong</title>
+<link href="https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/"/>
+<id>urn:rss-system-design:all:67a8f485f0</id>
+<updated>2026-12-29T12:00:00Z</updated>
+<author><name>GitHub</name></author>
+<category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
+<category scheme="urn:rss-system-design:subject" term="security-systems" label="Security &amp; Identity"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
+<summary>Not picked: It is mainly an interview and career profile that mentions several security systems briefly, without walking through their architecture or design trade-offs.</summary>
+</entry>
+<entry>
+<title>Deconstructing Lakebase</title>
+<link href="https://www.databricks.com/blog/deconstructing-lakebase"/>
+<id>urn:rss-system-design:all:9a075f8a3e</id>
+<updated>2026-12-28T12:00:00Z</updated>
+<author><name>Databricks</name></author>
+<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
+<category scheme="urn:rss-system-design:subject" term="storage-caching" label="Databases, Storage &amp; Caching"/>
+<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
+<category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="consistency" label="Consistency &amp; Correctness"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<summary>Architecture walkthrough of Postgres compute separated from Safekeeper and Pageserver storage, with the design decision to resize shared buffers inside one reserved address space instead of using per-backend address spaces or segmented arrays.</summary>
+</entry>
 <entry>
 <title>From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog</title>
 <link href="https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4"/>
 <id>urn:rss-system-design:all:266d0164f7</id>
-<updated>2026-12-28T12:00:00Z</updated>
+<updated>2026-12-28T11:59:59Z</updated>
 <author><name>Netflix</name></author>
 <category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
 <category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
@@ -25,7 +52,7 @@
 <title>Astryx: Building a Design System With the Community</title>
 <link href="https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/"/>
 <id>urn:rss-system-design:all:309a81984c</id>
-<updated>2026-12-28T11:59:59Z</updated>
+<updated>2026-12-28T11:59:58Z</updated>
 <author><name>Meta</name></author>
 <category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
 <category scheme="urn:rss-system-design:subject" term="client-apps" label="Web &amp; Mobile Apps"/>
@@ -35,7 +62,7 @@
 <title>How Meta’s Andromeda Evaluates More Than a Billion Ads per Second</title>
 <link href="https://blog.bytebytego.com/p/how-metas-andromeda-evaluates-more"/>
 <id>urn:rss-system-design:all:41b034ca22</id>
-<updated>2026-12-28T11:59:58Z</updated>
+<updated>2026-12-28T11:59:57Z</updated>
 <author><name>ByteByteGo</name></author>
 <category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
 <category scheme="urn:rss-system-design:subject" term="search-recsys" label="Search &amp; Recommendations"/>
@@ -48,7 +75,7 @@
 <title>59 companies using Python, Django, and FastAPI in 2027</title>
 <link href="https://feed.thoughtbot.com/link/24077/17578172/59-companies-using-python-django-and-fastapi-in-2027"/>
 <id>urn:rss-system-design:all:47168335c2</id>
-<updated>2026-12-28T11:59:57Z</updated>
+<updated>2026-12-28T11:59:56Z</updated>
 <author><name>thoughtbot</name></author>
 <category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
 <category scheme="urn:rss-system-design:subject" term="service-architecture" label="Service Architecture &amp; APIs"/>
@@ -58,7 +85,7 @@
 <title>Re-architecting GitHub’s DNS: Building a simpler, more resilient stack</title>
 <link href="https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/"/>
 <id>urn:rss-system-design:all:55fc487bf3</id>
-<updated>2026-12-28T11:59:56Z</updated>
+<updated>2026-12-28T11:59:55Z</updated>
 <author><name>GitHub</name></author>
 <category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
 <category scheme="urn:rss-system-design:subject" term="networking-edge" label="Networking &amp; Edge"/>
@@ -68,10 +95,19 @@
 <summary>Shows the design decision to consolidate GitHub's internal DNS on PowerDNS and replace zone transfers with eventually consistent Lightning Stream replication through Azure Blob Storage, so each host serves queries from its local database.</summary>
 </entry>
 <entry>
+<title>What about Bob? The coding agent with governance baked in</title>
+<link href="https://stackoverflow.blog/2026/12/29/what-about-bob-the-coding-agent-with-governance-baked-in/"/>
+<id>urn:rss-system-design:all:62099d361d</id>
+<updated>2026-12-29T11:59:59Z</updated>
+<author><name>Stack Overflow</name></author>
+<category scheme="urn:rss-system-design:status" term="unchecked" label="Not classified: too short or could not be read"/>
+<summary>Not classified: too short or could not be read.</summary>
+</entry>
+<entry>
 <title>Celebrating our Google Intelligent Endpoints Champions and Partners</title>
 <link href="https://cloud.google.com/blog/products/chrome-enterprise/celebrating-our-google-intelligent-endpoints-champions-and-partners/"/>
 <id>urn:rss-system-design:all:6374cbeb89</id>
-<updated>2026-12-28T11:59:55Z</updated>
+<updated>2026-12-28T11:59:54Z</updated>
 <author><name>Google</name></author>
 <category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
 <category scheme="urn:rss-system-design:subject" term="org-community" label="Not System Design"/>
@@ -81,7 +117,7 @@
 <title>Pimp my harness: AGENTS.md, skills and hooks to make your agent reliable (translated from French)</title>
 <link href="https://blog-octo-com.translate.goog/pimp-my-harness?_x_tr_sl=fr&amp;_x_tr_tl=en&amp;_x_tr_hl=en&amp;_x_tr_pto=wapp"/>
 <id>urn:rss-system-design:all:68a684da8b</id>
-<updated>2026-12-28T11:59:54Z</updated>
+<updated>2026-12-28T11:59:53Z</updated>
 <author><name>OCTO Technology</name></author>
 <category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
 <category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
@@ -107,10 +143,24 @@
 <summary>Walks through the architecture of the Gauntlet and Warden SRE agents, including the decision to separate investigation from authority to change production, and an evaluation that scored incident causation at 64.5/100.</summary>
 </entry>
 <entry>
+<title>Decoding Shopper Intent at Scale: Real-Time Query NER &amp; Relation Extraction</title>
+<link href="https://medium.com/myntra-engineering/decoding-shopper-intent-at-scale-real-time-query-ner-relation-extraction-e917560a568d?source=rss----7484818e9f88---4"/>
+<id>urn:rss-system-design:all:d722101410</id>
+<updated>2026-12-29T11:59:58Z</updated>
+<author><name>Myntra</name></author>
+<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
+<category scheme="urn:rss-system-design:subject" term="search-recsys" label="Search &amp; Recommendations"/>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<summary>Shows the design decision to parse search queries with a 74M-parameter DeBERTa model that jointly extracts entities and relations at about 22 ms p95, instead of keyword matching, dense embeddings alone or generative LLMs.</summary>
+</entry>
+<entry>
 <title>Is that allowed? Authentication and authorization in Model Context Protocol</title>
 <link href="https://stackoverflow.blog/2026/12/28/is-that-allowed-authentication-and-authorization-in-model-context-protocol/"/>
 <id>urn:rss-system-design:all:f54a3a85cc</id>
-<updated>2026-12-28T11:59:53Z</updated>
+<updated>2026-12-28T11:59:52Z</updated>
 <author><name>Stack Overflow</name></author>
 <category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
 <category scheme="urn:rss-system-design:subject" term="security-systems" label="Security &amp; Identity"/>
@@ -12422,30 +12472,5 @@
 <category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
 <category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
 <summary>Shows the trade-off between pre-built components and agent-written UI code for generative UI, and the A2UI choice of declarative JSON messages checked against a trusted client component catalog and streamed over AG-UI.</summary>
-</entry>
-<entry>
-<title>Securing Your Stack: Recent PHP and eMudhra Updates on Heroku</title>
-<link href="https://www.heroku.com/blog/securing-your-stack-recent-php-and-emudhra-updates-on-heroku/"/>
-<id>urn:rss-system-design:all:e4fcc16ca9</id>
-<updated>2026-10-29T11:59:42Z</updated>
-<author><name>Heroku</name></author>
-<category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
-<category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
-<category scheme="urn:rss-system-design:subject" term="security-systems" label="Security &amp; Identity"/>
-<summary>Not picked: The article was a security patch notice with upgrade instructions for Heroku users.</summary>
-</entry>
-<entry>
-<title>How BMW Group accelerated connected vehicle workloads on AWS Graviton</title>
-<link href="https://aws.amazon.com/blogs/architecture/how-bmw-group-accelerated-connected-vehicle-workloads-on-aws-graviton/"/>
-<id>urn:rss-system-design:all:ed0ca7f5f0</id>
-<updated>2026-10-29T11:59:41Z</updated>
-<author><name>AWS</name></author>
-<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
-<category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
-<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
-<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
-<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
-<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
-<summary>Shows the migration decisions for moving the BMW Connected Vehicle platform to Graviton, including native versus QEMU-emulated multi-arch builds, tainted opt-in Karpenter node pools and x86 fallback, saving about 600,000 dollars annually.</summary>
 </entry>
 </feed>
