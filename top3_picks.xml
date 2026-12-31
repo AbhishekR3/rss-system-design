@@ -5,8 +5,49 @@
 <link rel="self" href="https://abhishekr3.github.io/rss-system-design/top3_picks.xml"/>
 <link rel="alternate" type="text/html" href="https://abhishekr3.github.io/rss-system-design/"/>
 <id>urn:rss-system-design:top3-picks</id>
-<updated>2026-12-29T12:00:00Z</updated>
+<updated>2026-12-30T12:00:00Z</updated>
 <author><name>rss-triage</name></author>
+<entry>
+<title>The right guardrails for agentic infrastructure work</title>
+<link href="https://8thlight.com/insights/the-right-guardrails-for-agentic-infrastructure-work"/>
+<id>urn:rss-system-design:top3:f79981644e</id>
+<updated>2026-12-30T12:00:00Z</updated>
+<author><name>8th Light</name></author>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:subject" term="security-systems" label="Security &amp; Identity"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<summary>Shows design decisions for limiting agent damage, including cloud-side read-only roles, versioned Terraform modules with AI plan review, and per-key LLM gateway budgets, with failure analysis of the PocketOS and DataTalks.Club database deletions.</summary>
+</entry>
+<entry>
+<title>How DoorDash Uses a Transformer to Decide Which Stores We See First</title>
+<link href="https://blog.bytebytego.com/p/how-doordash-uses-a-transformer-to"/>
+<id>urn:rss-system-design:top3:44b5c8d8c8</id>
+<updated>2026-12-30T11:59:59Z</updated>
+<author><name>ByteByteGo</name></author>
+<category scheme="urn:rss-system-design:subject" term="search-recsys" label="Search &amp; Recommendations"/>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<summary>Shows the design decision to add a transformer over timed interaction sequences to DoorDash's store ranker, and how serving limits led to click histories capped at 500 and hashed embeddings that cut parameters from about 160 million to 10 million.</summary>
+</entry>
+<entry>
+<title>Claude Beyond Code Generation: Architecting Autonomous Engineering at Scale</title>
+<link href="https://engineering.salesforce.com/claude-beyond-code-generation-architecting-autonomous-engineering-at-scale/"/>
+<id>urn:rss-system-design:top3:3af669bfef</id>
+<updated>2026-12-30T11:59:58Z</updated>
+<author><name>Salesforce</name></author>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:subject" term="service-architecture" label="Service Architecture &amp; APIs"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<summary>Walks through the architecture of Salesforce's EngOS, including the design decision to use structured `GUS` ticket fields instead of AI-interpreted intent, lazy context loading, and three-field event payloads intended to keep about 30 systems loosely coupled.</summary>
+</entry>
 <entry>
 <title>Decoding Shopper Intent at Scale: Real-Time Query NER &amp; Relation Extraction</title>
 <link href="https://medium.com/myntra-engineering/decoding-shopper-intent-at-scale-real-time-query-ner-relation-extraction-e917560a568d?source=rss----7484818e9f88---4"/>

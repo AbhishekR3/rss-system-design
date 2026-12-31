@@ -5,8 +5,117 @@
 <link rel="self" href="https://abhishekr3.github.io/rss-system-design/all.xml"/>
 <link rel="alternate" type="text/html" href="https://abhishekr3.github.io/rss-system-design/?show=all"/>
 <id>urn:rss-system-design:all-public</id>
-<updated>2026-12-29T12:00:00Z</updated>
+<updated>2026-12-30T12:00:00Z</updated>
 <author><name>rss-triage</name></author>
+<entry>
+<title>Building shared coding guidelines for AI (and people too)</title>
+<link href="https://stackoverflow.blog/2026/12/30/coding-guidelines-for-ai-agents-and-people-too/"/>
+<id>urn:rss-system-design:all:049205a965</id>
+<updated>2026-12-30T12:00:00Z</updated>
+<author><name>Stack Overflow</name></author>
+<category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:concern" term="team-process" label="Team &amp; Process Decisions"/>
+<summary>Not picked: General advice on writing coding guidelines for agents, without a concrete system or design trade-offs.</summary>
+</entry>
+<entry>
+<title>Best practices for Well-Architected optimization with AWS Ops Agent – Part 1</title>
+<link href="https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-1/"/>
+<id>urn:rss-system-design:all:2cb9d897af</id>
+<updated>2026-12-30T11:59:59Z</updated>
+<author><name>AWS</name></author>
+<category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
+<category scheme="urn:rss-system-design:subject" term="observability-ops" label="Observability &amp; Operations"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<summary>Not picked: A product setup guide for optimization profiles, without an architecture walkthrough or a system design decision with trade-offs.</summary>
+</entry>
+<entry>
+<title>Claude Beyond Code Generation: Architecting Autonomous Engineering at Scale</title>
+<link href="https://engineering.salesforce.com/claude-beyond-code-generation-architecting-autonomous-engineering-at-scale/"/>
+<id>urn:rss-system-design:all:3af669bfef</id>
+<updated>2026-12-30T11:59:58Z</updated>
+<author><name>Salesforce</name></author>
+<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:subject" term="service-architecture" label="Service Architecture &amp; APIs"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<summary>Walks through the architecture of Salesforce's EngOS, including the design decision to use structured `GUS` ticket fields instead of AI-interpreted intent, lazy context loading, and three-field event payloads intended to keep about 30 systems loosely coupled.</summary>
+</entry>
+<entry>
+<title>How DoorDash Uses a Transformer to Decide Which Stores We See First</title>
+<link href="https://blog.bytebytego.com/p/how-doordash-uses-a-transformer-to"/>
+<id>urn:rss-system-design:all:44b5c8d8c8</id>
+<updated>2026-12-30T11:59:57Z</updated>
+<author><name>ByteByteGo</name></author>
+<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
+<category scheme="urn:rss-system-design:subject" term="search-recsys" label="Search &amp; Recommendations"/>
+<category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
+<summary>Shows the design decision to add a transformer over timed interaction sequences to DoorDash's store ranker, and how serving limits led to click histories capped at 500 and hashed embeddings that cut parameters from about 160 million to 10 million.</summary>
+</entry>
+<entry>
+<title>Best practices for Well-Architected optimization with AWS Ops Agent – Part 2</title>
+<link href="https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-2/"/>
+<id>urn:rss-system-design:all:78a540ef38</id>
+<updated>2026-12-30T11:59:56Z</updated>
+<author><name>AWS</name></author>
+<category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
+<category scheme="urn:rss-system-design:subject" term="observability-ops" label="Observability &amp; Operations"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<summary>Not picked: A product configuration guide for tuning recommendations, without an architecture walkthrough or a system design decision with trade-offs.</summary>
+</entry>
+<entry>
+<title>Best practices for Well-Architected optimization with AWS Ops Agent – Part 3</title>
+<link href="https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-3/"/>
+<id>urn:rss-system-design:all:a6ff5080b8</id>
+<updated>2026-12-30T11:59:55Z</updated>
+<author><name>AWS</name></author>
+<category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
+<category scheme="urn:rss-system-design:subject" term="observability-ops" label="Observability &amp; Operations"/>
+<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
+<summary>Not picked: A product usage guide for acting on recommendations, without an architecture walkthrough or a system design decision with trade-offs.</summary>
+</entry>
+<entry>
+<title>Creating your own luck in the tech industry with swyx</title>
+<link href="https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech"/>
+<id>urn:rss-system-design:all:ec69a2bf50</id>
+<updated>2026-12-30T11:59:54Z</updated>
+<author><name>The Pragmatic Engineer</name></author>
+<category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
+<category scheme="urn:rss-system-design:subject" term="org-community" label="Not System Design"/>
+<summary>Not picked: A podcast episode summary about career advice, with no system design subject.</summary>
+</entry>
+<entry>
+<title>Coding agents, automation, and Git under the hood: Top blog posts of 2026</title>
+<link href="https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/"/>
+<id>urn:rss-system-design:all:f67e43c3e8</id>
+<updated>2026-12-30T11:59:53Z</updated>
+<author><name>GitHub</name></author>
+<category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<summary>Not picked: A roundup of blog posts with short descriptions, without design detail on any one system.</summary>
+</entry>
+<entry>
+<title>The right guardrails for agentic infrastructure work</title>
+<link href="https://8thlight.com/insights/the-right-guardrails-for-agentic-infrastructure-work"/>
+<id>urn:rss-system-design:all:f79981644e</id>
+<updated>2026-12-30T11:59:52Z</updated>
+<author><name>8th Light</name></author>
+<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
+<category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
+<category scheme="urn:rss-system-design:subject" term="security-systems" label="Security &amp; Identity"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
+<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
+<summary>Shows design decisions for limiting agent damage, including cloud-side read-only roles, versioned Terraform modules with AI plan review, and per-key LLM gateway budgets, with failure analysis of the PocketOS and DataTalks.Club database deletions.</summary>
+</entry>
 <entry>
 <title>Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong</title>
 <link href="https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/"/>
@@ -12363,114 +12472,5 @@
 <category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
 <category scheme="urn:rss-system-design:subject" term="ml-platform" label="ML Platform &amp; Models"/>
 <summary>Not picked: The article was a podcast roundup of short research news items without system design detail.</summary>
-</entry>
-<entry>
-<title>Cloud CISO Perspectives: Introducing new $250,000 tier for Google Cloud VRP (Q&amp;A)</title>
-<link href="https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-introducing-new-tier-for-google-cloud-vrp/"/>
-<id>urn:rss-system-design:all:5728e62b8f</id>
-<updated>2026-10-29T11:59:50Z</updated>
-<author><name>Google</name></author>
-<category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
-<category scheme="urn:rss-system-design:subject" term="security-systems" label="Security &amp; Identity"/>
-<summary>Not picked: The article announced a new bug bounty tier and discussed vulnerability research trends in a Q&amp;A without a system design walkthrough.</summary>
-</entry>
-<entry>
-<title>Querying Databricks Apache Iceberg Tables with the borderless Lakehouse</title>
-<link href="https://cloud.google.com/blog/products/data-analytics/querying-databricks-iceberg-tables-with-google-clouds-lakehouse/"/>
-<id>urn:rss-system-design:all:58b1aeccc6</id>
-<updated>2026-10-29T11:59:49Z</updated>
-<author><name>Google</name></author>
-<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
-<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
-<category scheme="urn:rss-system-design:subject" term="storage-caching" label="Databases, Storage &amp; Caching"/>
-<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
-<category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
-<category scheme="urn:rss-system-design:concern" term="operability" label="Operability &amp; Productivity"/>
-<summary>Architecture walkthrough of zero-copy BigQuery reads of Databricks-managed Iceberg tables, covering Unity Catalog federation with credential vending, manifest-based partition pruning, metadata refresh as often as every 5 minutes, and compaction.</summary>
-</entry>
-<entry>
-<title>Designing a Generalized Ads Marketplace Platform</title>
-<link href="https://www.uber.com/us/en/blog/designing-ads-marketplace/"/>
-<id>urn:rss-system-design:all:63c1945083</id>
-<updated>2026-10-30T11:59:41Z</updated>
-<author><name>Uber</name></author>
-<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
-<category scheme="urn:rss-system-design:subject" term="search-recsys" label="Search &amp; Recommendations"/>
-<category scheme="urn:rss-system-design:subject" term="service-architecture" label="Service Architecture &amp; APIs"/>
-<category scheme="urn:rss-system-design:concern" term="evolvability" label="Migrations &amp; Evolution"/>
-<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
-<category scheme="urn:rss-system-design:concern" term="team-process" label="Team &amp; Process Decisions"/>
-<summary>Shows the design decisions behind the Uber generalized ads marketplace, including supply, marketplace and demand separation, the AdSpec abstraction, extension-based requests, page-level APIs and config-defined isolated fleets sharing one codebase.</summary>
-</entry>
-<entry>
-<title>Cloudflare DDoS Threat Report 2026 Q3: More swarms, fewer giants</title>
-<link href="https://blog.cloudflare.com/ddos-threat-report-2026-q3/"/>
-<id>urn:rss-system-design:all:9ce168752d</id>
-<updated>2026-10-29T11:59:48Z</updated>
-<author><name>Cloudflare</name></author>
-<category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
-<category scheme="urn:rss-system-design:subject" term="security-systems" label="Security &amp; Identity"/>
-<category scheme="urn:rss-system-design:subject" term="networking-edge" label="Networking &amp; Edge"/>
-<summary>Not picked: The article was a quarterly report of DDoS attack statistics and trends.</summary>
-</entry>
-<entry>
-<title>How DoorDash Reduced LLM Search Costs by 98% Without Losing Accuracy</title>
-<link href="https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/"/>
-<id>urn:rss-system-design:all:a64669c5f9</id>
-<updated>2026-10-29T11:59:47Z</updated>
-<author><name>DoorDash</name></author>
-<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
-<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
-<category scheme="urn:rss-system-design:subject" term="search-recsys" label="Search &amp; Recommendations"/>
-<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
-<category scheme="urn:rss-system-design:concern" term="evaluation" label="Testing &amp; Evaluation"/>
-<category scheme="urn:rss-system-design:concern" term="business-fit" label="Business &amp; Product Drivers"/>
-<summary>Shows the design decision to decouple LLM search grounding from the model provider through an MCP-compatible gateway with exact and semantic caches and provider fallback, cutting QIU search cost by more than 98%.</summary>
-</entry>
-<entry>
-<title>Data Movement Strategies In System Design</title>
-<link href="https://blog.bytebytego.com/p/data-movement-strategies-in-system"/>
-<id>urn:rss-system-design:all:a86185eb36</id>
-<updated>2026-10-29T11:59:46Z</updated>
-<author><name>ByteByteGo</name></author>
-<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
-<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
-<category scheme="urn:rss-system-design:subject" term="service-architecture" label="Service Architecture &amp; APIs"/>
-<summary>The available text only outlined design choices among data movement strategies, listing pull, polling, push, long polling, SSE and WebSockets, message queues, change data capture and how to choose one.</summary>
-</entry>
-<entry>
-<title>Grounding agents in one context graph connecting semantic models you already trust</title>
-<link href="https://cloud.google.com/blog/products/data-analytics/expanded-semantic-model-support-in-knowledge-catalog/"/>
-<id>urn:rss-system-design:all:bd20fb45b4</id>
-<updated>2026-10-29T11:59:45Z</updated>
-<author><name>Google</name></author>
-<category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
-<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
-<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
-<summary>Not picked: The article was a product announcement listing the semantic model sources that Knowledge Catalog now ingests.</summary>
-</entry>
-<entry>
-<title>What’s new with Google Data Cloud</title>
-<link href="https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/"/>
-<id>urn:rss-system-design:all:c2bf9d5ea8</id>
-<updated>2026-10-29T11:59:44Z</updated>
-<author><name>Google</name></author>
-<category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
-<category scheme="urn:rss-system-design:subject" term="data-pipelines" label="Data Pipelines &amp; Streaming"/>
-<category scheme="urn:rss-system-design:subject" term="storage-caching" label="Databases, Storage &amp; Caching"/>
-<summary>Not picked: The article was a running roundup of Google Data Cloud product updates.</summary>
-</entry>
-<entry>
-<title>Build Generative UI Apps with A2UI &amp; CopilotKit Agents</title>
-<link href="https://developers.googleblog.com/build-generative-ui-apps-with-a2ui-copilotkit-agents/"/>
-<id>urn:rss-system-design:all:d64805000b</id>
-<updated>2026-10-29T11:59:43Z</updated>
-<author><name>Google</name></author>
-<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
-<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
-<category scheme="urn:rss-system-design:subject" term="client-apps" label="Web &amp; Mobile Apps"/>
-<category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
-<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
-<summary>Shows the trade-off between pre-built components and agent-written UI code for generative UI, and the A2UI choice of declarative JSON messages checked against a trusted client component catalog and streamed over AG-UI.</summary>
 </entry>
 </feed>
