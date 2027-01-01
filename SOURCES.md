@@ -16,7 +16,7 @@ Missing a blog, or have context to add (for example which section is polled)? [O
 | Bazaarvoice | [https://blog.developer.bazaarvoice.com/](https://blog.developer.bazaarvoice.com/) | `https://blog.developer.bazaarvoice.com/feed/` | feed | 2026-09-29 | 10 |  |
 | Block Engineering | [https://engineering.block.xyz/blog](https://engineering.block.xyz/blog) | `https://engineering.block.xyz/blog/rss.xml` | feed | 2026-12-12 | 24 |  |
 | Booking.com (booking.ai) | [https://booking.ai/](https://booking.ai/) | `https://booking.ai/feed` | feed | 2026-12-17 | 12 |  |
-| ByteByteGo | [https://blog.bytebytego.com/](https://blog.bytebytego.com/) | `https://blog.bytebytego.com/feed` | feed | 2026-12-30 | 71 |  |
+| ByteByteGo | [https://blog.bytebytego.com/](https://blog.bytebytego.com/) | `https://blog.bytebytego.com/feed` | feed | 2026-12-31 | 72 |  |
 | Canva | [https://engineering.canva.com](https://engineering.canva.com) | `https://www.canva.dev/blog/engineering/feed.xml` | feed | 2026-11-30 | 11 |  |
 | Claude Dev Blog | [https://claude.dev/](https://claude.dev/) | no feed; listing page read | page | 2026-12-21 | 15 |  |
 | Cloudflare | [https://blog.cloudflare.com/](https://blog.cloudflare.com/) | `https://blog.cloudflare.com/rss` | feed | 2026-12-23 | 124 |  |
@@ -52,7 +52,7 @@ Missing a blog, or have context to add (for example which section is polled)? [O
 | Haptik | [https://haptik.ai/tech/](https://haptik.ai/tech/) | `https://www.haptik.ai/tech/rss.xml` | feed | 2026-10-15 | 11 |  |
 | Helpshift | [https://medium.com/helpshift-engineering/](https://medium.com/helpshift-engineering/) | `https://medium.com/feed/helpshift-engineering` | feed | 2026-12-04 | 11 |  |
 | Heroku | [https://blog.heroku.com/engineering](https://blog.heroku.com/engineering) | `https://www.heroku.com/feed/` | feed | 2026-12-21 | 159 |  |
-| Honeybadger | [http://blog.honeybadger.io/](http://blog.honeybadger.io/) | `https://www.honeybadger.io/blog/feed.xml` | feed | 2026-12-16 | 14 |  |
+| Honeybadger | [http://blog.honeybadger.io/](http://blog.honeybadger.io/) | `https://www.honeybadger.io/blog/feed.xml` | feed | 2026-12-31 | 15 |  |
 | Housing.com | [https://medium.com/engineering-housing](https://medium.com/engineering-housing) | `https://medium.com/feed/engineering-housing` | feed | 2026-11-03 | 11 |  |
 | HubSpot | [http://product.hubspot.com/blog/topic/engineering](http://product.hubspot.com/blog/topic/engineering) | `https://product.hubspot.com/blog/rss.xml` | feed | 2026-11-19 | 14 |  |
 | Indeed | [http://engineering.indeedblog.com/blog/](http://engineering.indeedblog.com/blog/) | `https://engineering.indeedblog.com/feed/` | feed | 2026-08-12 | 10 |  |
@@ -82,7 +82,7 @@ Missing a blog, or have context to add (for example which section is polled)? [O
 | Soundcloud | [https://developers.soundcloud.com/blog/](https://developers.soundcloud.com/blog/) | `https://developers.soundcloud.com/blog/blog.rss` | feed | 2026-08-11 | 205 |  |
 | Spotify | [https://engineering.atspotify.com/](https://engineering.atspotify.com/) | no feed; listing page read | page | 2026-11-27 | 23 |  |
 | Squarespace | [https://engineering.squarespace.com/](https://engineering.squarespace.com/) | `https://engineering.squarespace.com/blog?format=rss` | feed | 2026-11-25 | 21 |  |
-| Stack Overflow | [https://stackoverflow.blog/ai/](https://stackoverflow.blog/ai/) | no feed; listing page read | page | 2026-12-30 | 61 |  |
+| Stack Overflow | [https://stackoverflow.blog/ai/](https://stackoverflow.blog/ai/) | no feed; listing page read | page | 2026-12-31 | 62 |  |
 | Stripe | [https://stripe.dev/blog/topic/engineering](https://stripe.dev/blog/topic/engineering) | no feed; listing page read | page | 2026-12-15 | 29 |  |
 | The Pragmatic Engineer | [https://newsletter.pragmaticengineer.com/](https://newsletter.pragmaticengineer.com/) | `https://newsletter.pragmaticengineer.com/feed` | feed | 2026-12-30 | 22 | Public posts only |
 | Thoughtbot | [https://robots.thoughtbot.com/](https://robots.thoughtbot.com/) | `https://feeds.feedburner.com/GiantRobotsSmashingIntoOtherGiantRobots` | feed | 2026-12-29 | 21 |  |

@@ -5,8 +5,20 @@
 <link rel="self" href="https://abhishekr3.github.io/rss-system-design/system_design_articles.xml"/>
 <link rel="alternate" type="text/html" href="https://abhishekr3.github.io/rss-system-design/"/>
 <id>urn:rss-system-design:system-design-articles</id>
-<updated>2026-12-30T12:00:00Z</updated>
+<updated>2026-12-31T12:00:00Z</updated>
 <author><name>rss-triage</name></author>
+<entry>
+<title>The Hidden Infrastructure of the Internet</title>
+<link href="https://blog.bytebytego.com/p/the-hidden-infrastructure-of-the"/>
+<id>urn:rss-system-design:a649f2e15a</id>
+<updated>2026-12-31T12:00:00Z</updated>
+<author><name>ByteByteGo</name></author>
+<category scheme="urn:rss-system-design:subject" term="networking-edge" label="Networking &amp; Edge"/>
+<category scheme="urn:rss-system-design:concern" term="reliability" label="Reliability &amp; Resilience"/>
+<category scheme="urn:rss-system-design:concern" term="consistency" label="Consistency &amp; Correctness"/>
+<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
+<summary>Architecture walkthrough of the request path through DNS, BGP, anycast and CDN caches, including the trade-off between asynchronous replication that can lose confirmed bookings and synchronous replication that adds delay to each sale.</summary>
+</entry>
 <entry>
 <title>The right guardrails for agentic infrastructure work</title>
 <link href="https://8thlight.com/insights/the-right-guardrails-for-agentic-infrastructure-work"/>
