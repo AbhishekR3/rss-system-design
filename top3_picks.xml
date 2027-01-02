@@ -5,8 +5,15 @@
 <link rel="self" href="https://abhishekr3.github.io/rss-system-design/top3_picks.xml"/>
 <link rel="alternate" type="text/html" href="https://abhishekr3.github.io/rss-system-design/"/>
 <id>urn:rss-system-design:top3-picks</id>
-<updated>2026-12-31T12:00:00Z</updated>
+<updated>2027-01-01T12:00:00Z</updated>
 <author><name>rss-triage</name></author>
+<entry>
+<title>No articles for 2027-01-01</title>
+<link href="https://abhishekr3.github.io/rss-system-design/#day-2027-01-01"/>
+<id>urn:rss-system-design:top3:none-2027-01-01</id>
+<updated>2027-01-01T12:00:00Z</updated>
+<summary>No articles for 2027-01-01.</summary>
+</entry>
 <entry>
 <title>The Hidden Infrastructure of the Internet</title>
 <link href="https://blog.bytebytego.com/p/the-hidden-infrastructure-of-the"/>

@@ -5,8 +5,19 @@
 <link rel="self" href="https://abhishekr3.github.io/rss-system-design/all.xml"/>
 <link rel="alternate" type="text/html" href="https://abhishekr3.github.io/rss-system-design/?show=all"/>
 <id>urn:rss-system-design:all-public</id>
-<updated>2026-12-31T12:00:00Z</updated>
+<updated>2027-01-01T12:00:00Z</updated>
 <author><name>rss-triage</name></author>
+<entry>
+<title>No Dumb Questions: What is an MCP server and why do I care?</title>
+<link href="https://stackoverflow.blog/2027/01/01/no-dumb-questions-mcp/"/>
+<id>urn:rss-system-design:all:5052687bd7</id>
+<updated>2027-01-01T12:00:00Z</updated>
+<author><name>Stack Overflow</name></author>
+<category scheme="urn:rss-system-design:status" term="not_picked" label="Not picked"/>
+<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
+<category scheme="urn:rss-system-design:concern" term="security" label="Security &amp; Compliance"/>
+<summary>Not picked: Introductory Q&amp;A that explained MCP and described features of the Stack Internal MCP server, without an architecture walkthrough or a design decision weighed against alternatives.</summary>
+</entry>
 <entry>
 <title>Why demand for code is infinite: How AI creates more developer jobs</title>
 <link href="https://stackoverflow.blog/2026/12/31/why-demand-for-code-is-infinite-how-ai-creates-more-developer-jobs/"/>
@@ -12460,19 +12471,5 @@
 <category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
 <category scheme="urn:rss-system-design:subject" term="dev-platform" label="Developer Platform &amp; CI/CD"/>
 <summary>Not picked: The article was a general availability announcement listing features, test results and pricing for GitLab Orbit without walking through its architecture.</summary>
-</entry>
-<entry>
-<title>How boAt delivers personalized fitness coaching with Amazon Bedrock</title>
-<link href="https://aws.amazon.com/blogs/architecture/how-boat-delivers-personalized-fitness-coaching-with-amazon-bedrock/"/>
-<id>urn:rss-system-design:all:267bcc6989</id>
-<updated>2026-10-29T11:59:54Z</updated>
-<author><name>AWS</name></author>
-<category scheme="urn:rss-system-design:status" term="read" label="Picked"/>
-<category scheme="urn:rss-system-design:subject" term="genai-apps" label="LLM Apps &amp; Agents"/>
-<category scheme="urn:rss-system-design:subject" term="compute-platform" label="Compute &amp; Cloud Platforms"/>
-<category scheme="urn:rss-system-design:concern" term="cost" label="Cost Efficiency"/>
-<category scheme="urn:rss-system-design:concern" term="business-fit" label="Business &amp; Product Drivers"/>
-<category scheme="urn:rss-system-design:concern" term="scalability" label="Scale &amp; Performance"/>
-<summary>Shows the design decision to build AI Coach on AWS Lambda and Amazon Bedrock on-demand inference with Llama 3.3 70B, plus a translation layer that expanded legacy JSON keys and substituted safe defaults.</summary>
 </entry>
 </feed>
